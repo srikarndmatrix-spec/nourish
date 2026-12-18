@@ -1,0 +1,563 @@
+[
+  {
+    "id": "seed_butter_chicken",
+    "title": "Butter Chicken (Murgh Makhani)",
+    "description": "Iconic North Indian Punjabi curry of yogurt-marinated chicken simmered in a silky spiced tomato, butter, cream, and fenugreek sauce.",
+    "mealType": "dinner",
+    "baseServings": 4,
+    "prepMinutes": 20,
+    "cookMinutes": 30,
+    "imageKey": "butter-chicken",
+    "isFavorite": true,
+    "ingredients": [
+      { "id": "bc_1", "name": "chicken thighs", "amount": 700, "unit": "g", "category": "Meat & Seafood" },
+      { "id": "bc_2", "name": "greek yogurt", "amount": 0.5, "unit": "cup", "category": "Dairy & Eggs" },
+      { "id": "bc_3", "name": "crushed tomatoes", "amount": 1, "unit": "can", "category": "Pantry" },
+      { "id": "bc_4", "name": "unsalted butter", "amount": 3, "unit": "tbsp", "category": "Dairy & Eggs" },
+      { "id": "bc_5", "name": "heavy cream", "amount": 0.5, "unit": "cup", "category": "Dairy & Eggs" },
+      { "id": "bc_6", "name": "yellow onion", "amount": 1, "unit": "piece", "category": "Produce" },
+      { "id": "bc_7", "name": "garlic", "amount": 4, "unit": "clove", "category": "Produce" },
+      { "id": "bc_8", "name": "fresh ginger", "amount": 1, "unit": "tbsp", "category": "Produce" },
+      { "id": "bc_9", "name": "garam masala", "amount": 2, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "bc_10", "name": "kashmiri chili powder", "amount": 1.5, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "bc_11", "name": "dried fenugreek leaves", "amount": 1, "unit": "tsp", "category": "Spices & Oils" }
+    ],
+    "steps": [
+      "Coat bite-sized chicken thighs with yogurt, half the garlic and ginger, 1 teaspoon garam masala, half the chili powder, and salt; chill 20 minutes.",
+      "Sear chicken in 1 tablespoon butter over high heat until lightly browned on the edges; transfer to a plate.",
+      "Melt remaining butter in the same pan, soften diced onion 6 minutes, then stir in remaining garlic, ginger, chili powder, and garam masala.",
+      "Add crushed tomatoes and simmer 10 minutes until rich, then blend smooth. Return to the pot with cream, crushed fenugreek leaves, and chicken; simmer 6 minutes until cooked through."
+    ]
+  },
+  {
+    "id": "seed_dal_makhani",
+    "title": "Dal Makhani",
+    "description": "Rich Punjabi Indian comfort dish of whole black lentils and red kidney beans slow-simmered with tomato, ginger, butter, and cream.",
+    "mealType": "dinner",
+    "baseServings": 4,
+    "prepMinutes": 15,
+    "cookMinutes": 55,
+    "imageKey": "dal-makhani",
+    "isFavorite": true,
+    "ingredients": [
+      { "id": "dm_1", "name": "whole black urad dal", "amount": 1, "unit": "cup", "category": "Pantry" },
+      { "id": "dm_2", "name": "red kidney beans", "amount": 0.25, "unit": "cup", "category": "Pantry" },
+      { "id": "dm_3", "name": "crushed tomatoes", "amount": 1, "unit": "can", "category": "Pantry" },
+      { "id": "dm_4", "name": "unsalted butter", "amount": 3, "unit": "tbsp", "category": "Dairy & Eggs" },
+      { "id": "dm_5", "name": "heavy cream", "amount": 0.25, "unit": "cup", "category": "Dairy & Eggs" },
+      { "id": "dm_6", "name": "garlic", "amount": 4, "unit": "clove", "category": "Produce" },
+      { "id": "dm_7", "name": "fresh ginger", "amount": 1, "unit": "tbsp", "category": "Produce" },
+      { "id": "dm_8", "name": "kashmiri chili powder", "amount": 1, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "dm_9", "name": "garam masala", "amount": 1, "unit": "tsp", "category": "Spices & Oils" }
+    ],
+    "steps": [
+      "Soak black lentils and kidney beans overnight, drain, and cook in salted water (pressure cook 25 minutes or simmer until completely tender).",
+      "Melt butter in a deep heavy pot. Cook minced garlic, grated ginger, and chili powder for 1 minute until fragrant.",
+      "Pour in crushed tomatoes and cook down 8 minutes until thick and glossy, then stir in the cooked lentils with their cooking liquid.",
+      "Simmer gently on low heat 20 minutes, lightly mashing against the pot for a velvety texture. Finish with garam masala and heavy cream."
+    ]
+  },
+  {
+    "id": "seed_paneer_tikka",
+    "title": "Paneer Tikka",
+    "description": "Smoky North Indian skewered paneer cheese, bell peppers, and red onion marinated in spiced yogurt and roasted until charred.",
+    "mealType": "snack",
+    "baseServings": 4,
+    "prepMinutes": 20,
+    "cookMinutes": 15,
+    "imageKey": "paneer-tikka",
+    "isFavorite": true,
+    "ingredients": [
+      { "id": "pt_1", "name": "paneer", "amount": 400, "unit": "g", "category": "Dairy & Eggs" },
+      { "id": "pt_2", "name": "bell pepper", "amount": 2, "unit": "piece", "category": "Produce" },
+      { "id": "pt_3", "name": "red onion", "amount": 1, "unit": "piece", "category": "Produce" },
+      { "id": "pt_4", "name": "greek yogurt", "amount": 0.5, "unit": "cup", "category": "Dairy & Eggs" },
+      { "id": "pt_5", "name": "chickpea flour", "amount": 2, "unit": "tbsp", "category": "Grains & Bakery" },
+      { "id": "pt_6", "name": "kashmiri chili powder", "amount": 1.5, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "pt_7", "name": "garam masala", "amount": 1, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "pt_8", "name": "chaat masala", "amount": 0.5, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "pt_9", "name": "lemon", "amount": 0.5, "unit": "piece", "category": "Produce" }
+    ],
+    "steps": [
+      "Whisk yogurt, chickpea flour, chili powder, garam masala, lemon juice, a spoon of oil, and salt into a thick marinade.",
+      "Fold in cubed paneer, square-cut bell peppers, and separated onion petals. Marinate 20 minutes.",
+      "Thread onto soaked skewers and roast or broil at 230°C (450°F) for 12 to 15 minutes, turning once, until charred at the edges.",
+      "Dust with chaat masala and serve warm with fresh lemon and mint chutney."
+    ]
+  },
+  {
+    "id": "seed_rajma_chawal",
+    "title": "Rajma Chawal",
+    "description": "Hearty Punjabi North Indian red kidney bean curry simmered in spiced onion-tomato gravy and served over steamed basmati rice.",
+    "mealType": "lunch",
+    "baseServings": 4,
+    "prepMinutes": 10,
+    "cookMinutes": 35,
+    "imageKey": "typographic",
+    "isFavorite": false,
+    "ingredients": [
+      { "id": "rj_1", "name": "red kidney beans", "amount": 2, "unit": "can", "category": "Pantry" },
+      { "id": "rj_2", "name": "crushed tomatoes", "amount": 1, "unit": "can", "category": "Pantry" },
+      { "id": "rj_3", "name": "yellow onion", "amount": 1, "unit": "piece", "category": "Produce" },
+      { "id": "rj_4", "name": "garlic", "amount": 4, "unit": "clove", "category": "Produce" },
+      { "id": "rj_5", "name": "fresh ginger", "amount": 1, "unit": "tbsp", "category": "Produce" },
+      { "id": "rj_6", "name": "cumin seeds", "amount": 1, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "rj_7", "name": "ground coriander", "amount": 1.5, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "rj_8", "name": "garam masala", "amount": 1, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "rj_9", "name": "basmati rice", "amount": 1.5, "unit": "cup", "category": "Grains & Bakery" },
+      { "id": "rj_10", "name": "ghee", "amount": 2, "unit": "tbsp", "category": "Dairy & Eggs" }
+    ],
+    "steps": [
+      "Cook rinsed basmati rice in salted water until fluffy.",
+      "Warm ghee in a pot, crackle cumin seeds, and sauté diced onion 7 minutes until golden. Add garlic, ginger, and coriander for 1 minute.",
+      "Stir in crushed tomatoes and simmer 6 minutes until thickened, then add drained kidney beans and 1 cup water.",
+      "Simmer 18 minutes, mashing a few beans to thicken the gravy. Stir in garam masala and serve hot over basmati rice."
+    ]
+  },
+  {
+    "id": "seed_dal_tadka",
+    "title": "Dal Tadka",
+    "description": "Everyday North Indian yellow split pigeon pea lentils finished with a sizzling ghee tempering of cumin, garlic, and dried red chili.",
+    "mealType": "lunch",
+    "baseServings": 4,
+    "prepMinutes": 10,
+    "cookMinutes": 30,
+    "imageKey": "typographic",
+    "isFavorite": false,
+    "ingredients": [
+      { "id": "dt_1", "name": "toor dal", "amount": 1, "unit": "cup", "category": "Pantry" },
+      { "id": "dt_2", "name": "yellow onion", "amount": 1, "unit": "piece", "category": "Produce" },
+      { "id": "dt_3", "name": "tomatoes", "amount": 2, "unit": "piece", "category": "Produce" },
+      { "id": "dt_4", "name": "garlic", "amount": 4, "unit": "clove", "category": "Produce" },
+      { "id": "dt_5", "name": "fresh ginger", "amount": 1, "unit": "tsp", "category": "Produce" },
+      { "id": "dt_6", "name": "ground turmeric", "amount": 0.5, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "dt_7", "name": "cumin seeds", "amount": 1, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "dt_8", "name": "dried red chili", "amount": 2, "unit": "piece", "category": "Spices & Oils" },
+      { "id": "dt_9", "name": "ghee", "amount": 2, "unit": "tbsp", "category": "Dairy & Eggs" },
+      { "id": "dt_10", "name": "fresh cilantro", "amount": 2, "unit": "tbsp", "category": "Produce" }
+    ],
+    "steps": [
+      "Rinse toor dal and simmer in 3 cups water with turmeric and salt for 25 minutes until completely soft; whisk smooth.",
+      "Sauté diced onion and chopped tomatoes in 1 tablespoon ghee until jammy, then stir into the cooked dal.",
+      "In a tiny skillet, heat remaining ghee and sizzle cumin seeds, sliced garlic, ginger, and dried red chilies for 30 seconds until fragrant.",
+      "Pour the hot tadka directly over the dal, garnish with cilantro, and serve with rice or roti."
+    ]
+  },
+  {
+    "id": "seed_aloo_gobi",
+    "title": "Aloo Gobi",
+    "description": "Classic homestyle North Indian dry curry of roasted cauliflower florets and tender potatoes tossed with cumin, turmeric, and ginger.",
+    "mealType": "dinner",
+    "baseServings": 4,
+    "prepMinutes": 15,
+    "cookMinutes": 25,
+    "imageKey": "typographic",
+    "isFavorite": false,
+    "ingredients": [
+      { "id": "ag_1", "name": "cauliflower", "amount": 1, "unit": "piece", "category": "Produce" },
+      { "id": "ag_2", "name": "baby potatoes", "amount": 400, "unit": "g", "category": "Produce" },
+      { "id": "ag_3", "name": "yellow onion", "amount": 1, "unit": "piece", "category": "Produce" },
+      { "id": "ag_4", "name": "tomatoes", "amount": 1, "unit": "piece", "category": "Produce" },
+      { "id": "ag_5", "name": "fresh ginger", "amount": 1, "unit": "tbsp", "category": "Produce" },
+      { "id": "ag_6", "name": "cumin seeds", "amount": 1, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "ag_7", "name": "ground turmeric", "amount": 0.75, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "ag_8", "name": "ground coriander", "amount": 1, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "ag_9", "name": "garam masala", "amount": 0.5, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "ag_10", "name": "olive oil", "amount": 2, "unit": "tbsp", "category": "Spices & Oils" }
+    ],
+    "steps": [
+      "Cut cauliflower into florets and dice baby potatoes evenly.",
+      "Warm oil in a wide skillet, pop cumin seeds, and cook sliced onion and ginger 5 minutes. Add chopped tomato, turmeric, and coriander.",
+      "Toss in potatoes and cauliflower with salt. Cover and cook on medium-low heat 16 to 18 minutes, stirring occasionally, until tender and lightly browned.",
+      "Finish with garam masala and serve warm with flatbread or dal."
+    ]
+  },
+  {
+    "id": "seed_baingan_bharta",
+    "title": "Baingan Bharta",
+    "description": "Smoky Punjabi Indian dish of charred, mashed eggplant sautéed with onions, tomatoes, green peas, ginger, garlic, and cilantro.",
+    "mealType": "dinner",
+    "baseServings": 4,
+    "prepMinutes": 10,
+    "cookMinutes": 35,
+    "imageKey": "typographic",
+    "isFavorite": false,
+    "ingredients": [
+      { "id": "bb_1", "name": "eggplant", "amount": 2, "unit": "piece", "category": "Produce" },
+      { "id": "bb_2", "name": "yellow onion", "amount": 1, "unit": "piece", "category": "Produce" },
+      { "id": "bb_3", "name": "tomatoes", "amount": 2, "unit": "piece", "category": "Produce" },
+      { "id": "bb_4", "name": "green peas", "amount": 0.5, "unit": "cup", "category": "Frozen" },
+      { "id": "bb_5", "name": "garlic", "amount": 4, "unit": "clove", "category": "Produce" },
+      { "id": "bb_6", "name": "fresh ginger", "amount": 1, "unit": "tbsp", "category": "Produce" },
+      { "id": "bb_7", "name": "ground cumin", "amount": 1, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "bb_8", "name": "ground coriander", "amount": 1, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "bb_9", "name": "olive oil", "amount": 2, "unit": "tbsp", "category": "Spices & Oils" },
+      { "id": "bb_10", "name": "fresh cilantro", "amount": 0.25, "unit": "cup", "category": "Produce" }
+    ],
+    "steps": [
+      "Prick whole eggplants, rub with a little oil, and roast at 230°C (450°F) or directly over an open flame for 25 minutes until collapsed and smoky. Peel and mash the flesh.",
+      "Sauté diced onion in oil for 6 minutes. Stir in minced garlic, ginger, cumin, and coriander for 1 minute.",
+      "Add chopped tomatoes and cook 5 minutes until soft, then stir in green peas and mashed eggplant.",
+      "Cook uncovered 6 minutes until fragrant and cohesive. Top with fresh cilantro and serve with roti."
+    ]
+  },
+  {
+    "id": "seed_matar_paneer",
+    "title": "Matar Paneer",
+    "description": "Beloved North Indian curry combining tender green peas and pan-seared paneer cubes in a comforting spiced onion-tomato masala.",
+    "mealType": "dinner",
+    "baseServings": 4,
+    "prepMinutes": 10,
+    "cookMinutes": 25,
+    "imageKey": "typographic",
+    "isFavorite": false,
+    "ingredients": [
+      { "id": "mp_1", "name": "paneer", "amount": 350, "unit": "g", "category": "Dairy & Eggs" },
+      { "id": "mp_2", "name": "green peas", "amount": 1, "unit": "cup", "category": "Frozen" },
+      { "id": "mp_3", "name": "yellow onion", "amount": 1, "unit": "piece", "category": "Produce" },
+      { "id": "mp_4", "name": "crushed tomatoes", "amount": 1, "unit": "can", "category": "Pantry" },
+      { "id": "mp_5", "name": "garlic", "amount": 3, "unit": "clove", "category": "Produce" },
+      { "id": "mp_6", "name": "fresh ginger", "amount": 1, "unit": "tbsp", "category": "Produce" },
+      { "id": "mp_7", "name": "ground cumin", "amount": 1, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "mp_8", "name": "garam masala", "amount": 1, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "mp_9", "name": "ghee", "amount": 2, "unit": "tbsp", "category": "Dairy & Eggs" }
+    ],
+    "steps": [
+      "Lightly golden cubed paneer in 1 tablespoon ghee; remove to a plate.",
+      "Sauté diced onion in remaining ghee for 6 minutes, then cook garlic, ginger, and cumin for 1 minute.",
+      "Pour in crushed tomatoes and simmer 8 minutes until thickened. Add green peas and 0.5 cup water; cook 5 minutes.",
+      "Fold in paneer and garam masala, simmer 3 minutes to warm through, and serve with jeera rice or chapati."
+    ]
+  },
+  {
+    "id": "seed_shahi_paneer",
+    "title": "Shahi Paneer",
+    "description": "Royal Mughlai North Indian curry featuring soft paneer simmered in a rich, mildly sweet cashew, tomato, cardamom, and cream gravy.",
+    "mealType": "dinner",
+    "baseServings": 4,
+    "prepMinutes": 15,
+    "cookMinutes": 25,
+    "imageKey": "typographic",
+    "isFavorite": false,
+    "ingredients": [
+      { "id": "sp_1", "name": "paneer", "amount": 400, "unit": "g", "category": "Dairy & Eggs" },
+      { "id": "sp_2", "name": "raw cashews", "amount": 0.33, "unit": "cup", "category": "Pantry" },
+      { "id": "sp_3", "name": "yellow onion", "amount": 1, "unit": "piece", "category": "Produce" },
+      { "id": "sp_4", "name": "tomatoes", "amount": 3, "unit": "piece", "category": "Produce" },
+      { "id": "sp_5", "name": "heavy cream", "amount": 0.33, "unit": "cup", "category": "Dairy & Eggs" },
+      { "id": "sp_6", "name": "ghee", "amount": 2, "unit": "tbsp", "category": "Dairy & Eggs" },
+      { "id": "sp_7", "name": "ground cardamom", "amount": 0.5, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "sp_8", "name": "garam masala", "amount": 0.75, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "sp_9", "name": "kashmiri chili powder", "amount": 0.75, "unit": "tsp", "category": "Spices & Oils" }
+    ],
+    "steps": [
+      "Simmer chopped onion, tomatoes, and cashews in ghee with a splash of water for 10 minutes until completely soft.",
+      "Cool slightly and blend into an ultra-smooth velvety sauce; return to the skillet.",
+      "Stir in cardamom, chili powder, garam masala, salt, and heavy cream; simmer gently 5 minutes.",
+      "Add cubed paneer and warm through 3 minutes without breaking the cubes. Serve with butter naan."
+    ]
+  },
+  {
+    "id": "seed_kadai_paneer",
+    "title": "Kadai Paneer",
+    "description": "Vibrant North Indian restaurant-style stir-fry of paneer and crisp bell peppers coated in a freshly crushed coriander-pepper tomato masala.",
+    "mealType": "dinner",
+    "baseServings": 4,
+    "prepMinutes": 15,
+    "cookMinutes": 20,
+    "imageKey": "typographic",
+    "isFavorite": false,
+    "ingredients": [
+      { "id": "kp_1", "name": "paneer", "amount": 400, "unit": "g", "category": "Dairy & Eggs" },
+      { "id": "kp_2", "name": "bell pepper", "amount": 2, "unit": "piece", "category": "Produce" },
+      { "id": "kp_3", "name": "red onion", "amount": 1, "unit": "piece", "category": "Produce" },
+      { "id": "kp_4", "name": "tomatoes", "amount": 3, "unit": "piece", "category": "Produce" },
+      { "id": "kp_5", "name": "coriander seeds", "amount": 1, "unit": "tbsp", "category": "Spices & Oils" },
+      { "id": "kp_6", "name": "cumin seeds", "amount": 1, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "kp_7", "name": "dried red chili", "amount": 2, "unit": "piece", "category": "Spices & Oils" },
+      { "id": "kp_8", "name": "dried fenugreek leaves", "amount": 1, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "kp_9", "name": "olive oil", "amount": 2, "unit": "tbsp", "category": "Spices & Oils" }
+    ],
+    "steps": [
+      "Dry-toast coriander seeds, cumin seeds, and dried red chilies for 1 minute; crush coarsely for kadai masala.",
+      "Blister diced bell peppers and onion petals in hot oil for 3 minutes until crisp-tender; set aside.",
+      "Cook chopped tomatoes in the skillet 8 minutes until thick, then stir in the crushed kadai masala and salt.",
+      "Toss in paneer, crisp peppers, onions, and crushed fenugreek leaves. Cook 3 minutes and serve piping hot."
+    ]
+  },
+  {
+    "id": "seed_kadhi_pakora",
+    "title": "Punjabi Kadhi Pakora",
+    "description": "Tangy Punjabi North Indian stew of spiced yogurt and chickpea flour simmering with crisp onion gram-flour fritters and cumin tadka.",
+    "mealType": "lunch",
+    "baseServings": 4,
+    "prepMinutes": 15,
+    "cookMinutes": 35,
+    "imageKey": "typographic",
+    "isFavorite": false,
+    "ingredients": [
+      { "id": "kd_1", "name": "greek yogurt", "amount": 1.5, "unit": "cup", "category": "Dairy & Eggs" },
+      { "id": "kd_2", "name": "chickpea flour", "amount": 1, "unit": "cup", "category": "Grains & Bakery" },
+      { "id": "kd_3", "name": "yellow onion", "amount": 1, "unit": "piece", "category": "Produce" },
+      { "id": "kd_4", "name": "ground turmeric", "amount": 1, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "kd_5", "name": "cumin seeds", "amount": 1, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "kd_6", "name": "fenugreek seeds", "amount": 0.5, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "kd_7", "name": "curry leaves", "amount": 8, "unit": "piece", "category": "Produce" },
+      { "id": "kd_8", "name": "ghee", "amount": 2, "unit": "tbsp", "category": "Dairy & Eggs" }
+    ],
+    "steps": [
+      "Whisk yogurt, half the chickpea flour, turmeric, salt, and 3 cups water until completely smooth.",
+      "Bring to a gentle boil in a deep pot while stirring constantly, then simmer uncovered 20 minutes until thickened.",
+      "Mix remaining chickpea flour with thinly sliced onion, salt, and splashes of water into a thick batter; pan-fry or shallow-fry small spoonfuls until golden pakoras.",
+      "Submerge pakoras in the kadhi and top with a sizzling ghee tempering of cumin seeds, fenugreek seeds, and curry leaves."
+    ]
+  },
+  {
+    "id": "seed_sarson_ka_saag",
+    "title": "Sarson ka Saag",
+    "description": "Traditional Punjabi winter Indian greens stew of slow-simmered mustard greens and spinach enriched with garlic, ginger, and butter.",
+    "mealType": "dinner",
+    "baseServings": 4,
+    "prepMinutes": 15,
+    "cookMinutes": 40,
+    "imageKey": "typographic",
+    "isFavorite": false,
+    "ingredients": [
+      { "id": "ss_1", "name": "mustard greens", "amount": 450, "unit": "g", "category": "Produce" },
+      { "id": "ss_2", "name": "baby spinach", "amount": 200, "unit": "g", "category": "Produce" },
+      { "id": "ss_3", "name": "yellow cornmeal", "amount": 2, "unit": "tbsp", "category": "Grains & Bakery" },
+      { "id": "ss_4", "name": "yellow onion", "amount": 1, "unit": "piece", "category": "Produce" },
+      { "id": "ss_5", "name": "garlic", "amount": 5, "unit": "clove", "category": "Produce" },
+      { "id": "ss_6", "name": "fresh ginger", "amount": 1.5, "unit": "tbsp", "category": "Produce" },
+      { "id": "ss_7", "name": "green chili", "amount": 1, "unit": "piece", "category": "Produce" },
+      { "id": "ss_8", "name": "unsalted butter", "amount": 3, "unit": "tbsp", "category": "Dairy & Eggs" }
+    ],
+    "steps": [
+      "Wash and roughly chop mustard greens and spinach. Simmer with sliced garlic, half the ginger, green chili, salt, and 1 cup water for 25 minutes until tender.",
+      "Coarsely mash or pulse the greens, then whisk in cornmeal and simmer 5 minutes to thicken.",
+      "Sauté diced onion and remaining ginger in butter until golden; fold into the greens.",
+      "Serve hot topped with an extra pat of butter alongside flatbread."
+    ]
+  },
+  {
+    "id": "seed_aloo_paratha",
+    "title": "Aloo Paratha",
+    "description": "Classic North Indian Punjabi whole-wheat flatbread stuffed with warmly spiced mashed potato, cilantro, and cumin, griddled crisp in ghee.",
+    "mealType": "breakfast",
+    "baseServings": 2,
+    "prepMinutes": 20,
+    "cookMinutes": 15,
+    "imageKey": "typographic",
+    "isFavorite": false,
+    "ingredients": [
+      { "id": "ap_1", "name": "whole wheat flour", "amount": 1.5, "unit": "cup", "category": "Grains & Bakery" },
+      { "id": "ap_2", "name": "baby potatoes", "amount": 300, "unit": "g", "category": "Produce" },
+      { "id": "ap_3", "name": "green chili", "amount": 1, "unit": "piece", "category": "Produce" },
+      { "id": "ap_4", "name": "fresh cilantro", "amount": 3, "unit": "tbsp", "category": "Produce" },
+      { "id": "ap_5", "name": "ground cumin", "amount": 0.75, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "ap_6", "name": "garam masala", "amount": 0.5, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "ap_7", "name": "ghee", "amount": 2, "unit": "tbsp", "category": "Dairy & Eggs" },
+      { "id": "ap_8", "name": "greek yogurt", "amount": 0.5, "unit": "cup", "category": "Dairy & Eggs" }
+    ],
+    "steps": [
+      "Knead whole wheat flour, salt, and warm water into a soft, pliable dough; rest 10 minutes.",
+      "Boil and mash potatoes thoroughly. Mix with minced green chili, cilantro, cumin, garam masala, and salt.",
+      "Divide dough and filling into 4 balls. Flatten a dough ball, tuck potato filling inside, pinch shut, and gently roll into a round.",
+      "Cook on a hot skillet, brushing with ghee until golden and blistered on both sides. Serve with cool yogurt."
+    ]
+  },
+  {
+    "id": "seed_chole_bhature",
+    "title": "Chole Bhature",
+    "description": "Festive North Indian Punjabi breakfast pairing bold spiced chickpea curry with fluffy, puffed yogurt-leavened golden flatbread.",
+    "mealType": "breakfast",
+    "baseServings": 4,
+    "prepMinutes": 25,
+    "cookMinutes": 30,
+    "imageKey": "typographic",
+    "isFavorite": false,
+    "ingredients": [
+      { "id": "cb_1", "name": "chickpeas", "amount": 2, "unit": "can", "category": "Pantry" },
+      { "id": "cb_2", "name": "all-purpose flour", "amount": 2, "unit": "cup", "category": "Grains & Bakery" },
+      { "id": "cb_3", "name": "greek yogurt", "amount": 0.5, "unit": "cup", "category": "Dairy & Eggs" },
+      { "id": "cb_4", "name": "crushed tomatoes", "amount": 1, "unit": "can", "category": "Pantry" },
+      { "id": "cb_5", "name": "yellow onion", "amount": 1, "unit": "piece", "category": "Produce" },
+      { "id": "cb_6", "name": "garam masala", "amount": 1.5, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "cb_7", "name": "ground coriander", "amount": 1.5, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "cb_8", "name": "baking powder", "amount": 0.5, "unit": "tsp", "category": "Pantry" },
+      { "id": "cb_9", "name": "olive oil", "amount": 3, "unit": "tbsp", "category": "Spices & Oils" }
+    ],
+    "steps": [
+      "Mix flour, yogurt, baking powder, salt, and warm water into a smooth dough; cover and rest 20 minutes.",
+      "Sauté diced onion until golden, add tomatoes, coriander, garam masala, chickpeas, and 0.75 cup water; simmer 18 minutes until thick and bold.",
+      "Divide dough into 8 pieces and roll into thin ovals.",
+      "Fry each oval in hot oil until puffed and golden (about 45 seconds per side), drain on paper towels, and serve hot alongside chole."
+    ]
+  },
+  {
+    "id": "seed_bhindi_masala",
+    "title": "Bhindi Masala",
+    "description": "Everyday North Indian stir-fry of tender, non-sticky okra sautéed with caramelized onions, tomatoes, cumin, turmeric, and mango powder.",
+    "mealType": "lunch",
+    "baseServings": 4,
+    "prepMinutes": 10,
+    "cookMinutes": 20,
+    "imageKey": "typographic",
+    "isFavorite": false,
+    "ingredients": [
+      { "id": "bm_1", "name": "fresh okra", "amount": 450, "unit": "g", "category": "Produce" },
+      { "id": "bm_2", "name": "yellow onion", "amount": 1, "unit": "piece", "category": "Produce" },
+      { "id": "bm_3", "name": "tomatoes", "amount": 1, "unit": "piece", "category": "Produce" },
+      { "id": "bm_4", "name": "cumin seeds", "amount": 1, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "bm_5", "name": "ground coriander", "amount": 1, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "bm_6", "name": "ground turmeric", "amount": 0.5, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "bm_7", "name": "amchur powder", "amount": 0.75, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "bm_8", "name": "olive oil", "amount": 2, "unit": "tbsp", "category": "Spices & Oils" }
+    ],
+    "steps": [
+      "Rinse okra, pat completely dry with a towel, trim ends, and slice into 2 cm pieces.",
+      "Heat oil in a wide skillet, pop cumin seeds, and cook sliced onion 5 minutes. Add okra and sauté uncovered 10 minutes until crisp-tender.",
+      "Stir in diced tomato, coriander, turmeric, amchur, and salt; cook 4 minutes until dry and aromatic.",
+      "Serve hot with whole-wheat chapati and plain yogurt."
+    ]
+  },
+  {
+    "id": "seed_malai_kofta",
+    "title": "Malai Kofta",
+    "description": "Celebratory North Indian dish of golden potato-and-paneer dumplings nestled in a creamy spiced tomato-cashew gravy.",
+    "mealType": "dinner",
+    "baseServings": 4,
+    "prepMinutes": 25,
+    "cookMinutes": 30,
+    "imageKey": "typographic",
+    "isFavorite": false,
+    "ingredients": [
+      { "id": "mk_1", "name": "paneer", "amount": 200, "unit": "g", "category": "Dairy & Eggs" },
+      { "id": "mk_2", "name": "baby potatoes", "amount": 300, "unit": "g", "category": "Produce" },
+      { "id": "mk_3", "name": "cornstarch", "amount": 2, "unit": "tbsp", "category": "Pantry" },
+      { "id": "mk_4", "name": "crushed tomatoes", "amount": 1, "unit": "can", "category": "Pantry" },
+      { "id": "mk_5", "name": "raw cashews", "amount": 0.33, "unit": "cup", "category": "Pantry" },
+      { "id": "mk_6", "name": "yellow onion", "amount": 1, "unit": "piece", "category": "Produce" },
+      { "id": "mk_7", "name": "heavy cream", "amount": 0.25, "unit": "cup", "category": "Dairy & Eggs" },
+      { "id": "mk_8", "name": "garam masala", "amount": 1, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "mk_9", "name": "ghee", "amount": 2, "unit": "tbsp", "category": "Dairy & Eggs" }
+    ],
+    "steps": [
+      "Boil and mash potatoes, then combine with grated paneer, cornstarch, a pinch of garam masala, and salt. Roll into 12 smooth balls.",
+      "Pan-sear or bake the koftas brushed with oil at 200°C (400°F) for 18 minutes until crisp and golden.",
+      "Simmer diced onion, tomatoes, and cashews in ghee 10 minutes; blend smooth and return to the pot with cream and remaining garam masala.",
+      "Arrange warm koftas in a shallow bowl and ladle the hot velvety gravy right over them before serving."
+    ]
+  },
+  {
+    "id": "seed_rogan_josh",
+    "title": "Kashmiri Rogan Josh",
+    "description": "Aromatic Kashmiri North Indian braised lamb curry steeped in yogurt, Kashmiri red chili, fennel, ginger, and cardamom.",
+    "mealType": "dinner",
+    "baseServings": 4,
+    "prepMinutes": 15,
+    "cookMinutes": 65,
+    "imageKey": "typographic",
+    "isFavorite": false,
+    "ingredients": [
+      { "id": "rg_1", "name": "lamb shoulder", "amount": 750, "unit": "g", "category": "Meat & Seafood" },
+      { "id": "rg_2", "name": "greek yogurt", "amount": 0.75, "unit": "cup", "category": "Dairy & Eggs" },
+      { "id": "rg_3", "name": "yellow onion", "amount": 1, "unit": "piece", "category": "Produce" },
+      { "id": "rg_4", "name": "garlic", "amount": 4, "unit": "clove", "category": "Produce" },
+      { "id": "rg_5", "name": "fresh ginger", "amount": 1, "unit": "tbsp", "category": "Produce" },
+      { "id": "rg_6", "name": "kashmiri chili powder", "amount": 2, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "rg_7", "name": "ground fennel", "amount": 1.5, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "rg_8", "name": "ground cardamom", "amount": 0.5, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "rg_9", "name": "ghee", "amount": 2, "unit": "tbsp", "category": "Dairy & Eggs" }
+    ],
+    "steps": [
+      "Brown cubed lamb in hot ghee in a Dutch oven; set aside.",
+      "Sauté sliced onion 8 minutes until deep golden. Stir in garlic, ginger, Kashmiri chili powder, fennel, and cardamom.",
+      "Return lamb, reduce heat to low, and whisk in yogurt a spoonful at a time to prevent curdling.",
+      "Add 1.5 cups warm water and salt; cover and braise gently 50 minutes until the lamb is fork-tender and the ruby sauce clings."
+    ]
+  },
+  {
+    "id": "seed_kashmiri_dum_aloo",
+    "title": "Kashmiri Dum Aloo",
+    "description": "Traditional Kashmiri Indian dish of crisped baby potatoes slow-braised in a vivid, fragrant yogurt gravy with fennel and dry ginger.",
+    "mealType": "dinner",
+    "baseServings": 4,
+    "prepMinutes": 15,
+    "cookMinutes": 30,
+    "imageKey": "typographic",
+    "isFavorite": false,
+    "ingredients": [
+      { "id": "kda_1", "name": "baby potatoes", "amount": 550, "unit": "g", "category": "Produce" },
+      { "id": "kda_2", "name": "greek yogurt", "amount": 1, "unit": "cup", "category": "Dairy & Eggs" },
+      { "id": "kda_3", "name": "kashmiri chili powder", "amount": 2, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "kda_4", "name": "ground fennel", "amount": 1.5, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "kda_5", "name": "ground ginger", "amount": 0.75, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "kda_6", "name": "cumin seeds", "amount": 1, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "kda_7", "name": "garam masala", "amount": 0.5, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "kda_8", "name": "olive oil", "amount": 2, "unit": "tbsp", "category": "Spices & Oils" }
+    ],
+    "steps": [
+      "Boil baby potatoes until just tender, peel, and prick all over with a fork. Pan-sear in oil until golden on the outside.",
+      "Whisk yogurt, Kashmiri chili powder, fennel, ground ginger, salt, and 0.75 cup water together.",
+      "Pop cumin seeds in the skillet over low heat, pour in the spiced yogurt mixture, and whisk steadily until gently simmering.",
+      "Add browned potatoes, cover, and cook on low heat 12 minutes until infused. Finish with garam masala."
+    ]
+  },
+  {
+    "id": "seed_tandoori_chicken",
+    "title": "Tandoori Chicken",
+    "description": "Classic North Indian sheet-pan roasted chicken thighs marinated in tangy yogurt, lemon, garlic, ginger, and smoky warm spices.",
+    "mealType": "dinner",
+    "baseServings": 4,
+    "prepMinutes": 20,
+    "cookMinutes": 30,
+    "imageKey": "typographic",
+    "isFavorite": false,
+    "ingredients": [
+      { "id": "tc_1", "name": "chicken thighs", "amount": 800, "unit": "g", "category": "Meat & Seafood" },
+      { "id": "tc_2", "name": "greek yogurt", "amount": 0.75, "unit": "cup", "category": "Dairy & Eggs" },
+      { "id": "tc_3", "name": "lemon", "amount": 1, "unit": "piece", "category": "Produce" },
+      { "id": "tc_4", "name": "garlic", "amount": 4, "unit": "clove", "category": "Produce" },
+      { "id": "tc_5", "name": "fresh ginger", "amount": 1.5, "unit": "tbsp", "category": "Produce" },
+      { "id": "tc_6", "name": "kashmiri chili powder", "amount": 2, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "tc_7", "name": "ground cumin", "amount": 1.5, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "tc_8", "name": "garam masala", "amount": 1.5, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "tc_9", "name": "ground turmeric", "amount": 0.5, "unit": "tsp", "category": "Spices & Oils" }
+    ],
+    "steps": [
+      "Score chicken thighs lightly. Whisk yogurt, lemon juice, garlic, ginger, chili powder, cumin, garam masala, turmeric, and salt.",
+      "Coat chicken thoroughly and marinate 20 minutes or overnight in the fridge.",
+      "Arrange on a lined rack and roast at 220°C (425°F) for 25 to 30 minutes, flipping once, until juicy with charred spots.",
+      "Rest 5 minutes and serve with sliced red onion, lemon wedges, and rice."
+    ]
+  },
+  {
+    "id": "seed_litti_chokha",
+    "title": "Bihari Litti Chokha",
+    "description": "Rustic Bihari North Indian classic of baked whole-wheat dough balls stuffed with spiced roasted gram flour beside smoky mashed eggplant.",
+    "mealType": "lunch",
+    "baseServings": 4,
+    "prepMinutes": 25,
+    "cookMinutes": 35,
+    "imageKey": "typographic",
+    "isFavorite": false,
+    "ingredients": [
+      { "id": "lc_1", "name": "whole wheat flour", "amount": 2, "unit": "cup", "category": "Grains & Bakery" },
+      { "id": "lc_2", "name": "roasted gram flour", "amount": 1, "unit": "cup", "category": "Grains & Bakery" },
+      { "id": "lc_3", "name": "eggplant", "amount": 1, "unit": "piece", "category": "Produce" },
+      { "id": "lc_4", "name": "tomatoes", "amount": 2, "unit": "piece", "category": "Produce" },
+      { "id": "lc_5", "name": "baby potatoes", "amount": 200, "unit": "g", "category": "Produce" },
+      { "id": "lc_6", "name": "red onion", "amount": 0.5, "unit": "piece", "category": "Produce" },
+      { "id": "lc_7", "name": "garlic", "amount": 3, "unit": "clove", "category": "Produce" },
+      { "id": "lc_8", "name": "ghee", "amount": 3, "unit": "tbsp", "category": "Dairy & Eggs" },
+      { "id": "lc_9", "name": "lemon", "amount": 0.5, "unit": "piece", "category": "Produce" }
+    ],
+    "steps": [
+      "Roast whole eggplant and tomatoes at 220°C (425°F) until charred and soft. Peel and mash with boiled potatoes, minced onion, garlic, lemon juice, and salt for chokha.",
+      "Mix roasted gram flour with half the minced garlic, lemon juice, a spoon of oil, and salt for the sattu stuffing.",
+      "Knead wheat flour with salt and water into a firm dough; stuff into 8 balls and seal tightly.",
+      "Bake littis at 200°C (400°F) for 25 to 30 minutes until crisp and lightly cracked. Brush generously with melted ghee and serve with chokha."
+    ]
+  }
+]

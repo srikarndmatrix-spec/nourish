@@ -1,0 +1,484 @@
+[
+  {
+    "id": "seed_sev_puri",
+    "title": "Mumbai Sev Puri",
+    "description": "Classic Indian street-food snack of crisp papdi wafers layered with spiced potato, red onion, tangy tamarind and mint chutneys, pomegranate, and fine nylon sev.",
+    "mealType": "snack",
+    "baseServings": 4,
+    "prepMinutes": 15,
+    "cookMinutes": 12,
+    "imageKey": "sev-puri",
+    "isFavorite": false,
+    "ingredients": [
+      { "id": "svp_1", "name": "papdi", "amount": 24, "unit": "piece", "category": "Grains & Bakery" },
+      { "id": "svp_2", "name": "potatoes", "amount": 220, "unit": "g", "category": "Produce" },
+      { "id": "svp_3", "name": "red onion", "amount": 1, "unit": "piece", "category": "Produce" },
+      { "id": "svp_4", "name": "tomato", "amount": 1, "unit": "piece", "category": "Produce" },
+      { "id": "svp_5", "name": "nylon sev", "amount": 1, "unit": "cup", "category": "Pantry" },
+      { "id": "svp_6", "name": "tamarind chutney", "amount": 4, "unit": "tbsp", "category": "Pantry" },
+      { "id": "svp_7", "name": "mint chutney", "amount": 3, "unit": "tbsp", "category": "Pantry" },
+      { "id": "svp_8", "name": "pomegranate", "amount": 3, "unit": "tbsp", "category": "Produce" },
+      { "id": "svp_9", "name": "chaat masala", "amount": 1, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "svp_10", "name": "fresh cilantro", "amount": 2, "unit": "tbsp", "category": "Produce" },
+      { "id": "svp_11", "name": "lime", "amount": 1, "unit": "piece", "category": "Produce" }
+    ],
+    "steps": [
+      "Boil the potatoes until fork-tender, peel, and dice into small cubes. Toss with half the chaat masala and a pinch of salt.",
+      "Finely dice the red onion and seeded tomato, and chop the cilantro.",
+      "Arrange the crisp papdi in a single layer on a serving platter right before eating. Spoon diced potato, onion, and tomato onto each wafer.",
+      "Drizzle generously with mint chutney and sweet tamarind chutney. Sprinkle the remaining chaat masala and a squeeze of lime.",
+      "Top with a fluffy mound of nylon sev, pomegranate seeds, and cilantro. Serve immediately while crisp."
+    ]
+  },
+  {
+    "id": "seed_dahi_puri",
+    "title": "Dahi Puri",
+    "description": "Beloved Indian chaat snack of crisp hollow puris stuffed with spiced potatoes and chickpeas, drizzled with chilled whisked yogurt, chutneys, and crunchy sev.",
+    "mealType": "snack",
+    "baseServings": 4,
+    "prepMinutes": 15,
+    "cookMinutes": 12,
+    "imageKey": "dahi-puri",
+    "isFavorite": false,
+    "ingredients": [
+      { "id": "dhp_1", "name": "puri shells", "amount": 24, "unit": "piece", "category": "Grains & Bakery" },
+      { "id": "dhp_2", "name": "potatoes", "amount": 200, "unit": "g", "category": "Produce" },
+      { "id": "dhp_3", "name": "cooked chickpeas", "amount": 0.75, "unit": "cup", "category": "Pantry" },
+      { "id": "dhp_4", "name": "plain yogurt", "amount": 1.25, "unit": "cup", "category": "Dairy & Eggs" },
+      { "id": "dhp_5", "name": "tamarind chutney", "amount": 4, "unit": "tbsp", "category": "Pantry" },
+      { "id": "dhp_6", "name": "mint chutney", "amount": 3, "unit": "tbsp", "category": "Pantry" },
+      { "id": "dhp_7", "name": "nylon sev", "amount": 0.75, "unit": "cup", "category": "Pantry" },
+      { "id": "dhp_8", "name": "pomegranate", "amount": 3, "unit": "tbsp", "category": "Produce" },
+      { "id": "dhp_9", "name": "roasted cumin", "amount": 1, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "dhp_10", "name": "chaat masala", "amount": 0.75, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "dhp_11", "name": "fresh cilantro", "amount": 2, "unit": "tbsp", "category": "Produce" }
+    ],
+    "steps": [
+      "Whisk chilled yogurt until completely smooth with a pinch of salt and 1 tsp water if thick. Keep refrigerated until assembly.",
+      "Boil, peel, and coarsely mash the potatoes. Fold in the cooked chickpeas, half the roasted cumin, and half the chaat masala.",
+      "Gently tap a small opening into the center of each crisp puri shell and arrange on plates. Fill each halfway with the potato-chickpea mixture.",
+      "Spoon chilled yogurt generously into every puri, followed by mint chutney and sweet tamarind chutney.",
+      "Dust with remaining roasted cumin and chaat masala, scatter nylon sev, pomegranate, and cilantro on top, and serve right away."
+    ]
+  },
+  {
+    "id": "seed_papdi_chaat",
+    "title": "Dahi Papdi Chaat",
+    "description": "Tangy North Indian street-style snack layering crisp flour papdi wafers with tender chickpeas, boiled potato, creamy yogurt, chutneys, and jewel-like pomegranate.",
+    "mealType": "snack",
+    "baseServings": 4,
+    "prepMinutes": 15,
+    "cookMinutes": 12,
+    "imageKey": "papdi-chaat",
+    "isFavorite": false,
+    "ingredients": [
+      { "id": "ppc_1", "name": "papdi", "amount": 24, "unit": "piece", "category": "Grains & Bakery" },
+      { "id": "ppc_2", "name": "cooked chickpeas", "amount": 1, "unit": "cup", "category": "Pantry" },
+      { "id": "ppc_3", "name": "potatoes", "amount": 200, "unit": "g", "category": "Produce" },
+      { "id": "ppc_4", "name": "plain yogurt", "amount": 1.25, "unit": "cup", "category": "Dairy & Eggs" },
+      { "id": "ppc_5", "name": "red onion", "amount": 0.5, "unit": "piece", "category": "Produce" },
+      { "id": "ppc_6", "name": "tamarind chutney", "amount": 4, "unit": "tbsp", "category": "Pantry" },
+      { "id": "ppc_7", "name": "mint chutney", "amount": 3, "unit": "tbsp", "category": "Pantry" },
+      { "id": "ppc_8", "name": "sev", "amount": 0.5, "unit": "cup", "category": "Pantry" },
+      { "id": "ppc_9", "name": "pomegranate", "amount": 3, "unit": "tbsp", "category": "Produce" },
+      { "id": "ppc_10", "name": "chaat masala", "amount": 1, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "ppc_11", "name": "roasted cumin", "amount": 1, "unit": "tsp", "category": "Spices & Oils" }
+    ],
+    "steps": [
+      "Boil, peel, and dice the potatoes. Whisk chilled yogurt with a pinch of salt until velvety and pourable.",
+      "Lightly crush a handful of papdi and layer the whole wafers across four shallow bowls.",
+      "Scatter warm diced potatoes, cooked chickpeas, and finely chopped red onion over the papdi.",
+      "Spoon chilled yogurt evenly across each bowl, then ribbon with green mint chutney and sweet tamarind chutney.",
+      "Sprinkle with chaat masala, roasted cumin, sev, and pomegranate seeds. Serve immediately."
+    ]
+  },
+  {
+    "id": "seed_sabudana_vada",
+    "title": "Sabudana Vada",
+    "description": "Crispy Maharashtrian Indian tea-time snack made from soaked tapioca pearls, mashed potato, crushed roasted peanuts, cumin, green chili, and fresh cilantro.",
+    "mealType": "snack",
+    "baseServings": 4,
+    "prepMinutes": 20,
+    "cookMinutes": 18,
+    "imageKey": "sabudana-vada",
+    "isFavorite": false,
+    "ingredients": [
+      { "id": "sbv_1", "name": "sabudana", "amount": 1, "unit": "cup", "category": "Pantry" },
+      { "id": "sbv_2", "name": "potatoes", "amount": 250, "unit": "g", "category": "Produce" },
+      { "id": "sbv_3", "name": "roasted peanuts", "amount": 0.5, "unit": "cup", "category": "Pantry" },
+      { "id": "sbv_4", "name": "green chili", "amount": 2, "unit": "piece", "category": "Produce" },
+      { "id": "sbv_5", "name": "ginger", "amount": 1, "unit": "tsp", "category": "Produce" },
+      { "id": "sbv_6", "name": "cumin seeds", "amount": 1, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "sbv_7", "name": "fresh cilantro", "amount": 3, "unit": "tbsp", "category": "Produce" },
+      { "id": "sbv_8", "name": "lime", "amount": 1, "unit": "piece", "category": "Produce" },
+      { "id": "sbv_9", "name": "neutral oil", "amount": 3, "unit": "tbsp", "category": "Spices & Oils" }
+    ],
+    "steps": [
+      "Rinse sabudana until water runs clear, soak covered by ½ inch of water for 4 to 5 hours, then drain thoroughly so every pearl is soft yet dry.",
+      "Boil, peel, and mash the potatoes smoothly. Coarsely crush the roasted peanuts, keeping small crunchy bits.",
+      "Combine drained sabudana, mashed potato, crushed peanuts, finely minced green chili, grated ginger, cumin seeds, chopped cilantro, lime juice, and salt. Knead gently into a cohesive mixture.",
+      "Shape with lightly oiled palms into 12 flattened round discs, pressing the edges smooth so they do not crack.",
+      "Shallow-fry in a wide skillet over medium heat with neutral oil for 4 to 5 minutes per side until blistered, puffed, and deep golden. Serve hot with mint chutney."
+    ]
+  },
+  {
+    "id": "seed_kothimbir_vadi",
+    "title": "Kothimbir Vadi",
+    "description": "Savory Maharashtrian Indian snack of steamed and pan-crisped fresh cilantro and gram-flour cakes speckled with toasted sesame seeds and crushed peanuts.",
+    "mealType": "snack",
+    "baseServings": 4,
+    "prepMinutes": 15,
+    "cookMinutes": 25,
+    "imageKey": "kothimbir-vadi",
+    "isFavorite": false,
+    "ingredients": [
+      { "id": "ktv_1", "name": "fresh cilantro", "amount": 2, "unit": "bunch", "category": "Produce" },
+      { "id": "ktv_2", "name": "besan", "amount": 1, "unit": "cup", "category": "Grains & Bakery" },
+      { "id": "ktv_3", "name": "rice flour", "amount": 2, "unit": "tbsp", "category": "Grains & Bakery" },
+      { "id": "ktv_4", "name": "roasted peanuts", "amount": 3, "unit": "tbsp", "category": "Pantry" },
+      { "id": "ktv_5", "name": "sesame seeds", "amount": 2, "unit": "tbsp", "category": "Spices & Oils" },
+      { "id": "ktv_6", "name": "ginger", "amount": 1, "unit": "tsp", "category": "Produce" },
+      { "id": "ktv_7", "name": "garlic", "amount": 2, "unit": "clove", "category": "Produce" },
+      { "id": "ktv_8", "name": "green chili", "amount": 2, "unit": "piece", "category": "Produce" },
+      { "id": "ktv_9", "name": "turmeric powder", "amount": 0.5, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "ktv_10", "name": "cumin seeds", "amount": 1, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "ktv_11", "name": "neutral oil", "amount": 2, "unit": "tbsp", "category": "Spices & Oils" }
+    ],
+    "steps": [
+      "Wash, dry, and finely chop the cilantro leaves and tender stems. Coarsely crush the roasted peanuts and mince the ginger, garlic, and green chili.",
+      "In a bowl, mix cilantro, besan, rice flour, peanuts, half the sesame seeds, aromatics, turmeric, cumin seeds, salt, and 1 tsp oil. Add a few splashes of water until a thick, sticky dough forms.",
+      "Press evenly into a greased shallow pan to ¾-inch thickness and scatter the remaining sesame seeds over top.",
+      "Steam covered over simmering water for 15 minutes until firm and a toothpick comes out clean. Cool completely, then slice into squares or diamonds.",
+      "Pan-sear the squares in the remaining oil over medium heat for 3 minutes per side until golden and crisp. Serve with green chutney."
+    ]
+  },
+  {
+    "id": "seed_hara_bhara_kabab",
+    "title": "Hara Bhara Kabab",
+    "description": "Vibrant emerald-green Indian starter snack of pan-seared spinach, green pea, and potato patties spiced with ginger, cumin, and amchur, crowned with toasted cashews.",
+    "mealType": "snack",
+    "baseServings": 4,
+    "prepMinutes": 20,
+    "cookMinutes": 18,
+    "imageKey": "hara-bhara-kabab",
+    "isFavorite": false,
+    "ingredients": [
+      { "id": "hbk_1", "name": "fresh spinach", "amount": 200, "unit": "g", "category": "Produce" },
+      { "id": "hbk_2", "name": "green peas", "amount": 1, "unit": "cup", "category": "Frozen" },
+      { "id": "hbk_3", "name": "potatoes", "amount": 200, "unit": "g", "category": "Produce" },
+      { "id": "hbk_4", "name": "besan", "amount": 3, "unit": "tbsp", "category": "Grains & Bakery" },
+      { "id": "hbk_5", "name": "cashews", "amount": 12, "unit": "g", "category": "Pantry" },
+      { "id": "hbk_6", "name": "ginger", "amount": 1, "unit": "tsp", "category": "Produce" },
+      { "id": "hbk_7", "name": "green chili", "amount": 1, "unit": "piece", "category": "Produce" },
+      { "id": "hbk_8", "name": "fresh cilantro", "amount": 0.25, "unit": "cup", "category": "Produce" },
+      { "id": "hbk_9", "name": "garam masala", "amount": 0.75, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "hbk_10", "name": "chaat masala", "amount": 0.75, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "hbk_11", "name": "neutral oil", "amount": 2, "unit": "tbsp", "category": "Spices & Oils" }
+    ],
+    "steps": [
+      "Blanch spinach and green peas in boiling salted water for 2 minutes, drain, and rinse with cold water to lock in the bright green color. Squeeze dry.",
+      "Pulse the spinach, peas, cilantro, ginger, and green chili coarsely without adding water.",
+      "Boil, peel, and mash the potatoes. Dry-toast the besan in a skillet for 2 minutes until nutty, then fold into the bowl with the mashed potato, spinach-pea mixture, garam masala, chaat masala, and salt.",
+      "Shape into 10 to 12 neat round patties and gently press a halved cashew into the center of each.",
+      "Pan-sear on a hot griddle with oil over medium heat for 3 to 4 minutes per side until lightly charred and crisp. Serve hot with mint chutney and onion rings."
+    ]
+  },
+  {
+    "id": "seed_paneer_pakora",
+    "title": "Crispy Paneer Pakora",
+    "description": "Popular North Indian rainy-day snack of soft paneer slices layered with vibrant green chutney, dipped in airy carom-seed gram-flour batter and cooked crisp.",
+    "mealType": "snack",
+    "baseServings": 4,
+    "prepMinutes": 15,
+    "cookMinutes": 15,
+    "imageKey": "paneer-pakora",
+    "isFavorite": false,
+    "ingredients": [
+      { "id": "ppk_1", "name": "paneer", "amount": 250, "unit": "g", "category": "Dairy & Eggs" },
+      { "id": "ppk_2", "name": "besan", "amount": 1, "unit": "cup", "category": "Grains & Bakery" },
+      { "id": "ppk_3", "name": "rice flour", "amount": 2, "unit": "tbsp", "category": "Grains & Bakery" },
+      { "id": "ppk_4", "name": "mint chutney", "amount": 2, "unit": "tbsp", "category": "Pantry" },
+      { "id": "ppk_5", "name": "carom seeds", "amount": 0.5, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "ppk_6", "name": "turmeric powder", "amount": 0.5, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "ppk_7", "name": "red chili powder", "amount": 0.5, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "ppk_8", "name": "chaat masala", "amount": 1, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "ppk_9", "name": "baking soda", "amount": 1, "unit": "pinch", "category": "Pantry" },
+      { "id": "ppk_10", "name": "neutral oil", "amount": 3, "unit": "tbsp", "category": "Spices & Oils" }
+    ],
+    "steps": [
+      "Slice paneer into thin rectangular slabs. Lightly sprinkle with half the chaat masala, spread a thin layer of mint chutney on half the slices, and sandwich together. Cut diagonally into triangles.",
+      "Whisk besan, rice flour, crushed carom seeds, turmeric, chili powder, salt, and baking soda with roughly ½ cup water until a smooth, thick coating batter forms.",
+      "Heat oil in a heavy pan over medium heat until shimmering.",
+      "Dip each stuffed paneer triangle into the batter to coat evenly, then fry for 2 to 3 minutes per side until puffed and crisp golden brown.",
+      "Drain on paper towels, dust with the remaining chaat masala, and serve hot with tamarind chutney."
+    ]
+  },
+  {
+    "id": "seed_bread_pakora",
+    "title": "Stuffed Bread Pakora",
+    "description": "Hearty Indian street-food tea snack of soft bread triangles stuffed with turmeric-spiced mashed potato and peas, coated in crisp gram-flour batter.",
+    "mealType": "snack",
+    "baseServings": 4,
+    "prepMinutes": 15,
+    "cookMinutes": 18,
+    "imageKey": "bread-pakora",
+    "isFavorite": false,
+    "ingredients": [
+      { "id": "bpk_1", "name": "sandwich bread", "amount": 8, "unit": "slice", "category": "Grains & Bakery" },
+      { "id": "bpk_2", "name": "potatoes", "amount": 280, "unit": "g", "category": "Produce" },
+      { "id": "bpk_3", "name": "green peas", "amount": 0.33, "unit": "cup", "category": "Frozen" },
+      { "id": "bpk_4", "name": "besan", "amount": 1, "unit": "cup", "category": "Grains & Bakery" },
+      { "id": "bpk_5", "name": "green chili", "amount": 1, "unit": "piece", "category": "Produce" },
+      { "id": "bpk_6", "name": "ginger", "amount": 1, "unit": "tsp", "category": "Produce" },
+      { "id": "bpk_7", "name": "carom seeds", "amount": 0.5, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "bpk_8", "name": "turmeric powder", "amount": 0.5, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "bpk_9", "name": "garam masala", "amount": 0.5, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "bpk_10", "name": "fresh cilantro", "amount": 2, "unit": "tbsp", "category": "Produce" },
+      { "id": "bpk_11", "name": "neutral oil", "amount": 3, "unit": "tbsp", "category": "Spices & Oils" }
+    ],
+    "steps": [
+      "Boil, peel, and mash the potatoes. Mix with thawed green peas, minced green chili, grated ginger, garam masala, half the turmeric, chopped cilantro, and salt.",
+      "Spread the spiced potato filling evenly onto four bread slices, press the remaining slices on top, and cut each sandwich diagonally into two triangles.",
+      "Whisk besan, carom seeds, remaining turmeric, and salt with about ¾ cup water into a smooth batter with a pouring ribbon consistency.",
+      "Dip each sandwich triangle briefly into the batter so all edges seal without soaking through.",
+      "Fry over medium heat in hot oil for 2 to 3 minutes per side until golden and crisp. Drain and serve with mint and tamarind chutneys."
+    ]
+  },
+  {
+    "id": "seed_mirchi_bajji",
+    "title": "Hyderabadi Mirchi Bajji",
+    "description": "Iconic South Indian evening snack of mild green chilies stuffed with tangy tamarind-cumin filling, dipped in spiced gram-flour batter, and topped with minced onion.",
+    "mealType": "snack",
+    "baseServings": 4,
+    "prepMinutes": 15,
+    "cookMinutes": 15,
+    "imageKey": "mirchi-bajji",
+    "isFavorite": false,
+    "ingredients": [
+      { "id": "mbj_1", "name": "mild green chili", "amount": 8, "unit": "piece", "category": "Produce" },
+      { "id": "mbj_2", "name": "besan", "amount": 1, "unit": "cup", "category": "Grains & Bakery" },
+      { "id": "mbj_3", "name": "rice flour", "amount": 2, "unit": "tbsp", "category": "Grains & Bakery" },
+      { "id": "mbj_4", "name": "tamarind paste", "amount": 1.5, "unit": "tbsp", "category": "Pantry" },
+      { "id": "mbj_5", "name": "carom seeds", "amount": 0.5, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "mbj_6", "name": "ground cumin", "amount": 1, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "mbj_7", "name": "red onion", "amount": 0.5, "unit": "piece", "category": "Produce" },
+      { "id": "mbj_8", "name": "fresh cilantro", "amount": 2, "unit": "tbsp", "category": "Produce" },
+      { "id": "mbj_9", "name": "chaat masala", "amount": 0.75, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "mbj_10", "name": "lime", "amount": 1, "unit": "piece", "category": "Produce" },
+      { "id": "mbj_11", "name": "neutral oil", "amount": 3, "unit": "tbsp", "category": "Spices & Oils" }
+    ],
+    "steps": [
+      "Wash and pat the mild long chilies (such as banana or Bhavnagri peppers) dry. Slit lengthwise and scrape out seeds and ribs if less heat is preferred.",
+      "Stir tamarind paste with ground cumin, a pinch of salt, and 1 tsp besan into a thick tangy paste. Tuck a little inside each slit chili.",
+      "Whisk remaining besan, rice flour, carom seeds, and salt with roughly ½ cup water into a thick, glossy batter that clings cleanly.",
+      "Hold each chili by the stem, dip into the batter, and cook in hot oil over medium heat for 4 to 5 minutes until puffed and crisp golden.",
+      "Slit the cooked bajjis lightly down the middle and scatter with finely minced red onion, cilantro, chaat masala, and a squeeze of lime."
+    ]
+  },
+  {
+    "id": "seed_khasta_kachori",
+    "title": "Moong Dal Khasta Kachori",
+    "description": "Flaky, blistered Rajasthani Indian pastry snack filled with aromatic roasted split yellow moong dal spiced with crushed fennel, coriander, and amchur.",
+    "mealType": "snack",
+    "baseServings": 4,
+    "prepMinutes": 30,
+    "cookMinutes": 30,
+    "imageKey": "khasta-kachori",
+    "isFavorite": false,
+    "ingredients": [
+      { "id": "kkc_1", "name": "all-purpose flour", "amount": 1.25, "unit": "cup", "category": "Grains & Bakery" },
+      { "id": "kkc_2", "name": "yellow moong dal", "amount": 0.5, "unit": "cup", "category": "Pantry" },
+      { "id": "kkc_3", "name": "ghee", "amount": 2, "unit": "tbsp", "category": "Spices & Oils" },
+      { "id": "kkc_4", "name": "fennel seeds", "amount": 1, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "kkc_5", "name": "coriander seeds", "amount": 1, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "kkc_6", "name": "cumin seeds", "amount": 0.5, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "kkc_7", "name": "ginger", "amount": 1, "unit": "tsp", "category": "Produce" },
+      { "id": "kkc_8", "name": "besan", "amount": 1, "unit": "tbsp", "category": "Grains & Bakery" },
+      { "id": "kkc_9", "name": "garam masala", "amount": 0.5, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "kkc_10", "name": "neutral oil", "amount": 3, "unit": "tbsp", "category": "Spices & Oils" }
+    ],
+    "steps": [
+      "Soak moong dal for 2 hours, drain well, and pulse coarsely without water. Rub ghee and salt into the flour until crumbly, then knead with cold water into a soft dough; rest 20 minutes.",
+      "Coarsely crush fennel and coriander seeds. Warm 1 tsp oil in a skillet, toast cumin, crushed spices, ginger, and besan for 1 minute, then stir in the coarse dal, garam masala, and salt. Cook 6 minutes until dry and aromatic; cool.",
+      "Divide dough and filling into 8 equal portions. Flatten each dough ball, place a spoonful of filling in the center, pleat shut tightly, and gently pat into a 3-inch disc.",
+      "Cook slowly over low-medium heat in oil for 12 to 15 minutes, turning occasionally, until puffed, blistered, and flaky golden brown.",
+      "Drain and cool slightly so the crust crisps further. Serve warm with tamarind and mint chutneys."
+    ]
+  },
+  {
+    "id": "seed_kutchi_dabeli",
+    "title": "Kutchi Dabeli",
+    "description": "Sweet, spicy, and crunchy Gujarati Indian street snack of butter-toasted pav buns packed with spiced potato masala, roasted peanuts, pomegranate, and fine sev.",
+    "mealType": "snack",
+    "baseServings": 4,
+    "prepMinutes": 15,
+    "cookMinutes": 15,
+    "imageKey": "kutchi-dabeli",
+    "isFavorite": false,
+    "ingredients": [
+      { "id": "kdb_1", "name": "pav", "amount": 4, "unit": "piece", "category": "Grains & Bakery" },
+      { "id": "kdb_2", "name": "potatoes", "amount": 300, "unit": "g", "category": "Produce" },
+      { "id": "kdb_3", "name": "roasted peanuts", "amount": 0.33, "unit": "cup", "category": "Pantry" },
+      { "id": "kdb_4", "name": "nylon sev", "amount": 0.5, "unit": "cup", "category": "Pantry" },
+      { "id": "kdb_5", "name": "pomegranate", "amount": 3, "unit": "tbsp", "category": "Produce" },
+      { "id": "kdb_6", "name": "red onion", "amount": 0.5, "unit": "piece", "category": "Produce" },
+      { "id": "kdb_7", "name": "tamarind chutney", "amount": 3, "unit": "tbsp", "category": "Pantry" },
+      { "id": "kdb_8", "name": "garam masala", "amount": 1.5, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "kdb_9", "name": "red chili powder", "amount": 0.75, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "kdb_10", "name": "butter", "amount": 1.5, "unit": "tbsp", "category": "Dairy & Eggs" },
+      { "id": "kdb_11", "name": "fresh cilantro", "amount": 2, "unit": "tbsp", "category": "Produce" }
+    ],
+    "steps": [
+      "Boil, peel, and mash the potatoes smoothly. Toss roasted peanuts with a pinch of chili powder and salt.",
+      "Warm ½ tbsp butter in a skillet, stir in garam masala, chili powder, and 2 tbsp tamarind chutney for 30 seconds, then fold in mashed potatoes and 3 tbsp water until soft and spreadable.",
+      "Spread the potato masala onto a shallow plate and scatter with finely diced red onion, half the spiced peanuts, pomegranate seeds, and cilantro.",
+      "Slice each pav open like a book without cutting through. Spread a little tamarind chutney inside, pack generously with the layered potato filling, and roll the exposed edges in nylon sev and remaining peanuts.",
+      "Toast the stuffed pav on a hot griddle with the remaining butter for 2 minutes per side until lightly crisp and warm. Serve right away."
+    ]
+  },
+  {
+    "id": "seed_khandvi",
+    "title": "Gujarati Khandvi",
+    "description": "Delicate, silky Gujarati Indian snack of rolled gram-flour and spiced buttermilk ribbons finished with mustard seed, toasted sesame, curry leaf, and coconut tempering.",
+    "mealType": "snack",
+    "baseServings": 4,
+    "prepMinutes": 10,
+    "cookMinutes": 15,
+    "imageKey": "khandvi",
+    "isFavorite": false,
+    "ingredients": [
+      { "id": "khv_1", "name": "besan", "amount": 0.75, "unit": "cup", "category": "Grains & Bakery" },
+      { "id": "khv_2", "name": "plain yogurt", "amount": 0.75, "unit": "cup", "category": "Dairy & Eggs" },
+      { "id": "khv_3", "name": "ginger", "amount": 1, "unit": "tsp", "category": "Produce" },
+      { "id": "khv_4", "name": "green chili", "amount": 1, "unit": "piece", "category": "Produce" },
+      { "id": "khv_5", "name": "turmeric powder", "amount": 0.25, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "khv_6", "name": "mustard seeds", "amount": 1, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "khv_7", "name": "sesame seeds", "amount": 1.5, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "khv_8", "name": "curry leaves", "amount": 8, "unit": "piece", "category": "Produce" },
+      { "id": "khv_9", "name": "grated coconut", "amount": 2, "unit": "tbsp", "category": "Produce" },
+      { "id": "khv_10", "name": "fresh cilantro", "amount": 2, "unit": "tbsp", "category": "Produce" },
+      { "id": "khv_11", "name": "neutral oil", "amount": 1, "unit": "tbsp", "category": "Spices & Oils" }
+    ],
+    "steps": [
+      "Whisk besan, yogurt, 1½ cups water, finely grated ginger, minced chili, turmeric, and salt until completely lump-free.",
+      "Cook in a heavy saucepan over medium-low heat, stirring continuously for 8 to 10 minutes until thick, glossy, and pulling away slightly from the sides.",
+      "Immediately spread the hot batter paper-thin onto the back of clean, ungreased baking sheets using an offset spatula. Let cool 5 minutes until set.",
+      "Score into 2-inch strips and gently roll each strip tightly into neat pinwheels. Arrange on a serving platter.",
+      "Warm oil in a small pan, crackle mustard seeds, sesame seeds, and curry leaves, and spoon over the rolls. Garnish with grated coconut and chopped cilantro."
+    ]
+  },
+  {
+    "id": "seed_moong_dal_pakora",
+    "title": "Moong Dal Pakora (Mangode)",
+    "description": "Crispy golden North Indian tea-time snack of coarsely ground soaked split yellow moong lentil fritters seasoned with ginger, fennel, cumin, and chopped onion.",
+    "mealType": "snack",
+    "baseServings": 4,
+    "prepMinutes": 20,
+    "cookMinutes": 15,
+    "imageKey": "moong-dal-pakora",
+    "isFavorite": false,
+    "ingredients": [
+      { "id": "mdp_1", "name": "yellow moong dal", "amount": 1, "unit": "cup", "category": "Pantry" },
+      { "id": "mdp_2", "name": "red onion", "amount": 1, "unit": "piece", "category": "Produce" },
+      { "id": "mdp_3", "name": "ginger", "amount": 1, "unit": "tbsp", "category": "Produce" },
+      { "id": "mdp_4", "name": "green chili", "amount": 2, "unit": "piece", "category": "Produce" },
+      { "id": "mdp_5", "name": "fennel seeds", "amount": 0.75, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "mdp_6", "name": "cumin seeds", "amount": 0.75, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "mdp_7", "name": "turmeric powder", "amount": 0.25, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "mdp_8", "name": "fresh cilantro", "amount": 3, "unit": "tbsp", "category": "Produce" },
+      { "id": "mdp_9", "name": "neutral oil", "amount": 3, "unit": "tbsp", "category": "Spices & Oils" }
+    ],
+    "steps": [
+      "Rinse and soak yellow moong dal in water for 3 hours, then drain thoroughly in a colander.",
+      "Pulse the drained dal with ginger and green chilies into a thick, coarse batter using at most 1 to 2 tbsp water. Beat briskly with a spoon for 2 minutes to aerate.",
+      "Fold in finely diced red onion, fennel seeds, cumin seeds, turmeric, chopped cilantro, and salt.",
+      "Drop rough walnut-sized spoonfuls into hot oil over medium heat and cook for 4 to 5 minutes, turning occasionally, until deeply crisp and golden.",
+      "Drain on paper towels and serve piping hot with green mint chutney and masala chai."
+    ]
+  },
+  {
+    "id": "seed_punugulu",
+    "title": "Andhra Punugulu",
+    "description": "Crispy South Indian street-side snack from Andhra Pradesh made by frying bite-sized rounds of fermented idli-dosa batter studded with onion, cumin, and curry leaves.",
+    "mealType": "snack",
+    "baseServings": 4,
+    "prepMinutes": 10,
+    "cookMinutes": 14,
+    "imageKey": "punugulu",
+    "isFavorite": false,
+    "ingredients": [
+      { "id": "png_1", "name": "idli batter", "amount": 2, "unit": "cup", "category": "Dairy & Eggs" },
+      { "id": "png_2", "name": "rice flour", "amount": 2, "unit": "tbsp", "category": "Grains & Bakery" },
+      { "id": "png_3", "name": "red onion", "amount": 1, "unit": "piece", "category": "Produce" },
+      { "id": "png_4", "name": "green chili", "amount": 2, "unit": "piece", "category": "Produce" },
+      { "id": "png_5", "name": "ginger", "amount": 1, "unit": "tsp", "category": "Produce" },
+      { "id": "png_6", "name": "cumin seeds", "amount": 1, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "png_7", "name": "curry leaves", "amount": 10, "unit": "piece", "category": "Produce" },
+      { "id": "png_8", "name": "fresh cilantro", "amount": 2, "unit": "tbsp", "category": "Produce" },
+      { "id": "png_9", "name": "neutral oil", "amount": 3, "unit": "tbsp", "category": "Spices & Oils" }
+    ],
+    "steps": [
+      "Stir rice flour into thick fermented idli or dosa batter to help it hold a crisp round shape.",
+      "Fold in finely chopped red onion, minced green chili, grated ginger, cumin seeds, torn curry leaves, chopped cilantro, and a pinch of salt.",
+      "Heat oil over medium heat until a tiny drop of batter rises steadily to the surface.",
+      "Using wet fingers or a small spoon, drop bite-sized rounds into the oil without crowding. Cook 4 minutes, turning gently, until crisp golden outside and fluffy inside.",
+      "Drain and serve hot with ginger chutney or peanut chutney."
+    ]
+  },
+  {
+    "id": "seed_maddur_vada",
+    "title": "Karnataka Maddur Vada",
+    "description": "Crunchy flat South Indian tea-time snack from Karnataka made with semolina, rice flour, caramelized-sweet onion, curry leaves, green chili, and crushed cashews.",
+    "mealType": "snack",
+    "baseServings": 4,
+    "prepMinutes": 15,
+    "cookMinutes": 18,
+    "imageKey": "maddur-vada",
+    "isFavorite": false,
+    "ingredients": [
+      { "id": "mdv_1", "name": "rice flour", "amount": 0.75, "unit": "cup", "category": "Grains & Bakery" },
+      { "id": "mdv_2", "name": "semolina", "amount": 0.5, "unit": "cup", "category": "Grains & Bakery" },
+      { "id": "mdv_3", "name": "all-purpose flour", "amount": 0.25, "unit": "cup", "category": "Grains & Bakery" },
+      { "id": "mdv_4", "name": "red onion", "amount": 1.5, "unit": "piece", "category": "Produce" },
+      { "id": "mdv_5", "name": "cashews", "amount": 2, "unit": "tbsp", "category": "Pantry" },
+      { "id": "mdv_6", "name": "green chili", "amount": 2, "unit": "piece", "category": "Produce" },
+      { "id": "mdv_7", "name": "ginger", "amount": 1, "unit": "tsp", "category": "Produce" },
+      { "id": "mdv_8", "name": "curry leaves", "amount": 10, "unit": "piece", "category": "Produce" },
+      { "id": "mdv_9", "name": "fresh cilantro", "amount": 2, "unit": "tbsp", "category": "Produce" },
+      { "id": "mdv_10", "name": "neutral oil", "amount": 3, "unit": "tbsp", "category": "Spices & Oils" }
+    ],
+    "steps": [
+      "Thinly slice and finely chop the onions. Toss them with salt in a mixing bowl and let sit 5 minutes to release moisture.",
+      "Add rice flour, fine semolina, all-purpose flour, roughly chopped cashews, minced green chili, grated ginger, chopped curry leaves, and cilantro. Drizzle in 1 tbsp hot oil and rub through with your fingers.",
+      "Sprinkle just a few teaspoons of water at a time to bring together a firm, non-sticky dough.",
+      "Divide into 10 balls and pat each thinly on parchment or a greased palm into crisp flat 3-inch discs.",
+      "Fry over medium heat in oil for 5 to 6 minutes until richly golden and shattering-crisp. Serve with coconut chutney or filter coffee."
+    ]
+  },
+  {
+    "id": "seed_masala_corn",
+    "title": "Butter Masala Corn Chaat",
+    "description": "Quick 10-minute Indian mall-style snack of steaming sweet corn kernels tossed with melted butter, zesty lime juice, red chili powder, chaat masala, and cilantro.",
+    "mealType": "snack",
+    "baseServings": 2,
+    "prepMinutes": 5,
+    "cookMinutes": 6,
+    "imageKey": "masala-corn",
+    "isFavorite": false,
+    "ingredients": [
+      { "id": "msc_1", "name": "sweet corn", "amount": 2, "unit": "cup", "category": "Frozen" },
+      { "id": "msc_2", "name": "butter", "amount": 1, "unit": "tbsp", "category": "Dairy & Eggs" },
+      { "id": "msc_3", "name": "chaat masala", "amount": 1, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "msc_4", "name": "red chili powder", "amount": 0.5, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "msc_5", "name": "roasted cumin", "amount": 0.5, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "msc_6", "name": "lime", "amount": 1, "unit": "piece", "category": "Produce" },
+      { "id": "msc_7", "name": "fresh cilantro", "amount": 2, "unit": "tbsp", "category": "Produce" }
+    ],
+    "steps": [
+      "Boil or steam the sweet corn kernels in lightly salted water for 5 minutes until plump and piping hot. Drain thoroughly.",
+      "Transfer the hot corn to a mixing bowl and immediately stir in the butter until melted and glossy.",
+      "Toss with chaat masala, red chili powder, roasted cumin, and a pinch of salt to taste.",
+      "Finish with freshly squeezed lime juice and chopped cilantro. Spoon into warm cups and serve immediately."
+    ]
+  }
+]

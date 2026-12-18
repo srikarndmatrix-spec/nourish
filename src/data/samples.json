@@ -1,0 +1,391 @@
+{
+  "version": 5,
+  "description": "Starter recipes, weekly meal schedule, and extra grocery items for Nourish.",
+  "recipes": [
+    {
+      "id": "seed_salmon_herb",
+      "title": "Lemon Herb Seared Salmon",
+      "description": "Crisp-skinned salmon fillets paired with charred broccolini, roasted baby potatoes, and fresh dill.",
+      "mealType": "dinner",
+      "baseServings": 2,
+      "prepMinutes": 10,
+      "cookMinutes": 20,
+      "imageKey": "salmon-herb",
+      "isFavorite": true,
+      "ingredients": [
+        { "id": "sal_1", "name": "salmon fillet", "amount": 340, "unit": "g", "category": "Meat & Seafood" },
+        { "id": "sal_2", "name": "broccolini", "amount": 1, "unit": "bunch", "category": "Produce" },
+        { "id": "sal_3", "name": "baby potatoes", "amount": 300, "unit": "g", "category": "Produce" },
+        { "id": "sal_4", "name": "lemon", "amount": 1, "unit": "piece", "category": "Produce" },
+        { "id": "sal_5", "name": "garlic", "amount": 2, "unit": "clove", "category": "Produce" },
+        { "id": "sal_6", "name": "fresh dill", "amount": 2, "unit": "tbsp", "category": "Produce" },
+        { "id": "sal_7", "name": "olive oil", "amount": 2, "unit": "tbsp", "category": "Spices & Oils" }
+      ],
+      "steps": [
+        "Heat the oven to 210°C (410°F). Halve the baby potatoes and toss with half the olive oil, salt, and pepper on a sheet pan. Roast for 14 minutes.",
+        "Add trimmed broccolini and minced garlic to the pan; toss and roast 6 minutes more until lightly charred.",
+        "Pat the salmon dry, season with salt and pepper, and sear skin-side down in a hot skillet with the remaining olive oil for 4 minutes. Flip and cook 2 minutes.",
+        "Finish with fresh lemon juice, zest, and chopped dill before plating."
+      ]
+    },
+    {
+      "id": "seed_shakshuka",
+      "title": "Spiced Tomato Shakshuka",
+      "description": "Softly poached eggs nestled in a smoky cumin-tomato sauce with crumbled feta and toasted sourdough.",
+      "mealType": "breakfast",
+      "baseServings": 2,
+      "prepMinutes": 10,
+      "cookMinutes": 18,
+      "imageKey": "shakshuka",
+      "isFavorite": true,
+      "ingredients": [
+        { "id": "sha_1", "name": "eggs", "amount": 4, "unit": "piece", "category": "Dairy & Eggs" },
+        { "id": "sha_2", "name": "crushed tomatoes", "amount": 1, "unit": "can", "category": "Pantry" },
+        { "id": "sha_3", "name": "yellow onion", "amount": 0.5, "unit": "piece", "category": "Produce" },
+        { "id": "sha_4", "name": "garlic", "amount": 3, "unit": "clove", "category": "Produce" },
+        { "id": "sha_5", "name": "feta cheese", "amount": 60, "unit": "g", "category": "Dairy & Eggs" },
+        { "id": "sha_6", "name": "flat-leaf parsley", "amount": 2, "unit": "tbsp", "category": "Produce" },
+        { "id": "sha_7", "name": "sourdough bread", "amount": 2, "unit": "slice", "category": "Grains & Bakery" },
+        { "id": "sha_8", "name": "ground cumin", "amount": 1, "unit": "tsp", "category": "Spices & Oils" },
+        { "id": "sha_9", "name": "olive oil", "amount": 1, "unit": "tbsp", "category": "Spices & Oils" }
+      ],
+      "steps": [
+        "Warm olive oil in a cast-iron skillet over medium heat. Soften diced onion for 5 minutes, then stir in minced garlic and cumin for 1 minute.",
+        "Pour in crushed tomatoes, season with salt and pepper, and simmer uncovered for 8 minutes until slightly thickened.",
+        "Make four shallow wells and crack an egg into each. Cover and cook 4 to 5 minutes until whites are set and yolks remain jammy.",
+        "Scatter crumbled feta and parsley over top. Serve warm with toasted sourdough."
+      ]
+    },
+    {
+      "id": "seed_chicken_farro",
+      "title": "Herb Chicken & Farro Bowl",
+      "description": "Seared herb-marinated chicken breast layered over nutty farro, crisp cucumber, tomatoes, and lemon tahini.",
+      "mealType": "lunch",
+      "baseServings": 4,
+      "prepMinutes": 15,
+      "cookMinutes": 25,
+      "imageKey": "chicken-farro",
+      "isFavorite": true,
+      "ingredients": [
+        { "id": "chk_1", "name": "chicken breast", "amount": 600, "unit": "g", "category": "Meat & Seafood" },
+        { "id": "chk_2", "name": "farro", "amount": 1.5, "unit": "cup", "category": "Grains & Bakery" },
+        { "id": "chk_3", "name": "cherry tomatoes", "amount": 250, "unit": "g", "category": "Produce" },
+        { "id": "chk_4", "name": "cucumber", "amount": 1, "unit": "piece", "category": "Produce" },
+        { "id": "chk_5", "name": "red onion", "amount": 0.5, "unit": "piece", "category": "Produce" },
+        { "id": "chk_6", "name": "tahini", "amount": 3, "unit": "tbsp", "category": "Pantry" },
+        { "id": "chk_7", "name": "lemon", "amount": 1, "unit": "piece", "category": "Produce" },
+        { "id": "chk_8", "name": "olive oil", "amount": 2, "unit": "tbsp", "category": "Spices & Oils" },
+        { "id": "chk_9", "name": "fresh mint", "amount": 3, "unit": "tbsp", "category": "Produce" }
+      ],
+      "steps": [
+        "Rinse farro and simmer in salted boiling water for 22 minutes until tender with a light chew. Drain and let cool slightly.",
+        "Season chicken breasts with olive oil, salt, pepper, and lemon zest. Sear in a hot skillet for 5 to 6 minutes per side until cooked through; rest 5 minutes, then slice.",
+        "Whisk tahini, lemon juice, and 2 tablespoons of warm water until pourable. Season with a pinch of salt.",
+        "Divide farro, halved cherry tomatoes, sliced cucumber, thin red onion, mint, and chicken across four bowls or prep containers. Drizzle with tahini just before serving."
+      ]
+    },
+    {
+      "id": "seed_lentil_curry",
+      "title": "Red Lentil & Spinach Dal",
+      "description": "Velvety spiced Indian red lentils simmered with coconut milk, fresh ginger, wilted spinach, and steamed jasmine rice.",
+      "mealType": "dinner",
+      "baseServings": 4,
+      "prepMinutes": 10,
+      "cookMinutes": 25,
+      "imageKey": "lentil-curry",
+      "isFavorite": false,
+      "ingredients": [
+        { "id": "dal_1", "name": "red lentils", "amount": 1.5, "unit": "cup", "category": "Pantry" },
+        { "id": "dal_2", "name": "coconut milk", "amount": 1, "unit": "can", "category": "Pantry" },
+        { "id": "dal_3", "name": "baby spinach", "amount": 120, "unit": "g", "category": "Produce" },
+        { "id": "dal_4", "name": "yellow onion", "amount": 1, "unit": "piece", "category": "Produce" },
+        { "id": "dal_5", "name": "garlic", "amount": 3, "unit": "clove", "category": "Produce" },
+        { "id": "dal_6", "name": "fresh ginger", "amount": 1, "unit": "tbsp", "category": "Produce" },
+        { "id": "dal_7", "name": "jasmine rice", "amount": 1.5, "unit": "cup", "category": "Grains & Bakery" },
+        { "id": "dal_8", "name": "ground turmeric", "amount": 1, "unit": "tsp", "category": "Spices & Oils" },
+        { "id": "dal_9", "name": "ground cumin", "amount": 1.5, "unit": "tsp", "category": "Spices & Oils" },
+        { "id": "dal_10", "name": "fresh cilantro", "amount": 0.25, "unit": "cup", "category": "Produce" }
+      ],
+      "steps": [
+        "Cook rinsed jasmine rice according to package directions while preparing the dal.",
+        "Sauté diced onion in a deep saucepan for 5 minutes. Add garlic, grated ginger, turmeric, and cumin; cook until fragrant.",
+        "Stir in rinsed red lentils, coconut milk, and 2 cups water. Bring to a boil, then simmer gently for 18 minutes, stirring occasionally, until creamy.",
+        "Fold in baby spinach until wilted. Season to taste and serve alongside jasmine rice topped with cilantro."
+      ]
+    },
+    {
+      "id": "seed_overnight_oats",
+      "title": "Blueberry Cardamom Oats",
+      "description": "Make-ahead rolled oats steeped with Greek yogurt, chia seeds, warm cardamom, fresh berries, and toasted almonds.",
+      "mealType": "breakfast",
+      "baseServings": 2,
+      "prepMinutes": 8,
+      "cookMinutes": 0,
+      "imageKey": "overnight-oats",
+      "isFavorite": true,
+      "ingredients": [
+        { "id": "oat_1", "name": "rolled oats", "amount": 1, "unit": "cup", "category": "Grains & Bakery" },
+        { "id": "oat_2", "name": "greek yogurt", "amount": 0.5, "unit": "cup", "category": "Dairy & Eggs" },
+        { "id": "oat_3", "name": "oat milk", "amount": 1, "unit": "cup", "category": "Dairy & Eggs" },
+        { "id": "oat_4", "name": "chia seeds", "amount": 1, "unit": "tbsp", "category": "Pantry" },
+        { "id": "oat_5", "name": "blueberries", "amount": 150, "unit": "g", "category": "Produce" },
+        { "id": "oat_6", "name": "sliced almonds", "amount": 3, "unit": "tbsp", "category": "Pantry" },
+        { "id": "oat_7", "name": "maple syrup", "amount": 1, "unit": "tbsp", "category": "Pantry" },
+        { "id": "oat_8", "name": "ground cardamom", "amount": 0.5, "unit": "tsp", "category": "Spices & Oils" }
+      ],
+      "steps": [
+        "Whisk oat milk, Greek yogurt, chia seeds, maple syrup, cardamom, and a tiny pinch of salt in a bowl.",
+        "Fold in rolled oats and divide evenly between two lidded jars or bowls. Refrigerate overnight or at least 4 hours.",
+        "Top with fresh blueberries and toasted sliced almonds just before eating."
+      ]
+    },
+    {
+      "id": "seed_roasted_squash",
+      "title": "Roasted Squash & Sage Rigatoni",
+      "description": "Caramelized butternut squash tossed with al dente rigatoni, brown butter, crisp sage leaves, and shaved parmesan.",
+      "mealType": "dinner",
+      "baseServings": 4,
+      "prepMinutes": 15,
+      "cookMinutes": 30,
+      "imageKey": "roasted-squash",
+      "isFavorite": false,
+      "ingredients": [
+        { "id": "sq_1", "name": "rigatoni pasta", "amount": 350, "unit": "g", "category": "Grains & Bakery" },
+        { "id": "sq_2", "name": "butternut squash", "amount": 600, "unit": "g", "category": "Produce" },
+        { "id": "sq_3", "name": "unsalted butter", "amount": 4, "unit": "tbsp", "category": "Dairy & Eggs" },
+        { "id": "sq_4", "name": "fresh sage", "amount": 12, "unit": "piece", "category": "Produce" },
+        { "id": "sq_5", "name": "parmesan cheese", "amount": 60, "unit": "g", "category": "Dairy & Eggs" },
+        { "id": "sq_6", "name": "garlic", "amount": 2, "unit": "clove", "category": "Produce" },
+        { "id": "sq_7", "name": "olive oil", "amount": 1, "unit": "tbsp", "category": "Spices & Oils" }
+      ],
+      "steps": [
+        "Roast cubed butternut squash with olive oil, salt, and pepper at 210°C (410°F) for 25 minutes until caramelized at the edges.",
+        "Boil rigatoni in well-salted water until al dente; reserve 1 cup of pasta cooking water before draining.",
+        "Melt butter in a wide skillet until nutty and golden. Fry whole sage leaves and sliced garlic for 45 seconds until crisp.",
+        "Toss pasta, roasted squash, and splashes of pasta water into the skillet to form a glossy sauce. Finish with shaved parmesan and cracked black pepper."
+      ]
+    },
+    {
+      "id": "seed_herb_labneh",
+      "title": "Whipped Labneh & Seeded Crackers",
+      "description": "Cool strained yogurt swirled with good olive oil, lemon zest, crisp cucumber spears, and seeded crackers.",
+      "mealType": "snack",
+      "baseServings": 2,
+      "prepMinutes": 5,
+      "cookMinutes": 0,
+      "imageKey": "typographic",
+      "isFavorite": false,
+      "ingredients": [
+        { "id": "lab_1", "name": "greek yogurt", "amount": 1, "unit": "cup", "category": "Dairy & Eggs" },
+        { "id": "lab_2", "name": "cucumber", "amount": 1, "unit": "piece", "category": "Produce" },
+        { "id": "lab_3", "name": "seeded crackers", "amount": 100, "unit": "g", "category": "Grains & Bakery" },
+        { "id": "lab_4", "name": "olive oil", "amount": 1, "unit": "tbsp", "category": "Spices & Oils" },
+        { "id": "lab_5", "name": "lemon", "amount": 0.5, "unit": "piece", "category": "Produce" },
+        { "id": "lab_6", "name": "zaatar", "amount": 1, "unit": "tsp", "category": "Spices & Oils" }
+      ],
+      "steps": [
+        "Spoon thick Greek yogurt onto a shallow plate and swirl with the back of a spoon.",
+        "Drizzle with olive oil, grate fresh lemon zest over top, and sprinkle with zaatar.",
+        "Serve immediately alongside chilled cucumber spears and seeded crackers."
+      ]
+    },
+    {
+      "id": "seed_masala_poha",
+      "title": "Masala Poha",
+      "description": "A bright Indian breakfast of flattened rice tossed with toasted peanuts, mustard seeds, curry leaves, turmeric, and lime.",
+      "mealType": "breakfast",
+      "baseServings": 2,
+      "prepMinutes": 10,
+      "cookMinutes": 12,
+      "imageKey": "masala-poha",
+      "isFavorite": false,
+      "ingredients": [
+        { "id": "poh_1", "name": "flattened rice", "amount": 1.5, "unit": "cup", "category": "Grains & Bakery" },
+        { "id": "poh_2", "name": "roasted peanuts", "amount": 3, "unit": "tbsp", "category": "Pantry" },
+        { "id": "poh_3", "name": "red onion", "amount": 0.5, "unit": "piece", "category": "Produce" },
+        { "id": "poh_4", "name": "green chili", "amount": 1, "unit": "piece", "category": "Produce" },
+        { "id": "poh_5", "name": "curry leaves", "amount": 10, "unit": "piece", "category": "Produce" },
+        { "id": "poh_6", "name": "mustard seeds", "amount": 0.75, "unit": "tsp", "category": "Spices & Oils" },
+        { "id": "poh_7", "name": "ground turmeric", "amount": 0.5, "unit": "tsp", "category": "Spices & Oils" },
+        { "id": "poh_8", "name": "olive oil", "amount": 1.5, "unit": "tbsp", "category": "Spices & Oils" },
+        { "id": "poh_9", "name": "fresh cilantro", "amount": 2, "unit": "tbsp", "category": "Produce" },
+        { "id": "poh_10", "name": "lime", "amount": 0.5, "unit": "piece", "category": "Produce" }
+      ],
+      "steps": [
+        "Rinse flattened rice gently in a fine-mesh strainer under cool water for 15 seconds until softened but still separate. Drain well and toss with turmeric and a pinch of salt.",
+        "Warm oil in a wide skillet over medium heat. Add mustard seeds and let them pop, then stir in peanuts, curry leaves, and sliced green chili for 1 minute.",
+        "Add finely diced red onion and sauté 3 to 4 minutes until translucent and lightly sweet.",
+        "Fold in the drained poha with a splash of water, cover, and steam on low heat for 3 minutes. Finish off the heat with chopped cilantro and fresh lime juice."
+      ]
+    },
+    {
+      "id": "seed_chana_masala",
+      "title": "Chana Masala",
+      "description": "Classic North Indian chickpeas simmered in a tangy tomato-onion gravy with toasted cumin, coriander, ginger, and garam masala.",
+      "mealType": "lunch",
+      "baseServings": 4,
+      "prepMinutes": 10,
+      "cookMinutes": 25,
+      "imageKey": "chana-masala",
+      "isFavorite": true,
+      "ingredients": [
+        { "id": "chn_1", "name": "chickpeas", "amount": 2, "unit": "can", "category": "Pantry" },
+        { "id": "chn_2", "name": "crushed tomatoes", "amount": 1, "unit": "can", "category": "Pantry" },
+        { "id": "chn_3", "name": "yellow onion", "amount": 1, "unit": "piece", "category": "Produce" },
+        { "id": "chn_4", "name": "garlic", "amount": 4, "unit": "clove", "category": "Produce" },
+        { "id": "chn_5", "name": "fresh ginger", "amount": 1, "unit": "tbsp", "category": "Produce" },
+        { "id": "chn_6", "name": "ground cumin", "amount": 1.5, "unit": "tsp", "category": "Spices & Oils" },
+        { "id": "chn_7", "name": "ground coriander", "amount": 1.5, "unit": "tsp", "category": "Spices & Oils" },
+        { "id": "chn_8", "name": "garam masala", "amount": 1, "unit": "tsp", "category": "Spices & Oils" },
+        { "id": "chn_9", "name": "ground turmeric", "amount": 0.5, "unit": "tsp", "category": "Spices & Oils" },
+        { "id": "chn_10", "name": "olive oil", "amount": 2, "unit": "tbsp", "category": "Spices & Oils" },
+        { "id": "chn_11", "name": "fresh cilantro", "amount": 0.25, "unit": "cup", "category": "Produce" },
+        { "id": "chn_12", "name": "lemon", "amount": 0.5, "unit": "piece", "category": "Produce" }
+      ],
+      "steps": [
+        "Heat oil in a heavy saucepan over medium heat. Cook finely diced yellow onion with a pinch of salt for 7 to 8 minutes until deeply golden.",
+        "Stir in minced garlic, grated ginger, cumin, coriander, and turmeric; sauté 1 minute until aromatic.",
+        "Pour in crushed tomatoes and simmer 5 minutes until slightly reduced, then add drained chickpeas and 1 cup of water.",
+        "Simmer uncovered for 12 to 15 minutes, lightly mashing a few chickpeas to thicken the gravy. Stir in garam masala, lemon juice, and fresh cilantro before serving."
+      ]
+    },
+    {
+      "id": "seed_palak_paneer",
+      "title": "Palak Paneer",
+      "description": "Golden seared paneer folded into a silky Indian spinach gravy scented with garlic, fresh ginger, cumin, and garam masala.",
+      "mealType": "dinner",
+      "baseServings": 4,
+      "prepMinutes": 15,
+      "cookMinutes": 25,
+      "imageKey": "palak-paneer",
+      "isFavorite": true,
+      "ingredients": [
+        { "id": "pal_1", "name": "paneer", "amount": 400, "unit": "g", "category": "Dairy & Eggs" },
+        { "id": "pal_2", "name": "baby spinach", "amount": 350, "unit": "g", "category": "Produce" },
+        { "id": "pal_3", "name": "yellow onion", "amount": 1, "unit": "piece", "category": "Produce" },
+        { "id": "pal_4", "name": "garlic", "amount": 4, "unit": "clove", "category": "Produce" },
+        { "id": "pal_5", "name": "fresh ginger", "amount": 1, "unit": "tbsp", "category": "Produce" },
+        { "id": "pal_6", "name": "heavy cream", "amount": 3, "unit": "tbsp", "category": "Dairy & Eggs" },
+        { "id": "pal_7", "name": "ghee", "amount": 2, "unit": "tbsp", "category": "Dairy & Eggs" },
+        { "id": "pal_8", "name": "cumin seeds", "amount": 1, "unit": "tsp", "category": "Spices & Oils" },
+        { "id": "pal_9", "name": "garam masala", "amount": 1, "unit": "tsp", "category": "Spices & Oils" },
+        { "id": "pal_10", "name": "basmati rice", "amount": 1.5, "unit": "cup", "category": "Grains & Bakery" }
+      ],
+      "steps": [
+        "Blanch baby spinach in boiling salted water for 1 minute, then transfer straight to cold water to keep its bright emerald color. Drain and blend into a smooth purée with a splash of water.",
+        "Cut paneer into bite-sized cubes. Warm half the ghee in a skillet and pan-sear paneer until lightly golden on two sides; set aside.",
+        "Add remaining ghee to the pan and sizzle cumin seeds for 30 seconds. Sauté diced onion for 6 minutes until soft, then cook garlic and ginger for 1 minute.",
+        "Pour in the spinach purée, garam masala, and salt; simmer gently for 6 minutes. Fold in the seared paneer and heavy cream, warm through 2 minutes, and serve with steamed basmati rice."
+      ]
+    },
+    {
+      "id": "seed_chicken_tikka_masala",
+      "title": "Chicken Tikka Masala",
+      "description": "Charred yogurt-marinated chicken simmered in a velvety spiced Indian tomato-cream sauce, served over fluffy basmati rice.",
+      "mealType": "dinner",
+      "baseServings": 4,
+      "prepMinutes": 20,
+      "cookMinutes": 30,
+      "imageKey": "chicken-tikka",
+      "isFavorite": true,
+      "ingredients": [
+        { "id": "tik_1", "name": "chicken thighs", "amount": 700, "unit": "g", "category": "Meat & Seafood" },
+        { "id": "tik_2", "name": "greek yogurt", "amount": 0.5, "unit": "cup", "category": "Dairy & Eggs" },
+        { "id": "tik_3", "name": "crushed tomatoes", "amount": 1, "unit": "can", "category": "Pantry" },
+        { "id": "tik_4", "name": "heavy cream", "amount": 0.5, "unit": "cup", "category": "Dairy & Eggs" },
+        { "id": "tik_5", "name": "yellow onion", "amount": 1, "unit": "piece", "category": "Produce" },
+        { "id": "tik_6", "name": "garlic", "amount": 4, "unit": "clove", "category": "Produce" },
+        { "id": "tik_7", "name": "fresh ginger", "amount": 1.5, "unit": "tbsp", "category": "Produce" },
+        { "id": "tik_8", "name": "garam masala", "amount": 2, "unit": "tsp", "category": "Spices & Oils" },
+        { "id": "tik_9", "name": "ground cumin", "amount": 1.5, "unit": "tsp", "category": "Spices & Oils" },
+        { "id": "tik_10", "name": "smoked paprika", "amount": 1.5, "unit": "tsp", "category": "Spices & Oils" },
+        { "id": "tik_11", "name": "ghee", "amount": 2, "unit": "tbsp", "category": "Dairy & Eggs" },
+        { "id": "tik_12", "name": "basmati rice", "amount": 1.5, "unit": "cup", "category": "Grains & Bakery" },
+        { "id": "tik_13", "name": "fresh cilantro", "amount": 0.25, "unit": "cup", "category": "Produce" }
+      ],
+      "steps": [
+        "Toss cubed chicken thighs with Greek yogurt, half the garlic and ginger, 1 teaspoon garam masala, paprika, and salt. Rest 15 minutes while cooking rinsed basmati rice.",
+        "Sear the marinated chicken in a hot skillet with half the ghee for 6 to 7 minutes until charred at the edges; transfer to a plate.",
+        "In the same pan, warm remaining ghee and soften diced onion for 6 minutes. Stir in remaining garlic, ginger, cumin, and garam masala for 1 minute.",
+        "Add crushed tomatoes and simmer 10 minutes until thickened. Stir in heavy cream and return the chicken with its juices; simmer 6 minutes until cooked through and garnish with cilantro."
+      ]
+    },
+    {
+      "id": "seed_vegetable_biryani",
+      "title": "Vegetable Biryani",
+      "description": "Fragrant Indian layered basmati rice cooked with spiced carrots, peas, potatoes, caramelized onion, cashews, and fresh mint.",
+      "mealType": "lunch",
+      "baseServings": 4,
+      "prepMinutes": 20,
+      "cookMinutes": 35,
+      "imageKey": "veg-biryani",
+      "isFavorite": false,
+      "ingredients": [
+        { "id": "bir_1", "name": "basmati rice", "amount": 1.5, "unit": "cup", "category": "Grains & Bakery" },
+        { "id": "bir_2", "name": "carrots", "amount": 2, "unit": "piece", "category": "Produce" },
+        { "id": "bir_3", "name": "baby potatoes", "amount": 250, "unit": "g", "category": "Produce" },
+        { "id": "bir_4", "name": "green peas", "amount": 1, "unit": "cup", "category": "Frozen" },
+        { "id": "bir_5", "name": "yellow onion", "amount": 1.5, "unit": "piece", "category": "Produce" },
+        { "id": "bir_6", "name": "greek yogurt", "amount": 0.5, "unit": "cup", "category": "Dairy & Eggs" },
+        { "id": "bir_7", "name": "ghee", "amount": 2, "unit": "tbsp", "category": "Dairy & Eggs" },
+        { "id": "bir_8", "name": "garlic", "amount": 3, "unit": "clove", "category": "Produce" },
+        { "id": "bir_9", "name": "fresh ginger", "amount": 1, "unit": "tbsp", "category": "Produce" },
+        { "id": "bir_10", "name": "garam masala", "amount": 1.5, "unit": "tsp", "category": "Spices & Oils" },
+        { "id": "bir_11", "name": "ground turmeric", "amount": 0.5, "unit": "tsp", "category": "Spices & Oils" },
+        { "id": "bir_12", "name": "raw cashews", "amount": 3, "unit": "tbsp", "category": "Pantry" },
+        { "id": "bir_13", "name": "fresh mint", "amount": 0.25, "unit": "cup", "category": "Produce" },
+        { "id": "bir_14", "name": "fresh cilantro", "amount": 0.25, "unit": "cup", "category": "Produce" }
+      ],
+      "steps": [
+        "Rinse basmati rice until the water runs clear and soak 15 minutes. Parboil in salted water for 5 minutes until barely tender, then drain.",
+        "Warm ghee in a Dutch oven over medium-high heat. Fry thinly sliced onion until deeply golden and crisp, about 10 minutes; remove half for topping. Toast cashews briefly and set aside.",
+        "Sauté diced carrots, halved baby potatoes, garlic, ginger, garam masala, and turmeric in the pot for 5 minutes. Stir in yogurt, peas, and 0.5 cup water; simmer covered for 8 minutes.",
+        "Layer the parboiled rice over the vegetables, scatter chopped mint, cilantro, reserved crisp onions, and cashews on top. Cover tightly and steam on very low heat for 15 minutes, then rest 5 minutes before fluffing."
+      ]
+    },
+    {
+      "id": "seed_chickpea_chaat",
+      "title": "Spiced Chickpea Chaat",
+      "description": "Crisp Indian street-style chickpea salad tossed with cucumber, cherry tomatoes, red onion, pomegranate, cilantro, and lemon.",
+      "mealType": "snack",
+      "baseServings": 2,
+      "prepMinutes": 10,
+      "cookMinutes": 0,
+      "imageKey": "chickpea-chaat",
+      "isFavorite": false,
+      "ingredients": [
+        { "id": "cht_1", "name": "chickpeas", "amount": 1, "unit": "can", "category": "Pantry" },
+        { "id": "cht_2", "name": "cucumber", "amount": 0.5, "unit": "piece", "category": "Produce" },
+        { "id": "cht_3", "name": "cherry tomatoes", "amount": 120, "unit": "g", "category": "Produce" },
+        { "id": "cht_4", "name": "red onion", "amount": 0.25, "unit": "piece", "category": "Produce" },
+        { "id": "cht_5", "name": "pomegranate seeds", "amount": 3, "unit": "tbsp", "category": "Produce" },
+        { "id": "cht_6", "name": "fresh cilantro", "amount": 2, "unit": "tbsp", "category": "Produce" },
+        { "id": "cht_7", "name": "lemon", "amount": 0.5, "unit": "piece", "category": "Produce" },
+        { "id": "cht_8", "name": "chaat masala", "amount": 1, "unit": "tsp", "category": "Spices & Oils" },
+        { "id": "cht_9", "name": "ground cumin", "amount": 0.5, "unit": "tsp", "category": "Spices & Oils" }
+      ],
+      "steps": [
+        "Drain and rinse chickpeas thoroughly, then pat dry with a clean kitchen towel so the spices cling.",
+        "Combine chickpeas, diced cucumber, halved cherry tomatoes, finely minced red onion, pomegranate seeds, and chopped cilantro in a mixing bowl.",
+        "Squeeze fresh lemon juice over top, sprinkle with chaat masala, roasted ground cumin, and a pinch of salt, then toss well and serve chilled or at room temperature."
+      ]
+    }
+  ],
+  "mealPlan": [
+    { "dayOffset": 0, "dayName": "Monday", "mealType": "breakfast", "recipeId": "seed_overnight_oats", "servings": 2 },
+    { "dayOffset": 0, "dayName": "Monday", "mealType": "lunch", "recipeId": "seed_chicken_farro", "servings": 2 },
+    { "dayOffset": 0, "dayName": "Monday", "mealType": "dinner", "recipeId": "seed_salmon_herb", "servings": 2 },
+    { "dayOffset": 1, "dayName": "Tuesday", "mealType": "breakfast", "recipeId": "seed_shakshuka", "servings": 2 },
+    { "dayOffset": 1, "dayName": "Tuesday", "mealType": "lunch", "recipeId": "seed_chicken_farro", "servings": 2 },
+    { "dayOffset": 2, "dayName": "Wednesday", "mealType": "breakfast", "recipeId": "seed_overnight_oats", "servings": 2 },
+    { "dayOffset": 2, "dayName": "Wednesday", "mealType": "dinner", "recipeId": "seed_lentil_curry", "servings": 4 },
+    { "dayOffset": 3, "dayName": "Thursday", "mealType": "lunch", "recipeId": "seed_lentil_curry", "servings": 2 },
+    { "dayOffset": 3, "dayName": "Thursday", "mealType": "dinner", "recipeId": "seed_roasted_squash", "servings": 4 },
+    { "dayOffset": 4, "dayName": "Friday", "mealType": "breakfast", "recipeId": "seed_shakshuka", "servings": 2 },
+    { "dayOffset": 4, "dayName": "Friday", "mealType": "snack", "recipeId": "seed_herb_labneh", "servings": 2 }
+  ],
+  "customGroceryItems": [
+    { "id": "coffee_beans", "name": "Whole bean coffee", "quantity": "1 bag", "category": "Pantry", "checked": false },
+    { "id": "sparkling_water", "name": "Sparkling water", "quantity": "12 pack", "category": "Other", "checked": false }
+  ]
+}

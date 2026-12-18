@@ -1,0 +1,490 @@
+[
+  {
+    "id": "seed_khaman_dhokla",
+    "title": "Khaman Dhokla",
+    "description": "Light, spongy Gujarati West Indian steamed chickpea-flour cakes drizzled with a tangy-sweet mustard seed, curry leaf, and chili tempering.",
+    "mealType": "breakfast",
+    "baseServings": 4,
+    "prepMinutes": 15,
+    "cookMinutes": 15,
+    "imageKey": "typographic",
+    "isFavorite": false,
+    "ingredients": [
+      { "id": "dh_1", "name": "chickpea flour", "amount": 1.5, "unit": "cup", "category": "Grains & Bakery" },
+      { "id": "dh_2", "name": "greek yogurt", "amount": 0.5, "unit": "cup", "category": "Dairy & Eggs" },
+      { "id": "dh_3", "name": "fresh ginger", "amount": 1, "unit": "tsp", "category": "Produce" },
+      { "id": "dh_4", "name": "green chili", "amount": 2, "unit": "piece", "category": "Produce" },
+      { "id": "dh_5", "name": "ground turmeric", "amount": 0.25, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "dh_6", "name": "baking soda", "amount": 0.75, "unit": "tsp", "category": "Pantry" },
+      { "id": "dh_7", "name": "mustard seeds", "amount": 1, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "dh_8", "name": "curry leaves", "amount": 10, "unit": "piece", "category": "Produce" },
+      { "id": "dh_9", "name": "lemon", "amount": 1, "unit": "piece", "category": "Produce" },
+      { "id": "dh_10", "name": "sugar", "amount": 1.5, "unit": "tbsp", "category": "Pantry" }
+    ],
+    "steps": [
+      "Whisk chickpea flour, yogurt, ginger, turmeric, half the sugar, salt, and 0.75 cup water into a smooth ribbon batter.",
+      "Fold in baking soda and half the lemon juice right before pouring into a greased steamer pan; steam covered 14 minutes until springy.",
+      "Cool slightly and cut into neat squares.",
+      "Pop mustard seeds, sliced green chilies, and curry leaves in a spoon of oil; stir in 0.25 cup water, remaining sugar, and lemon juice, then spoon evenly over the dhokla."
+    ]
+  },
+  {
+    "id": "seed_methi_thepla",
+    "title": "Methi Thepla",
+    "description": "Soft, travel-friendly Gujarati West Indian whole-wheat flatbreads kneaded with fresh fenugreek leaves, yogurt, turmeric, and sesame seeds.",
+    "mealType": "breakfast",
+    "baseServings": 4,
+    "prepMinutes": 15,
+    "cookMinutes": 15,
+    "imageKey": "typographic",
+    "isFavorite": false,
+    "ingredients": [
+      { "id": "mt_1", "name": "whole wheat flour", "amount": 2, "unit": "cup", "category": "Grains & Bakery" },
+      { "id": "mt_2", "name": "fresh fenugreek leaves", "amount": 1, "unit": "cup", "category": "Produce" },
+      { "id": "mt_3", "name": "greek yogurt", "amount": 0.33, "unit": "cup", "category": "Dairy & Eggs" },
+      { "id": "mt_4", "name": "sesame seeds", "amount": 1, "unit": "tbsp", "category": "Pantry" },
+      { "id": "mt_5", "name": "ground turmeric", "amount": 0.5, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "mt_6", "name": "ground cumin", "amount": 1, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "mt_7", "name": "olive oil", "amount": 2, "unit": "tbsp", "category": "Spices & Oils" }
+    ],
+    "steps": [
+      "Combine whole wheat flour, finely chopped fenugreek leaves, yogurt, sesame seeds, turmeric, cumin, 1 tablespoon oil, and salt.",
+      "Knead with splashes of warm water into a soft dough; rest 10 minutes and divide into 10 balls.",
+      "Roll each ball thinly on a lightly floured surface.",
+      "Cook on a hot griddle with a brush of oil for 1 minute per side until speckled golden. Serve with yogurt or pickle."
+    ]
+  },
+  {
+    "id": "seed_gujarati_dal",
+    "title": "Gujarati Dal",
+    "description": "Delicate, sweet-and-tangy Gujarati West Indian pigeon pea lentil soup brightened with jaggery, tamarind, peanuts, and curry leaves.",
+    "mealType": "lunch",
+    "baseServings": 4,
+    "prepMinutes": 10,
+    "cookMinutes": 30,
+    "imageKey": "typographic",
+    "isFavorite": false,
+    "ingredients": [
+      { "id": "gd_1", "name": "toor dal", "amount": 0.75, "unit": "cup", "category": "Pantry" },
+      { "id": "gd_2", "name": "tomatoes", "amount": 1, "unit": "piece", "category": "Produce" },
+      { "id": "gd_3", "name": "roasted peanuts", "amount": 2, "unit": "tbsp", "category": "Pantry" },
+      { "id": "gd_4", "name": "jaggery", "amount": 1.5, "unit": "tbsp", "category": "Pantry" },
+      { "id": "gd_5", "name": "tamarind paste", "amount": 1, "unit": "tsp", "category": "Pantry" },
+      { "id": "gd_6", "name": "mustard seeds", "amount": 0.75, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "gd_7", "name": "cumin seeds", "amount": 0.75, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "gd_8", "name": "curry leaves", "amount": 8, "unit": "piece", "category": "Produce" },
+      { "id": "gd_9", "name": "ground turmeric", "amount": 0.5, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "gd_10", "name": "ghee", "amount": 1.5, "unit": "tbsp", "category": "Dairy & Eggs" }
+    ],
+    "steps": [
+      "Cook rinsed toor dal with turmeric and 3 cups water until silky and soft; whisk smooth.",
+      "Stir in diced tomato, peanuts, jaggery, tamarind paste, and salt; simmer 8 minutes to balance sweet and sour notes.",
+      "Warm ghee in a small pan and pop mustard seeds, cumin seeds, and curry leaves for 30 seconds.",
+      "Pour tempering into the simmering dal and serve warm with steamed rice."
+    ]
+  },
+  {
+    "id": "seed_undhiyu",
+    "title": "Gujarati Undhiyu",
+    "description": "Festive Gujarati West Indian one-pot vegetable stew of baby potatoes, sweet potato, eggplant, and green beans in a coconut-cilantro masala.",
+    "mealType": "dinner",
+    "baseServings": 4,
+    "prepMinutes": 20,
+    "cookMinutes": 35,
+    "imageKey": "typographic",
+    "isFavorite": false,
+    "ingredients": [
+      { "id": "un_1", "name": "baby potatoes", "amount": 250, "unit": "g", "category": "Produce" },
+      { "id": "un_2", "name": "sweet potato", "amount": 1, "unit": "piece", "category": "Produce" },
+      { "id": "un_3", "name": "green beans", "amount": 150, "unit": "g", "category": "Produce" },
+      { "id": "un_4", "name": "eggplant", "amount": 1, "unit": "piece", "category": "Produce" },
+      { "id": "un_5", "name": "fresh cilantro", "amount": 1, "unit": "cup", "category": "Produce" },
+      { "id": "un_6", "name": "grated coconut", "amount": 0.5, "unit": "cup", "category": "Pantry" },
+      { "id": "un_7", "name": "sesame seeds", "amount": 1, "unit": "tbsp", "category": "Pantry" },
+      { "id": "un_8", "name": "garlic", "amount": 3, "unit": "clove", "category": "Produce" },
+      { "id": "un_9", "name": "olive oil", "amount": 2, "unit": "tbsp", "category": "Spices & Oils" }
+    ],
+    "steps": [
+      "Pulse cilantro, grated coconut, sesame seeds, garlic, salt, and a squeeze of lemon into a bright green masala.",
+      "Cube sweet potato and eggplant, halve baby potatoes, and trim green beans.",
+      "Toss all vegetables with the green masala and layer into a heavy pot with oil and 0.5 cup water.",
+      "Cover tightly and cook over low heat 30 minutes, gently tossing once midway, until every vegetable is tender and aromatic."
+    ]
+  },
+  {
+    "id": "seed_misal_pav",
+    "title": "Misal Pav",
+    "description": "Bold Maharashtrian West Indian sprouted bean curry finished with crunchy sev, raw onion, cilantro, lime, and toasted soft dinner rolls.",
+    "mealType": "breakfast",
+    "baseServings": 4,
+    "prepMinutes": 15,
+    "cookMinutes": 25,
+    "imageKey": "typographic",
+    "isFavorite": false,
+    "ingredients": [
+      { "id": "ms_1", "name": "sprouted moong beans", "amount": 2, "unit": "cup", "category": "Produce" },
+      { "id": "ms_2", "name": "dinner rolls", "amount": 8, "unit": "piece", "category": "Grains & Bakery" },
+      { "id": "ms_3", "name": "red onion", "amount": 2, "unit": "piece", "category": "Produce" },
+      { "id": "ms_4", "name": "tomatoes", "amount": 2, "unit": "piece", "category": "Produce" },
+      { "id": "ms_5", "name": "kashmiri chili powder", "amount": 2, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "ms_6", "name": "garam masala", "amount": 1, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "ms_7", "name": "mustard seeds", "amount": 0.75, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "ms_8", "name": "crunchy sev", "amount": 0.5, "unit": "cup", "category": "Pantry" },
+      { "id": "ms_9", "name": "lime", "amount": 1, "unit": "piece", "category": "Produce" }
+    ],
+    "steps": [
+      "Pop mustard seeds in hot oil, sauté half the diced red onion until soft, and add chopped tomatoes, chili powder, and garam masala.",
+      "Add sprouted beans, salt, and 2.5 cups water. Simmer 18 minutes until beans are tender and the spicy broth is vibrant.",
+      "Toast split dinner rolls lightly with a brush of butter.",
+      "Ladle hot misal into bowls and top generously with remaining raw onion, crunchy sev, cilantro, and lime."
+    ]
+  },
+  {
+    "id": "seed_pav_bhaji",
+    "title": "Pav Bhaji",
+    "description": "Beloved Mumbai Maharashtrian Indian spiced vegetable mash of potatoes, peas, cauliflower, and tomatoes served with butter-toasted rolls.",
+    "mealType": "lunch",
+    "baseServings": 4,
+    "prepMinutes": 15,
+    "cookMinutes": 25,
+    "imageKey": "typographic",
+    "isFavorite": false,
+    "ingredients": [
+      { "id": "pb_1", "name": "baby potatoes", "amount": 400, "unit": "g", "category": "Produce" },
+      { "id": "pb_2", "name": "cauliflower", "amount": 0.5, "unit": "piece", "category": "Produce" },
+      { "id": "pb_3", "name": "green peas", "amount": 0.75, "unit": "cup", "category": "Frozen" },
+      { "id": "pb_4", "name": "bell pepper", "amount": 1, "unit": "piece", "category": "Produce" },
+      { "id": "pb_5", "name": "tomatoes", "amount": 3, "unit": "piece", "category": "Produce" },
+      { "id": "pb_6", "name": "red onion", "amount": 1, "unit": "piece", "category": "Produce" },
+      { "id": "pb_7", "name": "pav bhaji masala", "amount": 2, "unit": "tbsp", "category": "Spices & Oils" },
+      { "id": "pb_8", "name": "unsalted butter", "amount": 3, "unit": "tbsp", "category": "Dairy & Eggs" },
+      { "id": "pb_9", "name": "dinner rolls", "amount": 8, "unit": "piece", "category": "Grains & Bakery" }
+    ],
+    "steps": [
+      "Boil potatoes, cauliflower florets, and green peas until very soft; drain and mash roughly.",
+      "Melt half the butter in a wide skillet; sauté finely diced onion and bell pepper 5 minutes, then cook chopped tomatoes until soft.",
+      "Stir in pav bhaji masala and the mashed vegetables with 0.75 cup water. Mash smoothly on the heat and simmer 8 minutes.",
+      "Toast split dinner rolls in remaining butter and serve alongside the steaming bhaji topped with diced onion and lime."
+    ]
+  },
+  {
+    "id": "seed_sabudana_khichdi",
+    "title": "Sabudana Khichdi",
+    "description": "Classic Maharashtrian West Indian breakfast of tender soaked tapioca pearls tossed with crushed roasted peanuts, potatoes, and cumin.",
+    "mealType": "breakfast",
+    "baseServings": 2,
+    "prepMinutes": 15,
+    "cookMinutes": 12,
+    "imageKey": "typographic",
+    "isFavorite": false,
+    "ingredients": [
+      { "id": "sk_1", "name": "tapioca pearls", "amount": 1, "unit": "cup", "category": "Pantry" },
+      { "id": "sk_2", "name": "roasted peanuts", "amount": 0.33, "unit": "cup", "category": "Pantry" },
+      { "id": "sk_3", "name": "baby potatoes", "amount": 150, "unit": "g", "category": "Produce" },
+      { "id": "sk_4", "name": "cumin seeds", "amount": 0.75, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "sk_5", "name": "green chili", "amount": 1, "unit": "piece", "category": "Produce" },
+      { "id": "sk_6", "name": "ghee", "amount": 1.5, "unit": "tbsp", "category": "Dairy & Eggs" },
+      { "id": "sk_7", "name": "lime", "amount": 0.5, "unit": "piece", "category": "Produce" }
+    ],
+    "steps": [
+      "Rinse tapioca pearls and soak 4 hours until plump and easily squished between fingers; drain completely and toss with coarsely crushed peanuts.",
+      "Warm ghee in a skillet, crackle cumin seeds, and cook finely diced potato and sliced chili 6 minutes until tender.",
+      "Fold in the peanut-coated tapioca pearls and salt. Cook gently 4 to 5 minutes until pearls turn translucent.",
+      "Finish off the heat with fresh lime juice and chopped cilantro."
+    ]
+  },
+  {
+    "id": "seed_goan_fish_curry",
+    "title": "Goan Fish Curry",
+    "description": "Coastal Goan West Indian curry of flaky white fish gently poached in a tangy coconut milk, Kashmiri chili, coriander, and tamarind gravy.",
+    "mealType": "dinner",
+    "baseServings": 4,
+    "prepMinutes": 15,
+    "cookMinutes": 20,
+    "imageKey": "typographic",
+    "isFavorite": false,
+    "ingredients": [
+      { "id": "gf_1", "name": "white fish fillet", "amount": 600, "unit": "g", "category": "Meat & Seafood" },
+      { "id": "gf_2", "name": "coconut milk", "amount": 1, "unit": "can", "category": "Pantry" },
+      { "id": "gf_3", "name": "tamarind paste", "amount": 1, "unit": "tbsp", "category": "Pantry" },
+      { "id": "gf_4", "name": "yellow onion", "amount": 1, "unit": "piece", "category": "Produce" },
+      { "id": "gf_5", "name": "garlic", "amount": 4, "unit": "clove", "category": "Produce" },
+      { "id": "gf_6", "name": "kashmiri chili powder", "amount": 1.5, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "gf_7", "name": "ground coriander", "amount": 1.5, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "gf_8", "name": "ground turmeric", "amount": 0.5, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "gf_9", "name": "olive oil", "amount": 1.5, "unit": "tbsp", "category": "Spices & Oils" }
+    ],
+    "steps": [
+      "Cut fish into thick pieces and rub with a pinch of turmeric and salt.",
+      "Sauté diced onion and garlic in oil until soft. Stir in chili powder, coriander, remaining turmeric, and tamarind paste.",
+      "Pour in coconut milk and 0.5 cup water; bring to a gentle simmer for 5 minutes.",
+      "Slide fish gently into the curry and poach 6 to 7 minutes until just opaque. Serve over steamed rice."
+    ]
+  },
+  {
+    "id": "seed_chicken_vindaloo",
+    "title": "Goan Chicken Vindaloo",
+    "description": "Fiery, tangy Goan West Indian curry of chicken thighs simmered with apple cider vinegar, garlic, Kashmiri chili, cumin, and cinnamon.",
+    "mealType": "dinner",
+    "baseServings": 4,
+    "prepMinutes": 15,
+    "cookMinutes": 35,
+    "imageKey": "typographic",
+    "isFavorite": false,
+    "ingredients": [
+      { "id": "cv_1", "name": "chicken thighs", "amount": 700, "unit": "g", "category": "Meat & Seafood" },
+      { "id": "cv_2", "name": "apple cider vinegar", "amount": 2, "unit": "tbsp", "category": "Pantry" },
+      { "id": "cv_3", "name": "yellow onion", "amount": 2, "unit": "piece", "category": "Produce" },
+      { "id": "cv_4", "name": "garlic", "amount": 6, "unit": "clove", "category": "Produce" },
+      { "id": "cv_5", "name": "fresh ginger", "amount": 1, "unit": "tbsp", "category": "Produce" },
+      { "id": "cv_6", "name": "kashmiri chili powder", "amount": 2, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "cv_7", "name": "ground cumin", "amount": 1.5, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "cv_8", "name": "ground cinnamon", "amount": 0.5, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "cv_9", "name": "olive oil", "amount": 2, "unit": "tbsp", "category": "Spices & Oils" }
+    ],
+    "steps": [
+      "Toss cubed chicken with vinegar, minced garlic, ginger, chili powder, cumin, cinnamon, and salt.",
+      "Sauté thinly sliced onions in hot oil for 10 minutes until deeply caramelized.",
+      "Add the marinated chicken and sear 5 minutes to coat with the onions.",
+      "Pour in 1 cup water, cover, and simmer 20 minutes until chicken is tender and the tangy sauce thickens."
+    ]
+  },
+  {
+    "id": "seed_dal_baati",
+    "title": "Rajasthani Dal Baati",
+    "description": "Iconic Rajasthani West Indian meal pairing crisp baked whole-wheat baati rolls brushed in ghee with spiced mixed-lentil panchmel dal.",
+    "mealType": "dinner",
+    "baseServings": 4,
+    "prepMinutes": 20,
+    "cookMinutes": 40,
+    "imageKey": "typographic",
+    "isFavorite": false,
+    "ingredients": [
+      { "id": "db_1", "name": "whole wheat flour", "amount": 2, "unit": "cup", "category": "Grains & Bakery" },
+      { "id": "db_2", "name": "toor dal", "amount": 0.5, "unit": "cup", "category": "Pantry" },
+      { "id": "db_3", "name": "red lentils", "amount": 0.5, "unit": "cup", "category": "Pantry" },
+      { "id": "db_4", "name": "ghee", "amount": 4, "unit": "tbsp", "category": "Dairy & Eggs" },
+      { "id": "db_5", "name": "tomatoes", "amount": 2, "unit": "piece", "category": "Produce" },
+      { "id": "db_6", "name": "cumin seeds", "amount": 1, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "db_7", "name": "garam masala", "amount": 1, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "db_8", "name": "ground turmeric", "amount": 0.5, "unit": "tsp", "category": "Spices & Oils" }
+    ],
+    "steps": [
+      "Rub half the ghee into wheat flour and salt, then knead with warm water into a stiff dough. Shape into 8 dense rounds and bake at 190°C (375°F) for 30 minutes until golden.",
+      "Meanwhile, simmer toor dal and red lentils with turmeric and 3 cups water for 25 minutes until tender.",
+      "Sauté cumin seeds and chopped tomatoes in 1 tablespoon ghee; stir into the dal with garam masala and salt.",
+      "Crack warm baatis gently, spoon remaining melted ghee over them, and serve alongside the spiced dal."
+    ]
+  },
+  {
+    "id": "seed_gatte_ki_sabzi",
+    "title": "Gatte ki Sabzi",
+    "description": "Traditional Rajasthani West Indian curry of steamed, sliced chickpea-flour dumplings simmered in a tangy spiced yogurt gravy.",
+    "mealType": "lunch",
+    "baseServings": 4,
+    "prepMinutes": 20,
+    "cookMinutes": 25,
+    "imageKey": "typographic",
+    "isFavorite": false,
+    "ingredients": [
+      { "id": "gk_1", "name": "chickpea flour", "amount": 1, "unit": "cup", "category": "Grains & Bakery" },
+      { "id": "gk_2", "name": "greek yogurt", "amount": 1, "unit": "cup", "category": "Dairy & Eggs" },
+      { "id": "gk_3", "name": "cumin seeds", "amount": 1, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "gk_4", "name": "ground coriander", "amount": 1, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "gk_5", "name": "ground turmeric", "amount": 0.5, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "gk_6", "name": "kashmiri chili powder", "amount": 1, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "gk_7", "name": "ghee", "amount": 2, "unit": "tbsp", "category": "Dairy & Eggs" }
+    ],
+    "steps": [
+      "Mix chickpea flour, 1 tablespoon yogurt, 1 tablespoon ghee, turmeric, and salt into a firm dough. Roll into 3 thin logs.",
+      "Boil logs in water for 10 minutes until firm; drain (saving 1 cup cooking water) and slice into bite-sized coins.",
+      "Whisk remaining yogurt with coriander, chili powder, and saved cooking water. Pour slowly into a skillet with sizzling cumin seeds over low heat.",
+      "Simmer 8 minutes until thickened, add sliced gatte, and cook 5 minutes more before serving with roti."
+    ]
+  },
+  {
+    "id": "seed_laal_maas",
+    "title": "Rajasthani Laal Maas",
+    "description": "Bold Rajasthani West Indian slow-braised lamb curry packed with Kashmiri chili, garlic, yogurt, and ghee for a deep ruby sauce.",
+    "mealType": "dinner",
+    "baseServings": 4,
+    "prepMinutes": 15,
+    "cookMinutes": 60,
+    "imageKey": "typographic",
+    "isFavorite": false,
+    "ingredients": [
+      { "id": "lm_1", "name": "lamb shoulder", "amount": 750, "unit": "g", "category": "Meat & Seafood" },
+      { "id": "lm_2", "name": "greek yogurt", "amount": 0.75, "unit": "cup", "category": "Dairy & Eggs" },
+      { "id": "lm_3", "name": "yellow onion", "amount": 2, "unit": "piece", "category": "Produce" },
+      { "id": "lm_4", "name": "garlic", "amount": 8, "unit": "clove", "category": "Produce" },
+      { "id": "lm_5", "name": "kashmiri chili powder", "amount": 1, "unit": "tbsp", "category": "Spices & Oils" },
+      { "id": "lm_6", "name": "ground coriander", "amount": 1.5, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "lm_7", "name": "ghee", "amount": 3, "unit": "tbsp", "category": "Dairy & Eggs" }
+    ],
+    "steps": [
+      "Toss cubed lamb with yogurt, chili powder, coriander, half the minced garlic, and salt.",
+      "Caramelize sliced onions in ghee over medium heat for 10 minutes; add remaining garlic.",
+      "Add marinated lamb and cook 8 minutes until seared and fragrant.",
+      "Pour in 1.25 cups warm water, cover tightly, and simmer gently 45 minutes until fork-tender."
+    ]
+  },
+  {
+    "id": "seed_macher_jhol",
+    "title": "Bengali Macher Jhol",
+    "description": "Light, comforting Bengali East Indian fish curry simmered with golden potatoes, tomato, cumin, turmeric, ginger, and green chili.",
+    "mealType": "lunch",
+    "baseServings": 4,
+    "prepMinutes": 15,
+    "cookMinutes": 25,
+    "imageKey": "typographic",
+    "isFavorite": false,
+    "ingredients": [
+      { "id": "mj_1", "name": "white fish fillet", "amount": 550, "unit": "g", "category": "Meat & Seafood" },
+      { "id": "mj_2", "name": "baby potatoes", "amount": 250, "unit": "g", "category": "Produce" },
+      { "id": "mj_3", "name": "tomatoes", "amount": 2, "unit": "piece", "category": "Produce" },
+      { "id": "mj_4", "name": "fresh ginger", "amount": 1, "unit": "tbsp", "category": "Produce" },
+      { "id": "mj_5", "name": "green chili", "amount": 2, "unit": "piece", "category": "Produce" },
+      { "id": "mj_6", "name": "ground cumin", "amount": 1, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "mj_7", "name": "ground turmeric", "amount": 1, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "mj_8", "name": "olive oil", "amount": 2, "unit": "tbsp", "category": "Spices & Oils" }
+    ],
+    "steps": [
+      "Rub fish pieces with half the turmeric and salt; pan-sear briefly in hot oil until lightly golden and set aside.",
+      "Brown halved baby potatoes in the same skillet, then add grated ginger, chopped tomatoes, cumin, remaining turmeric, and slit green chilies.",
+      "Pour in 2 cups warm water and simmer 10 minutes until potatoes are tender.",
+      "Gently nestle fish back into the light broth and simmer 5 minutes before serving over steamed white rice."
+    ]
+  },
+  {
+    "id": "seed_aloo_posto",
+    "title": "Bengali Aloo Posto",
+    "description": "Beloved Bengali East Indian comfort dish of cubed potatoes coated in a nutty, creamy ground white poppy seed and green chili paste.",
+    "mealType": "lunch",
+    "baseServings": 4,
+    "prepMinutes": 15,
+    "cookMinutes": 20,
+    "imageKey": "typographic",
+    "isFavorite": false,
+    "ingredients": [
+      { "id": "apo_1", "name": "baby potatoes", "amount": 500, "unit": "g", "category": "Produce" },
+      { "id": "apo_2", "name": "white poppy seeds", "amount": 4, "unit": "tbsp", "category": "Spices & Oils" },
+      { "id": "apo_3", "name": "green chili", "amount": 2, "unit": "piece", "category": "Produce" },
+      { "id": "apo_4", "name": "nigella seeds", "amount": 0.5, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "apo_5", "name": "ground turmeric", "amount": 0.25, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "apo_6", "name": "olive oil", "amount": 2, "unit": "tbsp", "category": "Spices & Oils" }
+    ],
+    "steps": [
+      "Soak poppy seeds in warm water 15 minutes, then blend with 1 green chili and a splash of water into a thick paste.",
+      "Warm oil in a skillet, sizzle nigella seeds, and sauté cubed potatoes with turmeric and salt for 8 minutes.",
+      "Stir in the poppy seed paste, 0.5 cup water, and remaining slit chili.",
+      "Cover and cook 10 minutes until potatoes are tender and richly coated in the nutty paste."
+    ]
+  },
+  {
+    "id": "seed_chingri_malai",
+    "title": "Chingri Malai Curry",
+    "description": "Festive Bengali East Indian prawn curry gently poached in silky coconut milk perfumed with ginger, cardamom, turmeric, and ghee.",
+    "mealType": "dinner",
+    "baseServings": 4,
+    "prepMinutes": 15,
+    "cookMinutes": 18,
+    "imageKey": "typographic",
+    "isFavorite": false,
+    "ingredients": [
+      { "id": "cm_1", "name": "shrimp", "amount": 550, "unit": "g", "category": "Meat & Seafood" },
+      { "id": "cm_2", "name": "coconut milk", "amount": 1, "unit": "can", "category": "Pantry" },
+      { "id": "cm_3", "name": "yellow onion", "amount": 1, "unit": "piece", "category": "Produce" },
+      { "id": "cm_4", "name": "fresh ginger", "amount": 1, "unit": "tbsp", "category": "Produce" },
+      { "id": "cm_5", "name": "ground turmeric", "amount": 0.5, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "cm_6", "name": "ground cardamom", "amount": 0.25, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "cm_7", "name": "ghee", "amount": 2, "unit": "tbsp", "category": "Dairy & Eggs" }
+    ],
+    "steps": [
+      "Toss peeled shrimp with turmeric and salt; sear quickly in 1 tablespoon ghee for 2 minutes and set aside.",
+      "Cook finely grated onion and ginger in remaining ghee for 6 minutes until sweet and golden.",
+      "Pour in coconut milk, cardamom, and a pinch of salt; simmer gently 5 minutes.",
+      "Return shrimp and simmer 3 minutes until pink and tender. Serve with fragrant basmati rice."
+    ]
+  },
+  {
+    "id": "seed_cholar_dal",
+    "title": "Bengali Cholar Dal",
+    "description": "Traditional Bengali East Indian split chickpea lentil curry dotted with toasted coconut, raisins, warm whole spices, and ghee.",
+    "mealType": "lunch",
+    "baseServings": 4,
+    "prepMinutes": 10,
+    "cookMinutes": 35,
+    "imageKey": "typographic",
+    "isFavorite": false,
+    "ingredients": [
+      { "id": "cd_1", "name": "chana dal", "amount": 1, "unit": "cup", "category": "Pantry" },
+      { "id": "cd_2", "name": "grated coconut", "amount": 3, "unit": "tbsp", "category": "Pantry" },
+      { "id": "cd_3", "name": "raisins", "amount": 2, "unit": "tbsp", "category": "Pantry" },
+      { "id": "cd_4", "name": "fresh ginger", "amount": 1, "unit": "tbsp", "category": "Produce" },
+      { "id": "cd_5", "name": "cumin seeds", "amount": 1, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "cd_6", "name": "ground turmeric", "amount": 0.5, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "cd_7", "name": "garam masala", "amount": 0.5, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "cd_8", "name": "ghee", "amount": 2, "unit": "tbsp", "category": "Dairy & Eggs" }
+    ],
+    "steps": [
+      "Simmer soaked chana dal with turmeric and 3 cups water for 30 minutes until tender yet holding its shape.",
+      "Toast coconut and raisins briefly in ghee; set aside. In the same pan, sizzle cumin seeds and grated ginger.",
+      "Stir in cooked dal, a pinch of sugar, salt, and garam masala; simmer 6 minutes until slightly thick.",
+      "Scatter toasted coconut and raisins over top and serve warm."
+    ]
+  },
+  {
+    "id": "seed_masor_tenga",
+    "title": "Assamese Masor Tenga",
+    "description": "Refreshing Assamese Northeast Indian tangy fish soup lightly spiced with fenugreek, turmeric, ripe tomatoes, and fresh lemon juice.",
+    "mealType": "lunch",
+    "baseServings": 4,
+    "prepMinutes": 10,
+    "cookMinutes": 20,
+    "imageKey": "typographic",
+    "isFavorite": false,
+    "ingredients": [
+      { "id": "amt_1", "name": "white fish fillet", "amount": 500, "unit": "g", "category": "Meat & Seafood" },
+      { "id": "amt_2", "name": "tomatoes", "amount": 3, "unit": "piece", "category": "Produce" },
+      { "id": "amt_3", "name": "lemon", "amount": 1, "unit": "piece", "category": "Produce" },
+      { "id": "amt_4", "name": "fenugreek seeds", "amount": 0.5, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "amt_5", "name": "ground turmeric", "amount": 0.5, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "amt_6", "name": "green chili", "amount": 1, "unit": "piece", "category": "Produce" },
+      { "id": "amt_7", "name": "olive oil", "amount": 1.5, "unit": "tbsp", "category": "Spices & Oils" },
+      { "id": "amt_8", "name": "fresh cilantro", "amount": 2, "unit": "tbsp", "category": "Produce" }
+    ],
+    "steps": [
+      "Rub fish with turmeric and salt; pan-sear briefly in oil and set aside.",
+      "In the same pot, pop fenugreek seeds and sauté chopped tomatoes with slit chili for 6 minutes until broken down.",
+      "Add 2.5 cups water and simmer 5 minutes, then gently slide fish in and poach 6 minutes.",
+      "Remove from heat, brighten with fresh lemon juice and cilantro, and serve over plain steamed rice."
+    ]
+  },
+  {
+    "id": "seed_odia_dalma",
+    "title": "Odia Dalma",
+    "description": "Wholesome Odia East Indian stew of toor dal simmered with butternut squash, potatoes, and carrots, finished with roasted cumin and ghee.",
+    "mealType": "lunch",
+    "baseServings": 4,
+    "prepMinutes": 15,
+    "cookMinutes": 30,
+    "imageKey": "typographic",
+    "isFavorite": false,
+    "ingredients": [
+      { "id": "od_1", "name": "toor dal", "amount": 0.75, "unit": "cup", "category": "Pantry" },
+      { "id": "od_2", "name": "butternut squash", "amount": 250, "unit": "g", "category": "Produce" },
+      { "id": "od_3", "name": "baby potatoes", "amount": 200, "unit": "g", "category": "Produce" },
+      { "id": "od_4", "name": "carrots", "amount": 1, "unit": "piece", "category": "Produce" },
+      { "id": "od_5", "name": "fresh ginger", "amount": 1, "unit": "tbsp", "category": "Produce" },
+      { "id": "od_6", "name": "cumin seeds", "amount": 1.5, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "od_7", "name": "ground turmeric", "amount": 0.5, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "od_8", "name": "grated coconut", "amount": 2, "unit": "tbsp", "category": "Pantry" },
+      { "id": "od_9", "name": "ghee", "amount": 1.5, "unit": "tbsp", "category": "Dairy & Eggs" }
+    ],
+    "steps": [
+      "Simmer rinsed toor dal, cubed squash, halved potatoes, sliced carrot, grated ginger, turmeric, and salt in 3.5 cups water for 25 minutes until tender.",
+      "Warm ghee in a small pan and crackle cumin seeds; pour over the cooked dalma.",
+      "Fold in grated coconut and serve warm with steamed rice."
+    ]
+  }
+]

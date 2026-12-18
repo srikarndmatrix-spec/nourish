@@ -1,0 +1,445 @@
+[
+  {
+    "id": "seed_samosa",
+    "title": "Punjabi Samosa",
+    "description": "Crisp, flaky North Indian street food pastry triangles stuffed with warm mashed potatoes, sweet green peas, cumin, coriander, and ginger.",
+    "mealType": "snack",
+    "baseServings": 4,
+    "prepMinutes": 30,
+    "cookMinutes": 20,
+    "imageKey": "samosa",
+    "isFavorite": true,
+    "ingredients": [
+      { "id": "sam_1", "name": "all-purpose flour", "amount": 1.5, "unit": "cup", "category": "Grains & Bakery" },
+      { "id": "sam_2", "name": "baby potatoes", "amount": 400, "unit": "g", "category": "Produce" },
+      { "id": "sam_3", "name": "green peas", "amount": 0.5, "unit": "cup", "category": "Frozen" },
+      { "id": "sam_4", "name": "cumin seeds", "amount": 1, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "sam_5", "name": "ground coriander", "amount": 1, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "sam_6", "name": "garam masala", "amount": 0.75, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "sam_7", "name": "ghee", "amount": 2, "unit": "tbsp", "category": "Dairy & Eggs" },
+      { "id": "sam_8", "name": "olive oil", "amount": 4, "unit": "tbsp", "category": "Spices & Oils" }
+    ],
+    "steps": [
+      "Rub melted ghee into flour and salt, then knead with cool water into a stiff dough; rest 15 minutes.",
+      "Boil and coarsely mash potatoes. Sauté cumin, coriander, peas, and mashed potatoes with garam masala and salt; cool.",
+      "Roll dough pieces into ovals, halve, fold each into a cone, fill with potato masala, and seal edges with water.",
+      "Fry over medium-low oil 8 to 10 minutes until blistered, flaky, and golden brown. Serve with mint or tamarind chutney."
+    ]
+  },
+  {
+    "id": "seed_vada_pav",
+    "title": "Mumbai Vada Pav",
+    "description": "Iconic Mumbai Indian street food sandwich tucking a crisp chickpea-battered spiced potato fritter inside a soft toasted roll with chutney.",
+    "mealType": "snack",
+    "baseServings": 4,
+    "prepMinutes": 20,
+    "cookMinutes": 15,
+    "imageKey": "typographic",
+    "isFavorite": false,
+    "ingredients": [
+      { "id": "vpa_1", "name": "baby potatoes", "amount": 400, "unit": "g", "category": "Produce" },
+      { "id": "vpa_2", "name": "chickpea flour", "amount": 1, "unit": "cup", "category": "Grains & Bakery" },
+      { "id": "vpa_3", "name": "dinner rolls", "amount": 4, "unit": "piece", "category": "Grains & Bakery" },
+      { "id": "vpa_4", "name": "mustard seeds", "amount": 0.75, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "vpa_5", "name": "curry leaves", "amount": 8, "unit": "piece", "category": "Produce" },
+      { "id": "vpa_6", "name": "garlic", "amount": 3, "unit": "clove", "category": "Produce" },
+      { "id": "vpa_7", "name": "ground turmeric", "amount": 0.5, "unit": "tsp", "category": "Spices & Oils" }
+    ],
+    "steps": [
+      "Boil and mash potatoes; mix with a quick tempering of mustard seeds, curry leaves, minced garlic, turmeric, and salt. Shape into 4 patties.",
+      "Whisk chickpea flour, a pinch of turmeric, salt, and water into a smooth coating batter.",
+      "Dip each potato patty into batter and fry in hot oil until crisp and golden.",
+      "Tuck hot vadas inside split toasted dinner rolls and serve immediately."
+    ]
+  },
+  {
+    "id": "seed_bhel_puri",
+    "title": "Bhel Puri",
+    "description": "Crunchy, tangy Indian street food chaat tossing airy puffed rice with boiled potato, red onion, tomato, cilantro, sev, and tamarind.",
+    "mealType": "snack",
+    "baseServings": 2,
+    "prepMinutes": 10,
+    "cookMinutes": 0,
+    "imageKey": "typographic",
+    "isFavorite": false,
+    "ingredients": [
+      { "id": "bp_1", "name": "puffed rice", "amount": 3, "unit": "cup", "category": "Grains & Bakery" },
+      { "id": "bp_2", "name": "red onion", "amount": 0.5, "unit": "piece", "category": "Produce" },
+      { "id": "bp_3", "name": "tomatoes", "amount": 1, "unit": "piece", "category": "Produce" },
+      { "id": "bp_4", "name": "crunchy sev", "amount": 0.5, "unit": "cup", "category": "Pantry" },
+      { "id": "bp_5", "name": "roasted peanuts", "amount": 2, "unit": "tbsp", "category": "Pantry" },
+      { "id": "bp_6", "name": "tamarind paste", "amount": 1, "unit": "tbsp", "category": "Pantry" },
+      { "id": "bp_7", "name": "chaat masala", "amount": 0.75, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "bp_8", "name": "fresh cilantro", "amount": 3, "unit": "tbsp", "category": "Produce" }
+    ],
+    "steps": [
+      "Finely dice red onion and seeded tomato.",
+      "Combine puffed rice, onion, tomato, peanuts, cilantro, and chaat masala in a large bowl.",
+      "Drizzle with thinned tamarind paste and a squeeze of lime, toss briskly with crunchy sev, and serve immediately while crisp."
+    ]
+  },
+  {
+    "id": "seed_pani_puri",
+    "title": "Pani Puri (Golgappa)",
+    "description": "Playful Indian street food chaat of crisp hollow puris stuffed with spiced mashed potato and chickpeas, dunked in zesty chilled mint-tamarind water.",
+    "mealType": "snack",
+    "baseServings": 4,
+    "prepMinutes": 15,
+    "cookMinutes": 10,
+    "imageKey": "typographic",
+    "isFavorite": false,
+    "ingredients": [
+      { "id": "pp_1", "name": "puri shells", "amount": 24, "unit": "piece", "category": "Grains & Bakery" },
+      { "id": "pp_2", "name": "fresh mint", "amount": 1, "unit": "cup", "category": "Produce" },
+      { "id": "pp_3", "name": "fresh cilantro", "amount": 0.5, "unit": "cup", "category": "Produce" },
+      { "id": "pp_4", "name": "tamarind paste", "amount": 1, "unit": "tbsp", "category": "Pantry" },
+      { "id": "pp_5", "name": "chaat masala", "amount": 1.5, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "pp_6", "name": "baby potatoes", "amount": 200, "unit": "g", "category": "Produce" },
+      { "id": "pp_7", "name": "chickpeas", "amount": 0.5, "unit": "cup", "category": "Pantry" }
+    ],
+    "steps": [
+      "Blend mint, cilantro, tamarind paste, 1 teaspoon chaat masala, salt, and 2.5 cups cold water until vibrant; strain and chill.",
+      "Mash boiled potatoes with chickpeas, remaining chaat masala, and a pinch of salt.",
+      "Tap a small opening in each crisp puri, fill with potato mixture, dunk into the chilled spiced pani, and enjoy immediately."
+    ]
+  },
+  {
+    "id": "seed_aloo_tikki",
+    "title": "Aloo Tikki Chaat",
+    "description": "Crisp pan-fried North Indian street food potato patties topped with cool whipped yogurt, tangy tamarind, pomegranate, and chaat masala.",
+    "mealType": "snack",
+    "baseServings": 4,
+    "prepMinutes": 15,
+    "cookMinutes": 15,
+    "imageKey": "typographic",
+    "isFavorite": false,
+    "ingredients": [
+      { "id": "at_1", "name": "baby potatoes", "amount": 500, "unit": "g", "category": "Produce" },
+      { "id": "at_2", "name": "cornstarch", "amount": 2, "unit": "tbsp", "category": "Pantry" },
+      { "id": "at_3", "name": "greek yogurt", "amount": 0.75, "unit": "cup", "category": "Dairy & Eggs" },
+      { "id": "at_4", "name": "tamarind paste", "amount": 1, "unit": "tbsp", "category": "Pantry" },
+      { "id": "at_5", "name": "pomegranate seeds", "amount": 3, "unit": "tbsp", "category": "Produce" },
+      { "id": "at_6", "name": "chaat masala", "amount": 1, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "at_7", "name": "ground cumin", "amount": 0.75, "unit": "tsp", "category": "Spices & Oils" }
+    ],
+    "steps": [
+      "Boil and mash potatoes with cornstarch, cumin, half the chaat masala, and salt; form 8 flat patties.",
+      "Pan-fry patties in a lightly oiled skillet 4 minutes per side until deeply crisp and golden.",
+      "Top warm tikkis with whisked yogurt, thinned tamarind, remaining chaat masala, cilantro, and pomegranate seeds."
+    ]
+  },
+  {
+    "id": "seed_onion_pakora",
+    "title": "Crispy Onion Pakora",
+    "description": "Beloved rainy-day Indian snack of lacy sliced red onion fritters coated in spiced chickpea flour batter with cumin and cilantro.",
+    "mealType": "snack",
+    "baseServings": 4,
+    "prepMinutes": 10,
+    "cookMinutes": 12,
+    "imageKey": "typographic",
+    "isFavorite": false,
+    "ingredients": [
+      { "id": "op_1", "name": "red onion", "amount": 2, "unit": "piece", "category": "Produce" },
+      { "id": "op_2", "name": "chickpea flour", "amount": 1, "unit": "cup", "category": "Grains & Bakery" },
+      { "id": "op_3", "name": "rice flour", "amount": 2, "unit": "tbsp", "category": "Grains & Bakery" },
+      { "id": "op_4", "name": "ground cumin", "amount": 0.75, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "op_5", "name": "ground turmeric", "amount": 0.25, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "op_6", "name": "fresh cilantro", "amount": 3, "unit": "tbsp", "category": "Produce" },
+      { "id": "op_7", "name": "olive oil", "amount": 4, "unit": "tbsp", "category": "Spices & Oils" }
+    ],
+    "steps": [
+      "Thinly slice red onions and toss with salt for 5 minutes to release moisture.",
+      "Mix in chickpea flour, rice flour, cumin, turmeric, chopped cilantro, and just enough water to lightly coat every strand.",
+      "Drop loose clusters into hot oil and fry 4 minutes until crisp and deeply golden. Drain and serve with masala chai."
+    ]
+  },
+  {
+    "id": "seed_dahi_bhalla",
+    "title": "Dahi Bhalla",
+    "description": "Chilled North Indian chaat of tender steamed or fried lentil dumplings soaked in creamy whipped yogurt, roasted cumin, and tamarind.",
+    "mealType": "snack",
+    "baseServings": 4,
+    "prepMinutes": 20,
+    "cookMinutes": 15,
+    "imageKey": "typographic",
+    "isFavorite": false,
+    "ingredients": [
+      { "id": "dbh_1", "name": "split urad dal", "amount": 0.75, "unit": "cup", "category": "Pantry" },
+      { "id": "dbh_2", "name": "greek yogurt", "amount": 2, "unit": "cup", "category": "Dairy & Eggs" },
+      { "id": "dbh_3", "name": "tamarind paste", "amount": 1, "unit": "tbsp", "category": "Pantry" },
+      { "id": "dbh_4", "name": "ground cumin", "amount": 1, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "dbh_5", "name": "chaat masala", "amount": 0.75, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "dbh_6", "name": "pomegranate seeds", "amount": 3, "unit": "tbsp", "category": "Produce" }
+    ],
+    "steps": [
+      "Soak split urad dal 4 hours and blend into a fluffy batter with salt and minimal water.",
+      "Fry small spoonfuls until lightly golden, then soak in warm salted water 15 minutes; gently squeeze dry.",
+      "Arrange dumplings in a bowl, drown in chilled lightly sweetened yogurt, and garnish with cumin, chaat masala, tamarind, and pomegranate."
+    ]
+  },
+  {
+    "id": "seed_moong_dal_khichdi",
+    "title": "Moong Dal Khichdi",
+    "description": "Gentle, nourishing pan-Indian one-pot comfort meal of basmati rice and yellow moong lentils simmered with turmeric, ginger, cumin, and ghee.",
+    "mealType": "dinner",
+    "baseServings": 4,
+    "prepMinutes": 5,
+    "cookMinutes": 25,
+    "imageKey": "typographic",
+    "isFavorite": false,
+    "ingredients": [
+      { "id": "mkh_1", "name": "basmati rice", "amount": 1, "unit": "cup", "category": "Grains & Bakery" },
+      { "id": "mkh_2", "name": "yellow moong dal", "amount": 0.5, "unit": "cup", "category": "Pantry" },
+      { "id": "mkh_3", "name": "ghee", "amount": 2, "unit": "tbsp", "category": "Dairy & Eggs" },
+      { "id": "mkh_4", "name": "cumin seeds", "amount": 1, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "mkh_5", "name": "ground turmeric", "amount": 0.5, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "mkh_6", "name": "fresh ginger", "amount": 1, "unit": "tsp", "category": "Produce" }
+    ],
+    "steps": [
+      "Rinse rice and yellow moong dal together until clear.",
+      "Warm ghee in a saucepan; pop cumin seeds and sauté grated ginger 30 seconds.",
+      "Stir in rice, dal, turmeric, salt, and 4 cups water. Bring to a boil, then simmer covered on low heat 22 minutes until soft and creamy."
+    ]
+  },
+  {
+    "id": "seed_moong_dal_chilla",
+    "title": "Moong Dal Chilla",
+    "description": "Wholesome North Indian savory breakfast pancakes of ground yellow moong lentils folded with spinach, onion, ginger, and cumin.",
+    "mealType": "breakfast",
+    "baseServings": 2,
+    "prepMinutes": 15,
+    "cookMinutes": 12,
+    "imageKey": "typographic",
+    "isFavorite": false,
+    "ingredients": [
+      { "id": "mdc_1", "name": "yellow moong dal", "amount": 1, "unit": "cup", "category": "Pantry" },
+      { "id": "mdc_2", "name": "baby spinach", "amount": 60, "unit": "g", "category": "Produce" },
+      { "id": "mdc_3", "name": "red onion", "amount": 0.25, "unit": "piece", "category": "Produce" },
+      { "id": "mdc_4", "name": "fresh ginger", "amount": 1, "unit": "tsp", "category": "Produce" },
+      { "id": "mdc_5", "name": "cumin seeds", "amount": 0.5, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "mdc_6", "name": "ghee", "amount": 1, "unit": "tbsp", "category": "Dairy & Eggs" }
+    ],
+    "steps": [
+      "Soak yellow moong dal 2 hours, drain, and blend with ginger, cumin, salt, and water into a smooth pancake batter.",
+      "Stir in finely chopped spinach and red onion.",
+      "Spread batter onto a warm greased skillet and cook 2 to 3 minutes per side with a touch of ghee until golden and crisp at the edges."
+    ]
+  },
+  {
+    "id": "seed_egg_curry",
+    "title": "Homestyle Egg Curry",
+    "description": "Quick pan-Indian weeknight curry of golden seared hard-boiled eggs simmered in a rich spiced onion, tomato, ginger, and garam masala gravy.",
+    "mealType": "dinner",
+    "baseServings": 4,
+    "prepMinutes": 10,
+    "cookMinutes": 25,
+    "imageKey": "typographic",
+    "isFavorite": false,
+    "ingredients": [
+      { "id": "ec_1", "name": "eggs", "amount": 6, "unit": "piece", "category": "Dairy & Eggs" },
+      { "id": "ec_2", "name": "yellow onion", "amount": 1, "unit": "piece", "category": "Produce" },
+      { "id": "ec_3", "name": "crushed tomatoes", "amount": 1, "unit": "can", "category": "Pantry" },
+      { "id": "ec_4", "name": "garlic", "amount": 3, "unit": "clove", "category": "Produce" },
+      { "id": "ec_5", "name": "fresh ginger", "amount": 1, "unit": "tbsp", "category": "Produce" },
+      { "id": "ec_6", "name": "ground cumin", "amount": 1, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "ec_7", "name": "garam masala", "amount": 1, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "ec_8", "name": "ground turmeric", "amount": 0.5, "unit": "tsp", "category": "Spices & Oils" }
+    ],
+    "steps": [
+      "Hard-boil and peel eggs; prick lightly and pan-sear in a spoon of oil with a pinch of turmeric until golden.",
+      "Sauté diced onion 6 minutes, then cook garlic, ginger, cumin, and remaining turmeric 1 minute.",
+      "Add crushed tomatoes and 0.5 cup water; simmer 10 minutes until thick. Nestle eggs in, stir in garam masala, and simmer 4 minutes."
+    ]
+  },
+  {
+    "id": "seed_keema_matar",
+    "title": "Keema Matar",
+    "description": "Savory North Indian skillet curry of spiced ground lamb or beef simmered with sweet green peas, ginger, garlic, tomatoes, and garam masala.",
+    "mealType": "dinner",
+    "baseServings": 4,
+    "prepMinutes": 10,
+    "cookMinutes": 30,
+    "imageKey": "typographic",
+    "isFavorite": false,
+    "ingredients": [
+      { "id": "km_1", "name": "ground lamb", "amount": 500, "unit": "g", "category": "Meat & Seafood" },
+      { "id": "km_2", "name": "green peas", "amount": 1, "unit": "cup", "category": "Frozen" },
+      { "id": "km_3", "name": "yellow onion", "amount": 1, "unit": "piece", "category": "Produce" },
+      { "id": "km_4", "name": "tomatoes", "amount": 2, "unit": "piece", "category": "Produce" },
+      { "id": "km_5", "name": "garlic", "amount": 4, "unit": "clove", "category": "Produce" },
+      { "id": "km_6", "name": "fresh ginger", "amount": 1, "unit": "tbsp", "category": "Produce" },
+      { "id": "km_7", "name": "garam masala", "amount": 1.5, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "km_8", "name": "ground cumin", "amount": 1, "unit": "tsp", "category": "Spices & Oils" }
+    ],
+    "steps": [
+      "Sauté diced onion in oil 6 minutes until golden; stir in garlic, ginger, and cumin.",
+      "Add ground lamb and brown thoroughly, breaking up lumps, for 8 minutes.",
+      "Stir in chopped tomatoes, garam masala, salt, and 0.5 cup water; simmer 10 minutes, then fold in green peas for 4 minutes."
+    ]
+  },
+  {
+    "id": "seed_jeera_rice",
+    "title": "Jeera Rice",
+    "description": "Fragrant North Indian everyday basmati rice steamed with toasted whole cumin seeds, bay leaf, ghee, and fresh chopped cilantro.",
+    "mealType": "lunch",
+    "baseServings": 4,
+    "prepMinutes": 5,
+    "cookMinutes": 15,
+    "imageKey": "typographic",
+    "isFavorite": false,
+    "ingredients": [
+      { "id": "jr_1", "name": "basmati rice", "amount": 1.5, "unit": "cup", "category": "Grains & Bakery" },
+      { "id": "jr_2", "name": "cumin seeds", "amount": 1.5, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "jr_3", "name": "ghee", "amount": 1.5, "unit": "tbsp", "category": "Dairy & Eggs" },
+      { "id": "jr_4", "name": "fresh cilantro", "amount": 2, "unit": "tbsp", "category": "Produce" }
+    ],
+    "steps": [
+      "Rinse basmati rice until the water runs clear and drain well.",
+      "Warm ghee in a saucepan and crackle cumin seeds 30 seconds until aromatic.",
+      "Stir in rice gently, add 2.5 cups water and salt, cover, and simmer on low heat 12 minutes. Rest 5 minutes, fluff, and top with cilantro."
+    ]
+  },
+  {
+    "id": "seed_garlic_naan",
+    "title": "Butter Garlic Naan",
+    "description": "Soft, blistered North Indian skillet flatbread made with yogurt-enriched dough and brushed warm with melted garlic cilantro butter.",
+    "mealType": "snack",
+    "baseServings": 4,
+    "prepMinutes": 20,
+    "cookMinutes": 12,
+    "imageKey": "typographic",
+    "isFavorite": false,
+    "ingredients": [
+      { "id": "gn_1", "name": "all-purpose flour", "amount": 2, "unit": "cup", "category": "Grains & Bakery" },
+      { "id": "gn_2", "name": "greek yogurt", "amount": 0.5, "unit": "cup", "category": "Dairy & Eggs" },
+      { "id": "gn_3", "name": "baking powder", "amount": 1, "unit": "tsp", "category": "Pantry" },
+      { "id": "gn_4", "name": "unsalted butter", "amount": 2, "unit": "tbsp", "category": "Dairy & Eggs" },
+      { "id": "gn_5", "name": "garlic", "amount": 3, "unit": "clove", "category": "Produce" },
+      { "id": "gn_6", "name": "fresh cilantro", "amount": 2, "unit": "tbsp", "category": "Produce" }
+    ],
+    "steps": [
+      "Mix flour, baking powder, salt, yogurt, and warm water into a soft dough; rest 15 minutes and divide into 6 balls.",
+      "Roll each ball into an oval and cook on a blazing-hot cast-iron skillet until puffed and charred in spots, about 1 minute per side.",
+      "Brush immediately with melted butter mixed with finely minced garlic and chopped cilantro."
+    ]
+  },
+  {
+    "id": "seed_gulab_jamun",
+    "title": "Gulab Jamun",
+    "description": "Classic festive Indian sweet dessert of tender golden milk-powder dumplings soaked in warm cardamom-and-rose-scented sugar syrup.",
+    "mealType": "snack",
+    "baseServings": 6,
+    "prepMinutes": 15,
+    "cookMinutes": 20,
+    "imageKey": "typographic",
+    "isFavorite": false,
+    "ingredients": [
+      { "id": "gj_1", "name": "dry milk powder", "amount": 1, "unit": "cup", "category": "Pantry" },
+      { "id": "gj_2", "name": "all-purpose flour", "amount": 0.25, "unit": "cup", "category": "Grains & Bakery" },
+      { "id": "gj_3", "name": "ghee", "amount": 2, "unit": "tbsp", "category": "Dairy & Eggs" },
+      { "id": "gj_4", "name": "whole milk", "amount": 3, "unit": "tbsp", "category": "Dairy & Eggs" },
+      { "id": "gj_5", "name": "sugar", "amount": 1, "unit": "cup", "category": "Pantry" },
+      { "id": "gj_6", "name": "ground cardamom", "amount": 0.5, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "gj_7", "name": "baking powder", "amount": 0.25, "unit": "tsp", "category": "Pantry" }
+    ],
+    "steps": [
+      "Simmer sugar, 1 cup water, and cardamom 6 minutes into a light fragrant syrup; keep warm.",
+      "Combine milk powder, flour, baking powder, ghee, and milk into a soft dough; gently roll into 12 crack-free balls.",
+      "Fry slowly over low-medium oil until deep golden brown, then immerse directly in the warm syrup for 30 minutes before serving."
+    ]
+  },
+  {
+    "id": "seed_gajar_halwa",
+    "title": "Gajar ka Halwa",
+    "description": "Warm North Indian sweet dessert of finely grated carrots slow-cooked in milk, ghee, sugar, cardamom, and toasted sliced almonds.",
+    "mealType": "snack",
+    "baseServings": 4,
+    "prepMinutes": 10,
+    "cookMinutes": 35,
+    "imageKey": "typographic",
+    "isFavorite": false,
+    "ingredients": [
+      { "id": "gh_1", "name": "carrots", "amount": 500, "unit": "g", "category": "Produce" },
+      { "id": "gh_2", "name": "whole milk", "amount": 2, "unit": "cup", "category": "Dairy & Eggs" },
+      { "id": "gh_3", "name": "sugar", "amount": 0.33, "unit": "cup", "category": "Pantry" },
+      { "id": "gh_4", "name": "ghee", "amount": 2, "unit": "tbsp", "category": "Dairy & Eggs" },
+      { "id": "gh_5", "name": "ground cardamom", "amount": 0.5, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "gh_6", "name": "sliced almonds", "amount": 3, "unit": "tbsp", "category": "Pantry" }
+    ],
+    "steps": [
+      "Peel and finely grate carrots; sauté in ghee in a wide pan for 5 minutes.",
+      "Pour in whole milk and simmer uncovered 25 minutes, stirring often, until almost all milk has absorbed.",
+      "Stir in sugar, cardamom, and sliced almonds; cook 5 minutes until glossy and serve warm."
+    ]
+  },
+  {
+    "id": "seed_rice_kheer",
+    "title": "Cardamom Rice Kheer",
+    "description": "Creamy traditional Indian dessert pudding of basmati rice slowly simmered in sweetened whole milk with cardamom, almonds, and raisins.",
+    "mealType": "snack",
+    "baseServings": 4,
+    "prepMinutes": 5,
+    "cookMinutes": 35,
+    "imageKey": "typographic",
+    "isFavorite": false,
+    "ingredients": [
+      { "id": "rk_1", "name": "basmati rice", "amount": 0.33, "unit": "cup", "category": "Grains & Bakery" },
+      { "id": "rk_2", "name": "whole milk", "amount": 4, "unit": "cup", "category": "Dairy & Eggs" },
+      { "id": "rk_3", "name": "sugar", "amount": 0.33, "unit": "cup", "category": "Pantry" },
+      { "id": "rk_4", "name": "ground cardamom", "amount": 0.5, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "rk_5", "name": "sliced almonds", "amount": 2, "unit": "tbsp", "category": "Pantry" },
+      { "id": "rk_6", "name": "raisins", "amount": 2, "unit": "tbsp", "category": "Pantry" }
+    ],
+    "steps": [
+      "Rinse basmati rice and bring to a gentle simmer with whole milk in a heavy saucepan.",
+      "Cook on low heat 30 minutes, stirring frequently, until the rice is very soft and the milk is thick and creamy.",
+      "Stir in sugar, cardamom, almonds, and raisins; serve warm or chilled."
+    ]
+  },
+  {
+    "id": "seed_masala_chai",
+    "title": "Masala Chai",
+    "description": "Classic Indian spiced milk tea drink simmered with robust black tea, crushed fresh ginger, cardamom, and warm cinnamon.",
+    "mealType": "snack",
+    "baseServings": 2,
+    "prepMinutes": 3,
+    "cookMinutes": 8,
+    "imageKey": "typographic",
+    "isFavorite": false,
+    "ingredients": [
+      { "id": "mc_1", "name": "black tea leaves", "amount": 2, "unit": "tsp", "category": "Pantry" },
+      { "id": "mc_2", "name": "whole milk", "amount": 1, "unit": "cup", "category": "Dairy & Eggs" },
+      { "id": "mc_3", "name": "fresh ginger", "amount": 1, "unit": "tsp", "category": "Produce" },
+      { "id": "mc_4", "name": "ground cardamom", "amount": 0.25, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "mc_5", "name": "ground cinnamon", "amount": 0.25, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "mc_6", "name": "sugar", "amount": 2, "unit": "tsp", "category": "Pantry" }
+    ],
+    "steps": [
+      "Bring 1 cup water, grated ginger, cardamom, and cinnamon to a boil in a small saucepan for 2 minutes.",
+      "Add black tea leaves and sugar; simmer 2 minutes.",
+      "Pour in whole milk, bring to a frothy boil once, simmer 2 minutes, strain into cups, and serve hot."
+    ]
+  },
+  {
+    "id": "seed_mango_lassi",
+    "title": "Mango Lassi",
+    "description": "Chilled, velvety Punjabi Indian yogurt drink blended with sweet ripe mango, a splash of milk, honey, and a pinch of cardamom.",
+    "mealType": "snack",
+    "baseServings": 2,
+    "prepMinutes": 5,
+    "cookMinutes": 0,
+    "imageKey": "typographic",
+    "isFavorite": false,
+    "ingredients": [
+      { "id": "ml_1", "name": "mango chunks", "amount": 1.5, "unit": "cup", "category": "Frozen" },
+      { "id": "ml_2", "name": "greek yogurt", "amount": 1, "unit": "cup", "category": "Dairy & Eggs" },
+      { "id": "ml_3", "name": "whole milk", "amount": 0.5, "unit": "cup", "category": "Dairy & Eggs" },
+      { "id": "ml_4", "name": "sugar", "amount": 1, "unit": "tbsp", "category": "Pantry" },
+      { "id": "ml_5", "name": "ground cardamom", "amount": 0.25, "unit": "tsp", "category": "Spices & Oils" }
+    ],
+    "steps": [
+      "Combine mango chunks, Greek yogurt, milk, sugar, and cardamom in a blender.",
+      "Blend until completely smooth and frothy; pour into chilled glasses and serve immediately."
+    ]
+  }
+]

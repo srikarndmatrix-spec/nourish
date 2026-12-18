@@ -1,0 +1,461 @@
+[
+  {
+    "id": "seed_masala_dosa",
+    "title": "Masala Dosa",
+    "description": "Crisp golden South Indian fermented rice-and-lentil crepe folded around a fragrant turmeric, mustard seed, and curry leaf potato filling.",
+    "mealType": "breakfast",
+    "baseServings": 4,
+    "prepMinutes": 15,
+    "cookMinutes": 20,
+    "imageKey": "masala-dosa",
+    "isFavorite": true,
+    "ingredients": [
+      { "id": "md_1", "name": "dosa batter", "amount": 3, "unit": "cup", "category": "Dairy & Eggs" },
+      { "id": "md_2", "name": "baby potatoes", "amount": 450, "unit": "g", "category": "Produce" },
+      { "id": "md_3", "name": "yellow onion", "amount": 1, "unit": "piece", "category": "Produce" },
+      { "id": "md_4", "name": "green chili", "amount": 1, "unit": "piece", "category": "Produce" },
+      { "id": "md_5", "name": "curry leaves", "amount": 10, "unit": "piece", "category": "Produce" },
+      { "id": "md_6", "name": "mustard seeds", "amount": 1, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "md_7", "name": "ground turmeric", "amount": 0.5, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "md_8", "name": "ghee", "amount": 2, "unit": "tbsp", "category": "Dairy & Eggs" }
+    ],
+    "steps": [
+      "Boil and coarsely mash baby potatoes.",
+      "Warm 1 tablespoon ghee, pop mustard seeds, curry leaves, and sliced chili, then soften thinly sliced onion 4 minutes. Toss in turmeric, mashed potatoes, and salt.",
+      "Heat a lightly greased flat skillet, ladle dosa batter in the center, and swirl thinly outward in circles. Drizzle a touch of ghee around the rim.",
+      "Once crisp and golden underneath, spoon spiced potato filling across the center, roll neatly, and serve hot with chutney or sambar."
+    ]
+  },
+  {
+    "id": "seed_idli_sambar",
+    "title": "Idli Sambar",
+    "description": "Classic South Indian Tamil breakfast of pillowy steamed fermented rice-lentil cakes paired with warm tamarind-spiced lentil vegetable sambar.",
+    "mealType": "breakfast",
+    "baseServings": 4,
+    "prepMinutes": 15,
+    "cookMinutes": 30,
+    "imageKey": "idli-sambar",
+    "isFavorite": true,
+    "ingredients": [
+      { "id": "is_1", "name": "idli batter", "amount": 3, "unit": "cup", "category": "Dairy & Eggs" },
+      { "id": "is_2", "name": "toor dal", "amount": 0.75, "unit": "cup", "category": "Pantry" },
+      { "id": "is_3", "name": "carrots", "amount": 1, "unit": "piece", "category": "Produce" },
+      { "id": "is_4", "name": "tomatoes", "amount": 1, "unit": "piece", "category": "Produce" },
+      { "id": "is_5", "name": "sambar powder", "amount": 1.5, "unit": "tbsp", "category": "Spices & Oils" },
+      { "id": "is_6", "name": "tamarind paste", "amount": 1, "unit": "tsp", "category": "Pantry" },
+      { "id": "is_7", "name": "mustard seeds", "amount": 0.75, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "is_8", "name": "curry leaves", "amount": 10, "unit": "piece", "category": "Produce" }
+    ],
+    "steps": [
+      "Cook rinsed toor dal with 2.5 cups water until soft; whisk smooth. Simmer diced carrot, tomato, sambar powder, tamarind, and salt in the dal for 12 minutes.",
+      "Temper the sambar with mustard seeds and curry leaves popped in a spoon of oil.",
+      "Spoon idli batter into greased idli molds and steam covered for 10 to 12 minutes until a toothpick comes out clean.",
+      "Unmold warm idlis and serve immediately with piping-hot sambar."
+    ]
+  },
+  {
+    "id": "seed_medu_vada",
+    "title": "Medu Vada",
+    "description": "Crisp, fluffy South Indian savory urad dal lentil donuts spiced with cracked black pepper, ginger, onion, and curry leaves.",
+    "mealType": "breakfast",
+    "baseServings": 4,
+    "prepMinutes": 20,
+    "cookMinutes": 15,
+    "imageKey": "typographic",
+    "isFavorite": false,
+    "ingredients": [
+      { "id": "mv_1", "name": "split urad dal", "amount": 1, "unit": "cup", "category": "Pantry" },
+      { "id": "mv_2", "name": "red onion", "amount": 0.25, "unit": "piece", "category": "Produce" },
+      { "id": "mv_3", "name": "fresh ginger", "amount": 1, "unit": "tsp", "category": "Produce" },
+      { "id": "mv_4", "name": "curry leaves", "amount": 8, "unit": "piece", "category": "Produce" },
+      { "id": "mv_5", "name": "black peppercorns", "amount": 0.5, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "mv_6", "name": "rice flour", "amount": 1, "unit": "tbsp", "category": "Grains & Bakery" },
+      { "id": "mv_7", "name": "olive oil", "amount": 4, "unit": "tbsp", "category": "Spices & Oils" }
+    ],
+    "steps": [
+      "Soak split urad dal 3 hours, drain well, and blend with minimal ice water until light, airy, and thick.",
+      "Fold in finely minced onion, grated ginger, chopped curry leaves, crushed peppercorns, rice flour, and salt.",
+      "With wet hands, shape batter into small rings with a center hole.",
+      "Fry in hot oil until crisp and golden brown on both sides, drain well, and serve hot."
+    ]
+  },
+  {
+    "id": "seed_rava_upma",
+    "title": "Rava Upma",
+    "description": "Quick South Indian savory breakfast porridge of toasted semolina simmered with mustard seeds, curry leaves, peas, ginger, and cashews.",
+    "mealType": "breakfast",
+    "baseServings": 2,
+    "prepMinutes": 8,
+    "cookMinutes": 12,
+    "imageKey": "typographic",
+    "isFavorite": false,
+    "ingredients": [
+      { "id": "ru_1", "name": "semolina", "amount": 1, "unit": "cup", "category": "Grains & Bakery" },
+      { "id": "ru_2", "name": "yellow onion", "amount": 0.5, "unit": "piece", "category": "Produce" },
+      { "id": "ru_3", "name": "green peas", "amount": 0.33, "unit": "cup", "category": "Frozen" },
+      { "id": "ru_4", "name": "raw cashews", "amount": 2, "unit": "tbsp", "category": "Pantry" },
+      { "id": "ru_5", "name": "mustard seeds", "amount": 0.75, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "ru_6", "name": "curry leaves", "amount": 8, "unit": "piece", "category": "Produce" },
+      { "id": "ru_7", "name": "fresh ginger", "amount": 1, "unit": "tsp", "category": "Produce" },
+      { "id": "ru_8", "name": "ghee", "amount": 1.5, "unit": "tbsp", "category": "Dairy & Eggs" }
+    ],
+    "steps": [
+      "Dry-toast semolina in a skillet 3 minutes until fragrant without browning; set aside.",
+      "Warm ghee, pop mustard seeds, curry leaves, and cashews, then sauté diced onion, ginger, and peas 3 minutes.",
+      "Pour in 2.5 cups water and salt; bring to a rolling boil.",
+      "Stream in toasted semolina slowly while stirring to avoid lumps. Cover and steam on low heat 3 minutes, fluff, and serve."
+    ]
+  },
+  {
+    "id": "seed_onion_uttapam",
+    "title": "Onion Tomato Uttapam",
+    "description": "Thick, spongy Tamil Nadu South Indian savory pancake studded with crisp diced red onion, ripe tomatoes, green chili, and cilantro.",
+    "mealType": "breakfast",
+    "baseServings": 2,
+    "prepMinutes": 10,
+    "cookMinutes": 12,
+    "imageKey": "typographic",
+    "isFavorite": false,
+    "ingredients": [
+      { "id": "ou_1", "name": "dosa batter", "amount": 2, "unit": "cup", "category": "Dairy & Eggs" },
+      { "id": "ou_2", "name": "red onion", "amount": 0.5, "unit": "piece", "category": "Produce" },
+      { "id": "ou_3", "name": "tomatoes", "amount": 1, "unit": "piece", "category": "Produce" },
+      { "id": "ou_4", "name": "green chili", "amount": 1, "unit": "piece", "category": "Produce" },
+      { "id": "ou_5", "name": "fresh cilantro", "amount": 2, "unit": "tbsp", "category": "Produce" },
+      { "id": "ou_6", "name": "ghee", "amount": 1, "unit": "tbsp", "category": "Dairy & Eggs" }
+    ],
+    "steps": [
+      "Finely dice red onion, seeded tomato, green chili, and cilantro.",
+      "Pour a thick ladle of dosa batter onto a hot lightly greased skillet without spreading too thin.",
+      "Scatter the chopped vegetables generously over the wet top and press lightly with a spatula; drizzle ghee around the edge.",
+      "Cook 3 minutes until golden, flip gently for 2 minutes to soften toppings, and serve warm."
+    ]
+  },
+  {
+    "id": "seed_ven_pongal",
+    "title": "Ven Pongal",
+    "description": "Comforting Tamil Nadu South Indian savory porridge of rice and split yellow moong dal tempered with ghee, cumin, black pepper, and cashews.",
+    "mealType": "breakfast",
+    "baseServings": 4,
+    "prepMinutes": 10,
+    "cookMinutes": 25,
+    "imageKey": "typographic",
+    "isFavorite": false,
+    "ingredients": [
+      { "id": "vp_1", "name": "basmati rice", "amount": 1, "unit": "cup", "category": "Grains & Bakery" },
+      { "id": "vp_2", "name": "yellow moong dal", "amount": 0.5, "unit": "cup", "category": "Pantry" },
+      { "id": "vp_3", "name": "ghee", "amount": 3, "unit": "tbsp", "category": "Dairy & Eggs" },
+      { "id": "vp_4", "name": "cumin seeds", "amount": 1, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "vp_5", "name": "black peppercorns", "amount": 1, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "vp_6", "name": "raw cashews", "amount": 2, "unit": "tbsp", "category": "Pantry" },
+      { "id": "vp_7", "name": "curry leaves", "amount": 10, "unit": "piece", "category": "Produce" },
+      { "id": "vp_8", "name": "fresh ginger", "amount": 1, "unit": "tsp", "category": "Produce" }
+    ],
+    "steps": [
+      "Lightly dry-roast moong dal 2 minutes, then rinse together with rice.",
+      "Simmer in 4.5 cups salted water for 22 minutes until soft, creamy, and porridge-like.",
+      "Warm ghee in a small pan; sizzle cashews, cumin seeds, coarsely crushed peppercorns, ginger, and curry leaves until fragrant.",
+      "Fold the ghee tempering into the hot pongal and serve immediately."
+    ]
+  },
+  {
+    "id": "seed_pesarattu",
+    "title": "Andhra Pesarattu",
+    "description": "Protein-rich Andhra Pradesh South Indian crisp green crepe made from soaked whole mung beans blended with fresh ginger, cumin, and chili.",
+    "mealType": "breakfast",
+    "baseServings": 4,
+    "prepMinutes": 15,
+    "cookMinutes": 15,
+    "imageKey": "typographic",
+    "isFavorite": false,
+    "ingredients": [
+      { "id": "pe_1", "name": "whole green moong", "amount": 1, "unit": "cup", "category": "Pantry" },
+      { "id": "pe_2", "name": "fresh ginger", "amount": 1, "unit": "tbsp", "category": "Produce" },
+      { "id": "pe_3", "name": "green chili", "amount": 1, "unit": "piece", "category": "Produce" },
+      { "id": "pe_4", "name": "cumin seeds", "amount": 1, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "pe_5", "name": "red onion", "amount": 0.5, "unit": "piece", "category": "Produce" },
+      { "id": "pe_6", "name": "olive oil", "amount": 2, "unit": "tbsp", "category": "Spices & Oils" }
+    ],
+    "steps": [
+      "Soak whole green moong beans 4 hours, drain, and blend with ginger, green chili, cumin, salt, and water into a pourable crepe batter.",
+      "Swirl a ladle of batter thinly onto a hot greased skillet.",
+      "Scatter finely diced red onion over the top and drizzle a little oil along the edges.",
+      "Cook 2 to 3 minutes until crisp and golden, fold over, and serve warm."
+    ]
+  },
+  {
+    "id": "seed_appam_stew",
+    "title": "Kerala Vegetable Stew",
+    "description": "Mild, aromatic Kerala South Indian stew of potatoes, carrots, and peas simmered in creamy coconut milk with ginger, cardamom, and curry leaves.",
+    "mealType": "breakfast",
+    "baseServings": 4,
+    "prepMinutes": 15,
+    "cookMinutes": 20,
+    "imageKey": "typographic",
+    "isFavorite": false,
+    "ingredients": [
+      { "id": "as_1", "name": "coconut milk", "amount": 1, "unit": "can", "category": "Pantry" },
+      { "id": "as_2", "name": "baby potatoes", "amount": 300, "unit": "g", "category": "Produce" },
+      { "id": "as_3", "name": "carrots", "amount": 2, "unit": "piece", "category": "Produce" },
+      { "id": "as_4", "name": "green peas", "amount": 0.5, "unit": "cup", "category": "Frozen" },
+      { "id": "as_5", "name": "yellow onion", "amount": 1, "unit": "piece", "category": "Produce" },
+      { "id": "as_6", "name": "fresh ginger", "amount": 1, "unit": "tbsp", "category": "Produce" },
+      { "id": "as_7", "name": "curry leaves", "amount": 10, "unit": "piece", "category": "Produce" },
+      { "id": "as_8", "name": "ground cardamom", "amount": 0.25, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "as_9", "name": "coconut oil", "amount": 1, "unit": "tbsp", "category": "Spices & Oils" }
+    ],
+    "steps": [
+      "Warm coconut oil in a pot and soften thinly sliced onion, ginger, curry leaves, and cardamom for 4 minutes without browning.",
+      "Add diced potatoes, sliced carrots, peas, salt, and 0.75 cup water; cover and simmer 10 minutes until tender.",
+      "Reduce heat to low and stir in coconut milk; warm gently 4 minutes without letting it boil hard.",
+      "Serve warm alongside lacy appam, idiyappam, or steamed rice."
+    ]
+  },
+  {
+    "id": "seed_kadala_curry",
+    "title": "Kerala Kadala Curry",
+    "description": "Traditional Kerala South Indian spiced black chickpea curry enriched with roasted coriander, shallots, ginger, curry leaves, and coconut milk.",
+    "mealType": "breakfast",
+    "baseServings": 4,
+    "prepMinutes": 10,
+    "cookMinutes": 25,
+    "imageKey": "typographic",
+    "isFavorite": false,
+    "ingredients": [
+      { "id": "kc_1", "name": "chickpeas", "amount": 2, "unit": "can", "category": "Pantry" },
+      { "id": "kc_2", "name": "coconut milk", "amount": 0.75, "unit": "cup", "category": "Pantry" },
+      { "id": "kc_3", "name": "red onion", "amount": 1, "unit": "piece", "category": "Produce" },
+      { "id": "kc_4", "name": "fresh ginger", "amount": 1, "unit": "tbsp", "category": "Produce" },
+      { "id": "kc_5", "name": "ground coriander", "amount": 2, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "kc_6", "name": "garam masala", "amount": 1, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "kc_7", "name": "mustard seeds", "amount": 0.75, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "kc_8", "name": "curry leaves", "amount": 12, "unit": "piece", "category": "Produce" },
+      { "id": "kc_9", "name": "coconut oil", "amount": 1.5, "unit": "tbsp", "category": "Spices & Oils" }
+    ],
+    "steps": [
+      "Heat coconut oil, pop mustard seeds and curry leaves, then sauté sliced red onion and ginger 7 minutes until golden.",
+      "Stir in coriander, garam masala, and a pinch of turmeric for 1 minute.",
+      "Add drained chickpeas, salt, and 0.75 cup water; simmer 10 minutes.",
+      "Pour in coconut milk, simmer gently 5 minutes until glossy, and serve warm."
+    ]
+  },
+  {
+    "id": "seed_avial",
+    "title": "Kerala Avial",
+    "description": "Classic Kerala South Indian Sadya medley of carrots, green beans, squash, and potatoes coated in coarse coconut, cumin, yogurt, and curry leaves.",
+    "mealType": "lunch",
+    "baseServings": 4,
+    "prepMinutes": 15,
+    "cookMinutes": 20,
+    "imageKey": "typographic",
+    "isFavorite": false,
+    "ingredients": [
+      { "id": "av_1", "name": "carrots", "amount": 2, "unit": "piece", "category": "Produce" },
+      { "id": "av_2", "name": "green beans", "amount": 150, "unit": "g", "category": "Produce" },
+      { "id": "av_3", "name": "butternut squash", "amount": 200, "unit": "g", "category": "Produce" },
+      { "id": "av_4", "name": "baby potatoes", "amount": 200, "unit": "g", "category": "Produce" },
+      { "id": "av_5", "name": "grated coconut", "amount": 0.75, "unit": "cup", "category": "Pantry" },
+      { "id": "av_6", "name": "cumin seeds", "amount": 0.75, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "av_7", "name": "greek yogurt", "amount": 0.33, "unit": "cup", "category": "Dairy & Eggs" },
+      { "id": "av_8", "name": "curry leaves", "amount": 10, "unit": "piece", "category": "Produce" },
+      { "id": "av_9", "name": "coconut oil", "amount": 1, "unit": "tbsp", "category": "Spices & Oils" }
+    ],
+    "steps": [
+      "Cut all vegetables into uniform matchsticks and simmer with a pinch of turmeric, salt, and 0.75 cup water until just tender.",
+      "Coarsely pulse grated coconut, cumin seeds, and a splash of water without turning it into a puree.",
+      "Fold the coconut mixture into the hot vegetables and cook 3 minutes.",
+      "Remove from heat, stir in whisked yogurt, fresh curry leaves, and raw coconut oil before serving."
+    ]
+  },
+  {
+    "id": "seed_bisi_bele_bath",
+    "title": "Bisi Bele Bath",
+    "description": "Hearty Karnataka South Indian one-pot dish of rice, toor dal, mixed vegetables, tamarind, and warm sambar spices finished with ghee and cashews.",
+    "mealType": "lunch",
+    "baseServings": 4,
+    "prepMinutes": 15,
+    "cookMinutes": 35,
+    "imageKey": "typographic",
+    "isFavorite": false,
+    "ingredients": [
+      { "id": "bbb_1", "name": "basmati rice", "amount": 1, "unit": "cup", "category": "Grains & Bakery" },
+      { "id": "bbb_2", "name": "toor dal", "amount": 0.5, "unit": "cup", "category": "Pantry" },
+      { "id": "bbb_3", "name": "carrots", "amount": 1, "unit": "piece", "category": "Produce" },
+      { "id": "bbb_4", "name": "green beans", "amount": 100, "unit": "g", "category": "Produce" },
+      { "id": "bbb_5", "name": "green peas", "amount": 0.5, "unit": "cup", "category": "Frozen" },
+      { "id": "bbb_6", "name": "sambar powder", "amount": 2, "unit": "tbsp", "category": "Spices & Oils" },
+      { "id": "bbb_7", "name": "tamarind paste", "amount": 1, "unit": "tbsp", "category": "Pantry" },
+      { "id": "bbb_8", "name": "raw cashews", "amount": 2, "unit": "tbsp", "category": "Pantry" },
+      { "id": "bbb_9", "name": "ghee", "amount": 2, "unit": "tbsp", "category": "Dairy & Eggs" }
+    ],
+    "steps": [
+      "Cook rinsed rice and toor dal together in 4 cups water for 25 minutes until soft and creamy.",
+      "Stir in diced carrot, beans, peas, sambar powder, tamarind paste, salt, and 1 cup hot water; simmer 10 minutes until vegetables are tender.",
+      "Toast cashews and curry leaves in ghee and fold right into the steaming pot.",
+      "Serve hot with an extra drizzle of ghee."
+    ]
+  },
+  {
+    "id": "seed_tamarind_rice",
+    "title": "Pulihora (Tamarind Rice)",
+    "description": "Tangy Andhra and Tamil South Indian temple-style rice tossed with spiced tamarind reduction, roasted peanuts, mustard seeds, and curry leaves.",
+    "mealType": "lunch",
+    "baseServings": 4,
+    "prepMinutes": 10,
+    "cookMinutes": 15,
+    "imageKey": "typographic",
+    "isFavorite": false,
+    "ingredients": [
+      { "id": "tr_1", "name": "basmati rice", "amount": 1.5, "unit": "cup", "category": "Grains & Bakery" },
+      { "id": "tr_2", "name": "tamarind paste", "amount": 2, "unit": "tbsp", "category": "Pantry" },
+      { "id": "tr_3", "name": "roasted peanuts", "amount": 0.33, "unit": "cup", "category": "Pantry" },
+      { "id": "tr_4", "name": "mustard seeds", "amount": 1, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "tr_5", "name": "ground turmeric", "amount": 0.5, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "tr_6", "name": "dried red chili", "amount": 2, "unit": "piece", "category": "Spices & Oils" },
+      { "id": "tr_7", "name": "curry leaves", "amount": 12, "unit": "piece", "category": "Produce" },
+      { "id": "tr_8", "name": "olive oil", "amount": 2, "unit": "tbsp", "category": "Spices & Oils" }
+    ],
+    "steps": [
+      "Cook rice until fluffy with separate grains and spread briefly to cool.",
+      "Warm oil in a skillet; pop mustard seeds, dried red chilies, curry leaves, and peanuts.",
+      "Add tamarind paste, turmeric, a pinch of jaggery, salt, and 0.25 cup water; simmer 5 minutes until glossy and thick.",
+      "Fold the cooked rice gently into the tamarind masala until evenly golden."
+    ]
+  },
+  {
+    "id": "seed_lemon_rice",
+    "title": "South Indian Lemon Rice",
+    "description": "Bright, quick South Indian lunchbox rice scented with fresh lemon juice, golden turmeric, crunchy peanuts, mustard seeds, and curry leaves.",
+    "mealType": "lunch",
+    "baseServings": 4,
+    "prepMinutes": 5,
+    "cookMinutes": 15,
+    "imageKey": "typographic",
+    "isFavorite": false,
+    "ingredients": [
+      { "id": "lr_1", "name": "basmati rice", "amount": 1.5, "unit": "cup", "category": "Grains & Bakery" },
+      { "id": "lr_2", "name": "lemon", "amount": 2, "unit": "piece", "category": "Produce" },
+      { "id": "lr_3", "name": "roasted peanuts", "amount": 0.25, "unit": "cup", "category": "Pantry" },
+      { "id": "lr_4", "name": "mustard seeds", "amount": 1, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "lr_5", "name": "ground turmeric", "amount": 0.5, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "lr_6", "name": "curry leaves", "amount": 10, "unit": "piece", "category": "Produce" },
+      { "id": "lr_7", "name": "green chili", "amount": 1, "unit": "piece", "category": "Produce" },
+      { "id": "lr_8", "name": "olive oil", "amount": 2, "unit": "tbsp", "category": "Spices & Oils" }
+    ],
+    "steps": [
+      "Cook rice until fluffy and allow steam to escape so grains stay separate.",
+      "Heat oil in a wide skillet; pop mustard seeds, curry leaves, slit green chili, and peanuts.",
+      "Turn heat low, stir in turmeric for 15 seconds, then fold in cooked rice and salt.",
+      "Remove from heat and squeeze fresh lemon juice over top; toss gently and serve."
+    ]
+  },
+  {
+    "id": "seed_curd_rice",
+    "title": "South Indian Curd Rice",
+    "description": "Cooling South Indian comfort bowl of soft rice folded with creamy yogurt, pomegranate seeds, ginger, and a crisp mustard-curry leaf tadka.",
+    "mealType": "lunch",
+    "baseServings": 2,
+    "prepMinutes": 5,
+    "cookMinutes": 10,
+    "imageKey": "typographic",
+    "isFavorite": false,
+    "ingredients": [
+      { "id": "cr_1", "name": "basmati rice", "amount": 0.75, "unit": "cup", "category": "Grains & Bakery" },
+      { "id": "cr_2", "name": "greek yogurt", "amount": 1, "unit": "cup", "category": "Dairy & Eggs" },
+      { "id": "cr_3", "name": "pomegranate seeds", "amount": 2, "unit": "tbsp", "category": "Produce" },
+      { "id": "cr_4", "name": "mustard seeds", "amount": 0.5, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "cr_5", "name": "curry leaves", "amount": 6, "unit": "piece", "category": "Produce" },
+      { "id": "cr_6", "name": "fresh ginger", "amount": 0.5, "unit": "tsp", "category": "Produce" },
+      { "id": "cr_7", "name": "olive oil", "amount": 1, "unit": "tsp", "category": "Spices & Oils" }
+    ],
+    "steps": [
+      "Cook rice until slightly soft and mash lightly while warm; let cool to room temperature.",
+      "Fold in yogurt, a splash of water or milk for creaminess, and salt.",
+      "Pop mustard seeds, ginger, and curry leaves in warm oil and pour over the rice.",
+      "Scatter pomegranate seeds and chopped cilantro on top and serve chilled or at room temperature."
+    ]
+  },
+  {
+    "id": "seed_tomato_rasam",
+    "title": "Pepper Tomato Rasam",
+    "description": "Soothing Tamil Nadu South Indian tangy broth simmered with crushed tomatoes, tamarind, garlic, black pepper, cumin, and curry leaves.",
+    "mealType": "lunch",
+    "baseServings": 4,
+    "prepMinutes": 10,
+    "cookMinutes": 15,
+    "imageKey": "typographic",
+    "isFavorite": false,
+    "ingredients": [
+      { "id": "ras_1", "name": "tomatoes", "amount": 3, "unit": "piece", "category": "Produce" },
+      { "id": "ras_2", "name": "tamarind paste", "amount": 1, "unit": "tbsp", "category": "Pantry" },
+      { "id": "ras_3", "name": "garlic", "amount": 4, "unit": "clove", "category": "Produce" },
+      { "id": "ras_4", "name": "black peppercorns", "amount": 1.5, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "ras_5", "name": "cumin seeds", "amount": 1, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "ras_6", "name": "mustard seeds", "amount": 0.5, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "ras_7", "name": "curry leaves", "amount": 10, "unit": "piece", "category": "Produce" },
+      { "id": "ras_8", "name": "ghee", "amount": 1, "unit": "tbsp", "category": "Dairy & Eggs" }
+    ],
+    "steps": [
+      "Coarsely crush garlic, black peppercorns, and cumin seeds together.",
+      "Simmer chopped tomatoes, tamarind paste, a pinch of turmeric, salt, and 3.5 cups water for 10 minutes.",
+      "Pop mustard seeds, curry leaves, and the crushed pepper-garlic paste in ghee; pour straight into the broth.",
+      "Let rasam come just to a frothy simmer (do not boil vigorously), garnish with cilantro, and sip hot or pour over rice."
+    ]
+  },
+  {
+    "id": "seed_chettinad_chicken",
+    "title": "Chettinad Chicken Curry",
+    "description": "Fiery, deeply aromatic Tamil Nadu South Indian chicken curry simmered with roasted black pepper, fennel, coconut, and curry leaves.",
+    "mealType": "dinner",
+    "baseServings": 4,
+    "prepMinutes": 15,
+    "cookMinutes": 35,
+    "imageKey": "typographic",
+    "isFavorite": false,
+    "ingredients": [
+      { "id": "cc_1", "name": "chicken thighs", "amount": 700, "unit": "g", "category": "Meat & Seafood" },
+      { "id": "cc_2", "name": "red onion", "amount": 2, "unit": "piece", "category": "Produce" },
+      { "id": "cc_3", "name": "tomatoes", "amount": 2, "unit": "piece", "category": "Produce" },
+      { "id": "cc_4", "name": "grated coconut", "amount": 0.25, "unit": "cup", "category": "Pantry" },
+      { "id": "cc_5", "name": "black peppercorns", "amount": 1.5, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "cc_6", "name": "ground fennel", "amount": 1, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "cc_7", "name": "coriander seeds", "amount": 1, "unit": "tbsp", "category": "Spices & Oils" },
+      { "id": "cc_8", "name": "curry leaves", "amount": 12, "unit": "piece", "category": "Produce" },
+      { "id": "cc_9", "name": "garlic", "amount": 4, "unit": "clove", "category": "Produce" }
+    ],
+    "steps": [
+      "Toast coriander seeds, peppercorns, fennel, and grated coconut 2 minutes; blend with a splash of water into a coarse Chettinad masala.",
+      "Sauté diced red onion, curry leaves, and garlic in oil 7 minutes until golden; add chopped tomatoes.",
+      "Stir in the Chettinad masala and cubed chicken; cook 5 minutes to coat well.",
+      "Add 1 cup water and salt, cover, and simmer 20 minutes until chicken is tender and sauce is dark and glossy."
+    ]
+  },
+  {
+    "id": "seed_hyderabadi_biryani",
+    "title": "Hyderabadi Chicken Biryani",
+    "description": "Royal Hyderabadi South Indian layered dum biryani of saffron-tinted basmati rice, spiced yogurt-marinated chicken, crispy onion, and mint.",
+    "mealType": "dinner",
+    "baseServings": 4,
+    "prepMinutes": 25,
+    "cookMinutes": 45,
+    "imageKey": "typographic",
+    "isFavorite": false,
+    "ingredients": [
+      { "id": "hb_1", "name": "chicken thighs", "amount": 700, "unit": "g", "category": "Meat & Seafood" },
+      { "id": "hb_2", "name": "basmati rice", "amount": 2, "unit": "cup", "category": "Grains & Bakery" },
+      { "id": "hb_3", "name": "greek yogurt", "amount": 0.75, "unit": "cup", "category": "Dairy & Eggs" },
+      { "id": "hb_4", "name": "yellow onion", "amount": 2, "unit": "piece", "category": "Produce" },
+      { "id": "hb_5", "name": "fresh mint", "amount": 0.5, "unit": "cup", "category": "Produce" },
+      { "id": "hb_6", "name": "fresh cilantro", "amount": 0.5, "unit": "cup", "category": "Produce" },
+      { "id": "hb_7", "name": "garam masala", "amount": 2, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "hb_8", "name": "ghee", "amount": 3, "unit": "tbsp", "category": "Dairy & Eggs" },
+      { "id": "hb_9", "name": "garlic", "amount": 4, "unit": "clove", "category": "Produce" }
+    ],
+    "steps": [
+      "Marinate chicken thighs in yogurt, garlic, garam masala, chili powder, half the chopped mint and cilantro, and salt.",
+      "Fry thinly sliced onions in ghee in a Dutch oven until deeply crisp; remove half for topping. Parboil soaked basmati rice 5 minutes and drain.",
+      "Sear marinated chicken in the pot 8 minutes until partway cooked.",
+      "Layer parboiled rice over the chicken with remaining herbs and crispy onions. Cover tightly and steam on very low heat 20 minutes; rest 5 minutes before fluffing."
+    ]
+  }
+]

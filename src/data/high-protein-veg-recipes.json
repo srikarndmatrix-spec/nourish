@@ -1,0 +1,522 @@
+[
+  {
+    "id": "seed_soya_keema_matar",
+    "title": "Soya Keema Matar",
+    "description": "High-protein vegetarian Indian minced soya granules simmered with green peas, caramelized onion, tomato, and warm garam masala (~28 g protein per serving).",
+    "mealType": "dinner",
+    "baseServings": 4,
+    "prepMinutes": 15,
+    "cookMinutes": 25,
+    "imageKey": "soya-keema",
+    "isFavorite": true,
+    "ingredients": [
+      { "id": "skm_1", "name": "soya chunks", "amount": 180, "unit": "g", "category": "Pantry" },
+      { "id": "skm_2", "name": "green peas", "amount": 1, "unit": "cup", "category": "Frozen" },
+      { "id": "skm_3", "name": "yellow onion", "amount": 2, "unit": "piece", "category": "Produce" },
+      { "id": "skm_4", "name": "tomato", "amount": 2, "unit": "piece", "category": "Produce" },
+      { "id": "skm_5", "name": "ginger", "amount": 2, "unit": "tbsp", "category": "Produce" },
+      { "id": "skm_6", "name": "garlic", "amount": 4, "unit": "clove", "category": "Produce" },
+      { "id": "skm_7", "name": "green chili", "amount": 1, "unit": "piece", "category": "Produce" },
+      { "id": "skm_8", "name": "cumin seeds", "amount": 1, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "skm_9", "name": "garam masala", "amount": 1.5, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "skm_10", "name": "coriander powder", "amount": 1.5, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "skm_11", "name": "turmeric powder", "amount": 0.5, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "skm_12", "name": "neutral oil", "amount": 2, "unit": "tbsp", "category": "Spices & Oils" },
+      { "id": "skm_13", "name": "fresh cilantro", "amount": 3, "unit": "tbsp", "category": "Produce" },
+      { "id": "skm_14", "name": "lime", "amount": 1, "unit": "piece", "category": "Produce" }
+    ],
+    "steps": [
+      "Boil the soya chunks in salted water for 8 minutes until tender. Drain, rinse with cold water, squeeze out all excess moisture firmly, and pulse coarsely in a food processor into minced granules.",
+      "Heat oil in a wide skillet over medium heat and crackle the cumin seeds. Sauté finely chopped onions for 8 minutes until deep golden brown.",
+      "Stir in grated ginger, minced garlic, and chopped green chili for 1 minute. Add finely diced tomatoes, turmeric, coriander powder, and salt, cooking until thick and glossy.",
+      "Fold in the minced soya granules, green peas, and ½ cup warm water. Cover and simmer 10 minutes until the flavors absorb.",
+      "Sprinkle in garam masala, chopped cilantro, and a squeeze of fresh lime juice. Serve hot with whole-wheat roti or brown rice."
+    ]
+  },
+  {
+    "id": "seed_paneer_bhurji",
+    "title": "Masala Paneer Bhurji",
+    "description": "High-protein vegetarian Indian scrambled fresh paneer cooked with onion, ripe tomato, turmeric, green chili, and cilantro (~23 g protein per serving).",
+    "mealType": "breakfast",
+    "baseServings": 2,
+    "prepMinutes": 10,
+    "cookMinutes": 15,
+    "imageKey": "paneer-bhurji",
+    "isFavorite": true,
+    "ingredients": [
+      { "id": "pbh_1", "name": "paneer", "amount": 250, "unit": "g", "category": "Dairy & Eggs" },
+      { "id": "pbh_2", "name": "red onion", "amount": 1, "unit": "piece", "category": "Produce" },
+      { "id": "pbh_3", "name": "tomato", "amount": 1, "unit": "piece", "category": "Produce" },
+      { "id": "pbh_4", "name": "green chili", "amount": 1, "unit": "piece", "category": "Produce" },
+      { "id": "pbh_5", "name": "ginger", "amount": 1, "unit": "tsp", "category": "Produce" },
+      { "id": "pbh_6", "name": "cumin seeds", "amount": 0.5, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "pbh_7", "name": "turmeric powder", "amount": 0.5, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "pbh_8", "name": "garam masala", "amount": 0.5, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "pbh_9", "name": "ghee", "amount": 1, "unit": "tbsp", "category": "Spices & Oils" },
+      { "id": "pbh_10", "name": "fresh cilantro", "amount": 2, "unit": "tbsp", "category": "Produce" }
+    ],
+    "steps": [
+      "Crumble the paneer into uneven bite-sized curds using your fingers and set aside.",
+      "Warm ghee in a skillet over medium heat. Add cumin seeds until fragrant, then sauté finely diced red onion for 5 minutes until softened.",
+      "Stir in grated ginger, minced green chili, diced tomato, turmeric, and salt. Cook 4 minutes until the tomato breaks down.",
+      "Add the crumbled paneer and garam masala. Toss gently for 3 to 4 minutes until heated through without drying out. Top with fresh cilantro and serve with toast or roti."
+    ]
+  },
+  {
+    "id": "seed_tofu_bhurji",
+    "title": "Spiced Tofu Bhurji",
+    "description": "High-protein vegetarian Indian plant-based scramble of extra-firm tofu sautéed with bell pepper, baby spinach, turmeric, and cumin (~20 g protein per serving).",
+    "mealType": "breakfast",
+    "baseServings": 2,
+    "prepMinutes": 10,
+    "cookMinutes": 15,
+    "imageKey": "tofu-bhurji",
+    "isFavorite": true,
+    "ingredients": [
+      { "id": "tbh_1", "name": "extra-firm tofu", "amount": 300, "unit": "g", "category": "Produce" },
+      { "id": "tbh_2", "name": "red onion", "amount": 1, "unit": "piece", "category": "Produce" },
+      { "id": "tbh_3", "name": "bell pepper", "amount": 1, "unit": "piece", "category": "Produce" },
+      { "id": "tbh_4", "name": "baby spinach", "amount": 60, "unit": "g", "category": "Produce" },
+      { "id": "tbh_5", "name": "green chili", "amount": 1, "unit": "piece", "category": "Produce" },
+      { "id": "tbh_6", "name": "cumin seeds", "amount": 0.5, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "tbh_7", "name": "turmeric powder", "amount": 0.5, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "tbh_8", "name": "garam masala", "amount": 0.5, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "tbh_9", "name": "olive oil", "amount": 1, "unit": "tbsp", "category": "Spices & Oils" },
+      { "id": "tbh_10", "name": "lime", "amount": 0.5, "unit": "piece", "category": "Produce" },
+      { "id": "tbh_11", "name": "fresh cilantro", "amount": 2, "unit": "tbsp", "category": "Produce" }
+    ],
+    "steps": [
+      "Pat the extra-firm tofu dry with a clean towel and crumble into curds.",
+      "Heat olive oil in a nonstick skillet over medium heat. Toast cumin seeds briefly, then cook diced onion, bell pepper, and green chili for 5 minutes until crisp-tender.",
+      "Add crumbled tofu, turmeric, garam masala, and salt. Stir-fry for 5 minutes until lightly golden at the edges.",
+      "Fold in the baby spinach until just wilted. Finish with lime juice and fresh cilantro."
+    ]
+  },
+  {
+    "id": "seed_sprouted_moong_salad",
+    "title": "Sprouted Moong & Paneer Salad",
+    "description": "High-protein vegetarian Indian salad of lightly steamed green moong sprouts, pan-seared paneer cubes, cucumber, tomato, and lime (~22 g protein per serving).",
+    "mealType": "lunch",
+    "baseServings": 2,
+    "prepMinutes": 15,
+    "cookMinutes": 8,
+    "imageKey": "moong-salad",
+    "isFavorite": true,
+    "ingredients": [
+      { "id": "sms_1", "name": "sprouted moong beans", "amount": 2, "unit": "cup", "category": "Produce" },
+      { "id": "sms_2", "name": "paneer", "amount": 150, "unit": "g", "category": "Dairy & Eggs" },
+      { "id": "sms_3", "name": "cucumber", "amount": 1, "unit": "piece", "category": "Produce" },
+      { "id": "sms_4", "name": "cherry tomatoes", "amount": 120, "unit": "g", "category": "Produce" },
+      { "id": "sms_5", "name": "red onion", "amount": 0.5, "unit": "piece", "category": "Produce" },
+      { "id": "sms_6", "name": "pomegranate seeds", "amount": 3, "unit": "tbsp", "category": "Produce" },
+      { "id": "sms_7", "name": "chaat masala", "amount": 1, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "sms_8", "name": "roasted cumin powder", "amount": 0.5, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "sms_9", "name": "olive oil", "amount": 1, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "sms_10", "name": "lime", "amount": 1, "unit": "piece", "category": "Produce" },
+      { "id": "sms_11", "name": "fresh cilantro", "amount": 3, "unit": "tbsp", "category": "Produce" }
+    ],
+    "steps": [
+      "Steam or blanch the sprouted moong beans for 4 minutes until crisp-tender, then cool slightly.",
+      "Cube the paneer and sear in a lightly oiled skillet over medium-high heat for 2 minutes per side until golden.",
+      "Toss the cooled sprouts, diced cucumber, halved cherry tomatoes, finely chopped red onion, and pomegranate seeds in a mixing bowl.",
+      "Season with chaat masala, roasted cumin powder, lime juice, salt, and chopped cilantro. Fold in the warm seared paneer just before serving."
+    ]
+  },
+  {
+    "id": "seed_greek_yogurt_bowl",
+    "title": "Greek Yogurt Berry & Hemp Bowl",
+    "description": "High-protein vegetarian breakfast bowl of thick strained Greek yogurt topped with fresh berries, hemp hearts, pumpkin seeds, and almonds (~25 g protein per serving).",
+    "mealType": "breakfast",
+    "baseServings": 2,
+    "prepMinutes": 5,
+    "cookMinutes": 0,
+    "imageKey": "yogurt-bowl",
+    "isFavorite": true,
+    "ingredients": [
+      { "id": "gyb_1", "name": "plain Greek yogurt", "amount": 400, "unit": "g", "category": "Dairy & Eggs" },
+      { "id": "gyb_2", "name": "blueberries", "amount": 100, "unit": "g", "category": "Produce" },
+      { "id": "gyb_3", "name": "strawberries", "amount": 100, "unit": "g", "category": "Produce" },
+      { "id": "gyb_4", "name": "hemp hearts", "amount": 3, "unit": "tbsp", "category": "Pantry" },
+      { "id": "gyb_5", "name": "pumpkin seeds", "amount": 2, "unit": "tbsp", "category": "Pantry" },
+      { "id": "gyb_6", "name": "sliced almonds", "amount": 2, "unit": "tbsp", "category": "Pantry" },
+      { "id": "gyb_7", "name": "honey", "amount": 1, "unit": "tbsp", "category": "Pantry" }
+    ],
+    "steps": [
+      "Spoon the strained Greek yogurt into two chilled bowls and swirl the surface with the back of a spoon.",
+      "Arrange the blueberries and sliced strawberries over one side.",
+      "Scatter hemp hearts, pumpkin seeds, and sliced almonds across the yogurt and finish with a light drizzle of honey."
+    ]
+  },
+  {
+    "id": "seed_edamame_tofu_bowl",
+    "title": "Sesame Tofu & Edamame Bowl",
+    "description": "High-protein vegetarian meal-prep bowl with crisp sesame-crusted tofu, shelled edamame, brown rice, broccoli, and ginger dressing (~32 g protein per serving).",
+    "mealType": "lunch",
+    "baseServings": 2,
+    "prepMinutes": 15,
+    "cookMinutes": 20,
+    "imageKey": "tofu-edamame",
+    "isFavorite": true,
+    "ingredients": [
+      { "id": "etb_1", "name": "extra-firm tofu", "amount": 350, "unit": "g", "category": "Produce" },
+      { "id": "etb_2", "name": "shelled edamame", "amount": 200, "unit": "g", "category": "Frozen" },
+      { "id": "etb_3", "name": "brown rice", "amount": 150, "unit": "g", "category": "Grains & Bakery" },
+      { "id": "etb_4", "name": "broccoli", "amount": 180, "unit": "g", "category": "Produce" },
+      { "id": "etb_5", "name": "red cabbage", "amount": 80, "unit": "g", "category": "Produce" },
+      { "id": "etb_6", "name": "cucumber", "amount": 0.5, "unit": "piece", "category": "Produce" },
+      { "id": "etb_7", "name": "scallions", "amount": 2, "unit": "piece", "category": "Produce" },
+      { "id": "etb_8", "name": "soy sauce", "amount": 2, "unit": "tbsp", "category": "Pantry" },
+      { "id": "etb_9", "name": "toasted sesame oil", "amount": 1, "unit": "tbsp", "category": "Spices & Oils" },
+      { "id": "etb_10", "name": "rice vinegar", "amount": 1, "unit": "tbsp", "category": "Pantry" },
+      { "id": "etb_11", "name": "sesame seeds", "amount": 1, "unit": "tbsp", "category": "Spices & Oils" }
+    ],
+    "steps": [
+      "Cook the brown rice according to package directions. Steam the broccoli florets and shelled edamame for 4 minutes until bright green and tender.",
+      "Press the tofu dry, cut into cubes, toss with half the soy sauce, and pan-sear in a skillet for 8 minutes until golden and crisp on all sides.",
+      "Whisk the remaining soy sauce, toasted sesame oil, rice vinegar, and 1 tablespoon water into a quick dressing.",
+      "Divide warm brown rice into two bowls, top with crispy tofu, edamame, broccoli, shredded red cabbage, sliced cucumber, scallions, sesame seeds, and dressing."
+    ]
+  },
+  {
+    "id": "seed_soya_chunks_curry",
+    "title": "Soya Chunks Curry",
+    "description": "High-protein vegetarian Indian homestyle curry of plump soya chunks simmered in a rich spiced onion-tomato gravy with yogurt (~27 g protein per serving).",
+    "mealType": "dinner",
+    "baseServings": 4,
+    "prepMinutes": 15,
+    "cookMinutes": 25,
+    "imageKey": "typographic",
+    "isFavorite": false,
+    "ingredients": [
+      { "id": "scc_1", "name": "soya chunks", "amount": 180, "unit": "g", "category": "Pantry" },
+      { "id": "scc_2", "name": "yellow onion", "amount": 2, "unit": "piece", "category": "Produce" },
+      { "id": "scc_3", "name": "tomato", "amount": 3, "unit": "piece", "category": "Produce" },
+      { "id": "scc_4", "name": "plain yogurt", "amount": 0.5, "unit": "cup", "category": "Dairy & Eggs" },
+      { "id": "scc_5", "name": "ginger", "amount": 1, "unit": "tbsp", "category": "Produce" },
+      { "id": "scc_6", "name": "garlic", "amount": 4, "unit": "clove", "category": "Produce" },
+      { "id": "scc_7", "name": "cumin seeds", "amount": 1, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "scc_8", "name": "coriander powder", "amount": 1.5, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "scc_9", "name": "turmeric powder", "amount": 0.5, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "scc_10", "name": "garam masala", "amount": 1, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "scc_11", "name": "neutral oil", "amount": 2, "unit": "tbsp", "category": "Spices & Oils" },
+      { "id": "scc_12", "name": "fresh cilantro", "amount": 2, "unit": "tbsp", "category": "Produce" }
+    ],
+    "steps": [
+      "Boil soya chunks in salted water for 8 minutes, rinse under cold water, and squeeze dry.",
+      "Heat oil in a pot, bloom cumin seeds, and sauté sliced onions until golden. Stir in ginger and garlic for 1 minute.",
+      "Add pureed tomatoes, turmeric, coriander powder, and salt. Cook 8 minutes until thickened and aromatic.",
+      "Lower the heat and whisk in the yogurt gradually. Add the squeezed soya chunks and 1 cup water, simmering 12 minutes so the chunks soak up the gravy.",
+      "Finish with garam masala and chopped cilantro."
+    ]
+  },
+  {
+    "id": "seed_soya_pulao",
+    "title": "Spiced Soya Chunks Pulao",
+    "description": "High-protein vegetarian Indian one-pot basmati rice pilaf cooked with tender soya chunks, green peas, whole spices, and mint (~21 g protein per serving).",
+    "mealType": "lunch",
+    "baseServings": 4,
+    "prepMinutes": 15,
+    "cookMinutes": 25,
+    "imageKey": "typographic",
+    "isFavorite": false,
+    "ingredients": [
+      { "id": "spl_1", "name": "soya chunks", "amount": 120, "unit": "g", "category": "Pantry" },
+      { "id": "spl_2", "name": "basmati rice", "amount": 250, "unit": "g", "category": "Grains & Bakery" },
+      { "id": "spl_3", "name": "green peas", "amount": 0.75, "unit": "cup", "category": "Frozen" },
+      { "id": "spl_4", "name": "yellow onion", "amount": 1, "unit": "piece", "category": "Produce" },
+      { "id": "spl_5", "name": "plain yogurt", "amount": 0.25, "unit": "cup", "category": "Dairy & Eggs" },
+      { "id": "spl_6", "name": "ginger", "amount": 1, "unit": "tbsp", "category": "Produce" },
+      { "id": "spl_7", "name": "garlic", "amount": 3, "unit": "clove", "category": "Produce" },
+      { "id": "spl_8", "name": "cumin seeds", "amount": 1, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "spl_9", "name": "bay leaf", "amount": 1, "unit": "piece", "category": "Spices & Oils" },
+      { "id": "spl_10", "name": "garam masala", "amount": 1, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "spl_11", "name": "ghee", "amount": 1.5, "unit": "tbsp", "category": "Spices & Oils" },
+      { "id": "spl_12", "name": "fresh mint", "amount": 2, "unit": "tbsp", "category": "Produce" }
+    ],
+    "steps": [
+      "Rinse basmati rice and soak 20 minutes, then drain. Boil soya chunks for 6 minutes, rinse, and squeeze dry.",
+      "Heat ghee in a heavy saucepan. Toast cumin seeds and bay leaf, then sauté thinly sliced onion until golden.",
+      "Add ginger, garlic, garam masala, yogurt, soya chunks, and green peas. Sauté for 3 minutes.",
+      "Stir in drained rice, chopped mint, salt, and 2 cups water. Bring to a boil, reduce heat to low, cover, and cook 14 minutes. Rest 5 minutes before fluffing."
+    ]
+  },
+  {
+    "id": "seed_besan_chilla",
+    "title": "Stuffed Besan Chilla",
+    "description": "High-protein vegetarian Indian savory chickpea-flour crepes filled with spiced crumbled paneer, onion, and fresh herbs (~20 g protein per serving).",
+    "mealType": "breakfast",
+    "baseServings": 2,
+    "prepMinutes": 10,
+    "cookMinutes": 15,
+    "imageKey": "typographic",
+    "isFavorite": false,
+    "ingredients": [
+      { "id": "bch_1", "name": "chickpea flour", "amount": 100, "unit": "g", "category": "Pantry" },
+      { "id": "bch_2", "name": "paneer", "amount": 100, "unit": "g", "category": "Dairy & Eggs" },
+      { "id": "bch_3", "name": "red onion", "amount": 0.5, "unit": "piece", "category": "Produce" },
+      { "id": "bch_4", "name": "green chili", "amount": 1, "unit": "piece", "category": "Produce" },
+      { "id": "bch_5", "name": "turmeric powder", "amount": 0.25, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "bch_6", "name": "carom seeds", "amount": 0.5, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "bch_7", "name": "chaat masala", "amount": 0.5, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "bch_8", "name": "neutral oil", "amount": 1, "unit": "tbsp", "category": "Spices & Oils" },
+      { "id": "bch_9", "name": "fresh cilantro", "amount": 2, "unit": "tbsp", "category": "Produce" }
+    ],
+    "steps": [
+      "Whisk chickpea flour, turmeric, carom seeds, salt, and about ¾ cup water into a smooth, pourable batter. Rest 5 minutes.",
+      "Toss crumbled paneer with finely chopped onion, green chili, chaat masala, and half the cilantro.",
+      "Lightly oil a heated griddle over medium heat. Pour a ladle of batter and swirl into a thin round crepe; sprinkle remaining cilantro on top.",
+      "Cook 2 minutes until golden underneath, flip briefly, spoon the paneer filling across half, fold over, and serve warm."
+    ]
+  },
+  {
+    "id": "seed_sattu_paratha",
+    "title": "Bihari Sattu Paratha",
+    "description": "High-protein vegetarian Indian whole-wheat flatbreads stuffed with tangy roasted Bengal gram flour, onion, garlic, and lime (~16 g protein per serving).",
+    "mealType": "breakfast",
+    "baseServings": 4,
+    "prepMinutes": 20,
+    "cookMinutes": 18,
+    "imageKey": "typographic",
+    "isFavorite": false,
+    "ingredients": [
+      { "id": "spa_1", "name": "whole wheat flour", "amount": 240, "unit": "g", "category": "Grains & Bakery" },
+      { "id": "spa_2", "name": "sattu flour", "amount": 140, "unit": "g", "category": "Pantry" },
+      { "id": "spa_3", "name": "red onion", "amount": 1, "unit": "piece", "category": "Produce" },
+      { "id": "spa_4", "name": "garlic", "amount": 3, "unit": "clove", "category": "Produce" },
+      { "id": "spa_5", "name": "green chili", "amount": 1, "unit": "piece", "category": "Produce" },
+      { "id": "spa_6", "name": "carom seeds", "amount": 0.5, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "spa_7", "name": "mustard oil", "amount": 1, "unit": "tbsp", "category": "Spices & Oils" },
+      { "id": "spa_8", "name": "ghee", "amount": 1.5, "unit": "tbsp", "category": "Spices & Oils" },
+      { "id": "spa_9", "name": "lime", "amount": 1, "unit": "piece", "category": "Produce" },
+      { "id": "spa_10", "name": "fresh cilantro", "amount": 3, "unit": "tbsp", "category": "Produce" }
+    ],
+    "steps": [
+      "Knead whole wheat flour with a pinch of salt and about ¾ cup warm water into a soft dough. Cover and rest 15 minutes.",
+      "Combine sattu flour, finely diced onion, minced garlic, chopped green chili, carom seeds, mustard oil, lime juice, cilantro, salt, and 2 tablespoons water until crumbly and lightly damp.",
+      "Divide dough into 8 balls. Flatten each, place 2 tablespoons of sattu filling in the center, pinch sealed, and roll gently into a 7-inch disc.",
+      "Griddle each paratha on a hot skillet, brushing lightly with ghee, until blistered and golden on both sides."
+    ]
+  },
+  {
+    "id": "seed_dal_palak",
+    "title": "Lasooni Dal Palak",
+    "description": "High-protein vegetarian Indian yellow lentils simmered with iron-rich spinach and finished with toasted garlic-cumin tadka (~17 g protein per serving).",
+    "mealType": "dinner",
+    "baseServings": 4,
+    "prepMinutes": 10,
+    "cookMinutes": 30,
+    "imageKey": "typographic",
+    "isFavorite": false,
+    "ingredients": [
+      { "id": "dlp_1", "name": "toor dal", "amount": 200, "unit": "g", "category": "Pantry" },
+      { "id": "dlp_2", "name": "yellow moong dal", "amount": 80, "unit": "g", "category": "Pantry" },
+      { "id": "dlp_3", "name": "baby spinach", "amount": 200, "unit": "g", "category": "Produce" },
+      { "id": "dlp_4", "name": "tomato", "amount": 2, "unit": "piece", "category": "Produce" },
+      { "id": "dlp_5", "name": "garlic", "amount": 5, "unit": "clove", "category": "Produce" },
+      { "id": "dlp_6", "name": "cumin seeds", "amount": 1, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "dlp_7", "name": "turmeric powder", "amount": 0.5, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "dlp_8", "name": "red chili flakes", "amount": 0.5, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "dlp_9", "name": "ghee", "amount": 1.5, "unit": "tbsp", "category": "Spices & Oils" },
+      { "id": "dlp_10", "name": "lemon", "amount": 0.5, "unit": "piece", "category": "Produce" }
+    ],
+    "steps": [
+      "Rinse the toor and moong dals thoroughly. Simmer with 4 cups water, turmeric, and diced tomatoes for 22 minutes until soft and creamy, then mash lightly.",
+      "Stir in chopped baby spinach and salt, simmering 4 minutes until wilted and bright.",
+      "Heat ghee in a small pan over medium heat. Bloom cumin seeds and thinly sliced garlic until crisp and golden, then add red chili flakes.",
+      "Pour the sizzling garlic tadka over the dal, finish with lemon juice, and serve hot."
+    ]
+  },
+  {
+    "id": "seed_lobia_masala",
+    "title": "Punjabi Lobia Masala",
+    "description": "High-protein vegetarian Indian North-style curry of tender black-eyed peas simmered in a savory onion, tomato, and ginger masala (~16 g protein per serving).",
+    "mealType": "lunch",
+    "baseServings": 4,
+    "prepMinutes": 10,
+    "cookMinutes": 35,
+    "imageKey": "typographic",
+    "isFavorite": false,
+    "ingredients": [
+      { "id": "lbm_1", "name": "dried black-eyed peas", "amount": 260, "unit": "g", "category": "Pantry" },
+      { "id": "lbm_2", "name": "yellow onion", "amount": 1, "unit": "piece", "category": "Produce" },
+      { "id": "lbm_3", "name": "tomato", "amount": 2, "unit": "piece", "category": "Produce" },
+      { "id": "lbm_4", "name": "ginger", "amount": 1, "unit": "tbsp", "category": "Produce" },
+      { "id": "lbm_5", "name": "garlic", "amount": 3, "unit": "clove", "category": "Produce" },
+      { "id": "lbm_6", "name": "cumin seeds", "amount": 1, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "lbm_7", "name": "coriander powder", "amount": 1, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "lbm_8", "name": "turmeric powder", "amount": 0.5, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "lbm_9", "name": "garam masala", "amount": 0.75, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "lbm_10", "name": "neutral oil", "amount": 1.5, "unit": "tbsp", "category": "Spices & Oils" },
+      { "id": "lbm_11", "name": "fresh cilantro", "amount": 2, "unit": "tbsp", "category": "Produce" }
+    ],
+    "steps": [
+      "Rinse black-eyed peas and soak 1 hour, then drain.",
+      "Heat oil in a pot, crackle cumin seeds, and sauté finely chopped onion until golden. Stir in ginger and garlic for 1 minute.",
+      "Add chopped tomatoes, turmeric, coriander powder, and salt, cooking until thick.",
+      "Add the soaked black-eyed peas and 3 cups water. Cover and simmer 28 minutes until creamy and tender. Stir in garam masala and cilantro."
+    ]
+  },
+  {
+    "id": "seed_kala_chana_chaat",
+    "title": "High-Protein Kala Chana Chaat",
+    "description": "High-protein vegetarian Indian tangy bowl of boiled black chickpeas tossed with cucumber, tomato, red onion, mint, and lime (~15 g protein per serving).",
+    "mealType": "snack",
+    "baseServings": 2,
+    "prepMinutes": 10,
+    "cookMinutes": 5,
+    "imageKey": "typographic",
+    "isFavorite": false,
+    "ingredients": [
+      { "id": "kcc_1", "name": "cooked black chickpeas", "amount": 2, "unit": "cup", "category": "Pantry" },
+      { "id": "kcc_2", "name": "red onion", "amount": 0.5, "unit": "piece", "category": "Produce" },
+      { "id": "kcc_3", "name": "tomato", "amount": 1, "unit": "piece", "category": "Produce" },
+      { "id": "kcc_4", "name": "cucumber", "amount": 0.5, "unit": "piece", "category": "Produce" },
+      { "id": "kcc_5", "name": "green chili", "amount": 1, "unit": "piece", "category": "Produce" },
+      { "id": "kcc_6", "name": "chaat masala", "amount": 1, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "kcc_7", "name": "roasted cumin powder", "amount": 0.5, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "kcc_8", "name": "lime", "amount": 1, "unit": "piece", "category": "Produce" },
+      { "id": "kcc_9", "name": "fresh cilantro", "amount": 2, "unit": "tbsp", "category": "Produce" }
+    ],
+    "steps": [
+      "Drain and rinse the cooked black chickpeas; warm briefly if desired or use chilled.",
+      "Combine chickpeas with finely diced red onion, tomato, cucumber, and minced green chili.",
+      "Toss with chaat masala, roasted cumin powder, salt, fresh lime juice, and chopped cilantro. Serve immediately."
+    ]
+  },
+  {
+    "id": "seed_tandoori_tempeh",
+    "title": "Tandoori Tempeh Tikka",
+    "description": "High-protein vegetarian Indian-spiced fermented soy tempeh cubes marinated in thick yogurt and roasted with bell peppers (~24 g protein per serving).",
+    "mealType": "dinner",
+    "baseServings": 4,
+    "prepMinutes": 15,
+    "cookMinutes": 20,
+    "imageKey": "typographic",
+    "isFavorite": false,
+    "ingredients": [
+      { "id": "tti_1", "name": "tempeh", "amount": 400, "unit": "g", "category": "Produce" },
+      { "id": "tti_2", "name": "plain Greek yogurt", "amount": 120, "unit": "g", "category": "Dairy & Eggs" },
+      { "id": "tti_3", "name": "bell pepper", "amount": 2, "unit": "piece", "category": "Produce" },
+      { "id": "tti_4", "name": "red onion", "amount": 1, "unit": "piece", "category": "Produce" },
+      { "id": "tti_5", "name": "ginger", "amount": 1, "unit": "tbsp", "category": "Produce" },
+      { "id": "tti_6", "name": "garlic", "amount": 3, "unit": "clove", "category": "Produce" },
+      { "id": "tti_7", "name": "garam masala", "amount": 1.5, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "tti_8", "name": "smoked paprika", "amount": 1, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "tti_9", "name": "olive oil", "amount": 1, "unit": "tbsp", "category": "Spices & Oils" },
+      { "id": "tti_10", "name": "lemon", "amount": 1, "unit": "piece", "category": "Produce" }
+    ],
+    "steps": [
+      "Cut the tempeh into 1-inch cubes and steam for 5 minutes to soften and mellow its flavor. Pat dry.",
+      "Whisk Greek yogurt, grated ginger, minced garlic, garam masala, smoked paprika, olive oil, half the lemon juice, and salt.",
+      "Coat the tempeh cubes, chunked bell peppers, and onion petals in the marinade for 10 minutes.",
+      "Roast on a lined sheet pan at 220°C (425°F) for 18 to 20 minutes, turning once, until charred at the edges. Serve with lemon wedges."
+    ]
+  },
+  {
+    "id": "seed_quinoa_black_bean",
+    "title": "Quinoa & Black Bean Bowl",
+    "description": "High-protein vegetarian meal-prep bowl layering fluffy quinoa, cumin-spiced black beans, sweet corn, avocado, and lime (~18 g protein per serving).",
+    "mealType": "lunch",
+    "baseServings": 4,
+    "prepMinutes": 15,
+    "cookMinutes": 18,
+    "imageKey": "typographic",
+    "isFavorite": false,
+    "ingredients": [
+      { "id": "qbb_1", "name": "quinoa", "amount": 250, "unit": "g", "category": "Grains & Bakery" },
+      { "id": "qbb_2", "name": "black beans", "amount": 2, "unit": "can", "category": "Pantry" },
+      { "id": "qbb_3", "name": "sweet corn", "amount": 1, "unit": "cup", "category": "Frozen" },
+      { "id": "qbb_4", "name": "cherry tomatoes", "amount": 200, "unit": "g", "category": "Produce" },
+      { "id": "qbb_5", "name": "avocado", "amount": 1, "unit": "piece", "category": "Produce" },
+      { "id": "qbb_6", "name": "red onion", "amount": 0.5, "unit": "piece", "category": "Produce" },
+      { "id": "qbb_7", "name": "ground cumin", "amount": 1, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "qbb_8", "name": "olive oil", "amount": 1.5, "unit": "tbsp", "category": "Spices & Oils" },
+      { "id": "qbb_9", "name": "lime", "amount": 2, "unit": "piece", "category": "Produce" },
+      { "id": "qbb_10", "name": "fresh cilantro", "amount": 3, "unit": "tbsp", "category": "Produce" }
+    ],
+    "steps": [
+      "Rinse quinoa and simmer in 2 ½ cups salted water for 15 minutes until tender and fluffy.",
+      "Warm rinsed black beans and sweet corn in a skillet with ½ tablespoon olive oil, ground cumin, and salt for 4 minutes.",
+      "Whisk remaining olive oil with fresh lime juice and a pinch of salt.",
+      "Assemble bowls with quinoa, spiced beans and corn, halved cherry tomatoes, diced red onion, sliced avocado, cilantro, and lime dressing."
+    ]
+  },
+  {
+    "id": "seed_lentil_bolognese",
+    "title": "Red Lentil Walnut Bolognese",
+    "description": "High-protein vegetarian hearty pasta sauce of red lentils, finely chopped walnuts, crushed tomatoes, garlic, and herbs (~21 g protein per serving).",
+    "mealType": "dinner",
+    "baseServings": 4,
+    "prepMinutes": 10,
+    "cookMinutes": 30,
+    "imageKey": "typographic",
+    "isFavorite": false,
+    "ingredients": [
+      { "id": "lbo_1", "name": "red lentils", "amount": 200, "unit": "g", "category": "Pantry" },
+      { "id": "lbo_2", "name": "walnuts", "amount": 60, "unit": "g", "category": "Pantry" },
+      { "id": "lbo_3", "name": "whole wheat pasta", "amount": 300, "unit": "g", "category": "Grains & Bakery" },
+      { "id": "lbo_4", "name": "crushed tomatoes", "amount": 1, "unit": "can", "category": "Pantry" },
+      { "id": "lbo_5", "name": "yellow onion", "amount": 1, "unit": "piece", "category": "Produce" },
+      { "id": "lbo_6", "name": "carrot", "amount": 1, "unit": "piece", "category": "Produce" },
+      { "id": "lbo_7", "name": "garlic", "amount": 3, "unit": "clove", "category": "Produce" },
+      { "id": "lbo_8", "name": "dried oregano", "amount": 1, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "lbo_9", "name": "olive oil", "amount": 1.5, "unit": "tbsp", "category": "Spices & Oils" },
+      { "id": "lbo_10", "name": "fresh basil", "amount": 2, "unit": "tbsp", "category": "Produce" }
+    ],
+    "steps": [
+      "Heat olive oil in a saucepan and sauté finely diced onion and grated carrot for 6 minutes until soft. Stir in minced garlic and oregano.",
+      "Add rinsed red lentils, finely chopped walnuts, crushed tomatoes, 1 ½ cups water, and salt. Simmer covered for 20 minutes until thick and rich.",
+      "Meanwhile boil whole wheat pasta in salted water until al dente, then drain.",
+      "Spoon the lentil walnut bolognese over warm pasta and finish with torn fresh basil."
+    ]
+  },
+  {
+    "id": "seed_roasted_chana_makhana",
+    "title": "Masala Roasted Chana & Makhana",
+    "description": "High-protein vegetarian Indian crunchy tea-time snack of roasted chickpeas, fox nuts, and peanuts tossed in warm chaat spices (~12 g protein per serving).",
+    "mealType": "snack",
+    "baseServings": 4,
+    "prepMinutes": 5,
+    "cookMinutes": 10,
+    "imageKey": "typographic",
+    "isFavorite": false,
+    "ingredients": [
+      { "id": "rcm_1", "name": "roasted split chickpeas", "amount": 120, "unit": "g", "category": "Pantry" },
+      { "id": "rcm_2", "name": "roasted peanuts", "amount": 60, "unit": "g", "category": "Pantry" },
+      { "id": "rcm_3", "name": "fox nuts (makhana)", "amount": 60, "unit": "g", "category": "Pantry" },
+      { "id": "rcm_4", "name": "ghee", "amount": 1, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "rcm_5", "name": "turmeric powder", "amount": 0.25, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "rcm_6", "name": "chaat masala", "amount": 1, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "rcm_7", "name": "roasted cumin powder", "amount": 0.5, "unit": "tsp", "category": "Spices & Oils" }
+    ],
+    "steps": [
+      "Warm ghee in a wide dry skillet over medium-low heat. Add fox nuts (makhana) and toast for 6 to 7 minutes, stirring often, until completely crisp.",
+      "Add the roasted chickpeas and peanuts, tossing 2 minutes to warm through.",
+      "Turn off the heat, sprinkle turmeric, chaat masala, roasted cumin powder, and salt, and toss to coat evenly. Cool before storing."
+    ]
+  },
+  {
+    "id": "seed_sattu_buttermilk",
+    "title": "Savory Sattu Protein Chaas",
+    "description": "High-protein vegetarian Indian cooling drink blending roasted Bengal gram flour with yogurt, roasted cumin, mint, and lime (~14 g protein per serving).",
+    "mealType": "snack",
+    "baseServings": 2,
+    "prepMinutes": 5,
+    "cookMinutes": 0,
+    "imageKey": "typographic",
+    "isFavorite": false,
+    "ingredients": [
+      { "id": "sbc_1", "name": "sattu flour", "amount": 60, "unit": "g", "category": "Pantry" },
+      { "id": "sbc_2", "name": "plain Greek yogurt", "amount": 150, "unit": "g", "category": "Dairy & Eggs" },
+      { "id": "sbc_3", "name": "roasted cumin powder", "amount": 0.5, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "sbc_4", "name": "chaat masala", "amount": 0.5, "unit": "tsp", "category": "Spices & Oils" },
+      { "id": "sbc_5", "name": "fresh mint", "amount": 1, "unit": "tbsp", "category": "Produce" },
+      { "id": "sbc_6", "name": "lime", "amount": 1, "unit": "piece", "category": "Produce" }
+    ],
+    "steps": [
+      "Whisk sattu flour with 2 cups chilled water until completely smooth with no lumps.",
+      "Whisk in the plain Greek yogurt, roasted cumin powder, chaat masala, lime juice, and a pinch of salt.",
+      "Pour into chilled glasses and scatter finely chopped mint on top. Stir well before sipping."
+    ]
+  }
+]
